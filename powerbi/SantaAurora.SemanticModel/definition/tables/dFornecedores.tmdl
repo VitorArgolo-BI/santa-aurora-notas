@@ -1,0 +1,67 @@
+/// Cadastro de fornecedores, com prazo e regra de encargos.
+table dFornecedores
+
+	column 'Código Fornecedor'
+		dataType: string
+		isKey
+		summarizeBy: none
+		sourceColumn: Código Fornecedor
+
+	column Fornecedor
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Fornecedor
+
+	column CNPJ
+		dataType: string
+		summarizeBy: none
+		sourceColumn: CNPJ
+
+	column Categoria
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Categoria
+
+	column Cidade
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Cidade
+
+	column UF
+		dataType: string
+		summarizeBy: none
+		sourceColumn: UF
+
+	column 'Prazo em Dias'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Prazo em Dias
+
+	column Multa
+		dataType: double
+		formatString: 0.0%;-0.0%;0.0%
+		summarizeBy: none
+		sourceColumn: Multa
+
+	column 'Juros ao Mês'
+		dataType: double
+		formatString: 0.0%;-0.0%;0.0%
+		summarizeBy: none
+		sourceColumn: Juros ao Mês
+
+	partition dFornecedores = m
+		mode: import
+		source =
+				let
+				    Fonte = fnLerCsv("fornecedores.csv"),
+				    // 1. CNPJ que perdeu pontuação e zeros à esquerda: volta a ter 14 dígitos e formato 00.000.000/0000-00
+				    CnpjFormatado = Table.TransformColumns(Fonte, {{"cnpj", each
+				        let d = Text.PadStart(Text.Select(_, {"0".."9"}), 14, "0")
+				        in Text.Middle(d, 0, 2) & "." & Text.Middle(d, 2, 3) & "." & Text.Middle(d, 5, 3) & "/" & Text.Middle(d, 8, 4) & "-" & Text.Middle(d, 12, 2), type text}}),
+				    TiposNumericos = Table.TransformColumns(CnpjFormatado, {{"prazo_dias", Int64.From, Int64.Type}, {"multa_atraso_pct", fnNumero, type number}, {"juros_mes_pct", fnNumero, type number}}),
+				    NomesAmigaveis = Table.RenameColumns(TiposNumericos, {
+				        {"cod_fornecedor", "Código Fornecedor"}, {"razao_social", "Fornecedor"}, {"cnpj", "CNPJ"}, {"categoria", "Categoria"}, {"cidade", "Cidade"}, {"uf", "UF"},
+				        {"prazo_dias", "Prazo em Dias"}, {"multa_atraso_pct", "Multa"}, {"juros_mes_pct", "Juros ao Mês"}})
+				in
+				    NomesAmigaveis

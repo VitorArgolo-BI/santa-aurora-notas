@@ -1,0 +1,2012 @@
+﻿id_retencao;id_nota;etapa;motivo;data_inicio;data_fim
+1;9;Ateste;Ateste pendente na área;2025-01-14;2025-01-30
+2;13;Conferência;Divergência de valor;2025-01-06;2025-01-09
+3;16;Ateste;Ateste pendente na area;2025-01-14;2025-01-30
+4;19;Conferência;Sem pedido de compra;2025-01-03;2025-01-20
+5;26;Ateste;Ateste pendente na área;2025-01-15;2025-02-05
+6;28;Conferência;Divergência de valor;2025-01-03;2025-01-21
+7;33;Conferência;Divergência de valor;2025-01-03;2025-01-08
+8;42;Conferência;Divergência de quantidade;2025-01-03;2025-01-08
+9;42;Ateste;Ateste pendente na área;2025-01-17;2025-01-22
+10;46;Conferência;Sem pedido de compra;2025-01-06;2025-01-24
+11;46;Fiscal;Dados fiscais incorretos;2025-02-04;2025-02-14
+12;47;Ateste;Ateste pendente na área;2025-01-14;2025-01-17
+13;48;Conferência;DIVERGÊNCIA DE VALOR;2025-01-03;2025-01-21
+14;50;Conferência;Divergência de valor;2025-01-06;2025-01-08
+15;53;Conferência;Divergência de valor;2025-01-06;2025-01-08
+16;53;Fiscal;Dados fiscais incorretos ;2025-01-14;2025-01-30
+17;63;Conferência;SEM PEDIDO DE COMPRA;2025-01-10;2025-01-27
+18;64;Ateste;ATESTE PENDENTE;2025-01-20;2025-01-22
+19;67;Ateste;ATESTE PENDENTE;2025-01-16;2025-01-28
+20;74;Conferência;Sem pedido;2025-01-08;2025-01-30
+21;78;Ateste;Ateste pendente na área;2025-01-20;2025-01-24
+22;80;Ateste;Ateste pendente na área;2025-01-20;2025-02-03
+23;87;Conferência;Sem pedido de compra;2025-01-08;2025-01-20
+24;88;Conferência;Divergência de valor;2025-01-08;2025-01-16
+25;88;Ateste;Ateste pendente na área;2025-01-28;2025-01-30
+26;93;Conferência;Sem pedido de compra;2025-01-08;2025-01-15
+27;93;Ateste;Ateste pendente na área;2025-01-24;2025-02-19
+28;95;Conferência;Divergência de valor;2025-01-08;2025-01-10
+29;95;Fiscal;Dados fiscais incorretos;2025-01-20;2025-01-23
+30;97;Conferência;Sem pedido;2025-01-08;2025-01-24
+31;99;Conferência;Divergência de valor;2025-01-09;2025-01-24
+32;103;Conferência;Divergência de valor;2025-01-09;2025-01-16
+33;114;Conferência;SEM PEDIDO DE COMPRA;2025-01-09;2025-01-20
+34;114;Ateste;Ateste pendente na área;2025-01-31;2025-02-13
+35;116;Conferência;Sem pedido de compra;2025-01-09;2025-01-17
+36;116;Ateste;Ateste pendente na área;2025-01-28;2025-02-05
+37;119;Fiscal;Dados fiscais incorretos ;2025-01-13;2025-01-15
+38;120;Ateste;Ateste pendente na área;2025-01-21;2025-02-27
+39;122;Fiscal;Certidão do fornecedor vencida;2025-01-14;2025-01-21
+40;131;Ateste;Ateste pendente na área;2025-01-22;2025-02-07
+41;133;Ateste;Ateste pendente na área;2025-01-24;2025-02-18
+42;135;Conferência;Sem pedido de compra;2025-01-10;2025-01-17
+43;135;Ateste;Ateste pendente na área;2025-01-31;2025-02-03
+44;145;Conferência;Sem pedido de compra;2025-01-13;2025-01-27
+45;146;Conferência;SEM PEDIDO DE COMPRA;2025-01-13;2025-01-28
+46;147;Conferência;Sem pedido de compra;2025-01-13;2025-02-10
+47;147;Ateste;Ateste pendente na área;2025-02-21;2025-03-14
+48;151;Conferência;Sem pedido de compra;2025-01-13;2025-02-03
+49;152;Conferência;Sem pedido de compra;2025-01-13;2025-01-24
+50;154;Conferência;Divergência de valor;2025-01-14;2025-01-17
+51;155;Ateste;Ateste pendente na área;2025-01-24;2025-01-29
+52;171;Conferência;Divergência de valor;2025-01-15;2025-01-24
+53;171;Ateste;Ateste pendente na área;2025-02-04;2025-02-10
+54;173;Conferência;Sem pedido de compra;2025-01-15;2025-01-28
+55;173;Ateste;Ateste pendente na área;2025-02-06;2025-02-27
+56;179;Ateste;Ateste pendente na área;2025-01-27;2025-01-31
+57;183;Conferência;Sem pedido de compra;2025-01-14;2025-01-30
+58;183;Ateste;Ateste pendente na área;2025-02-10;2025-02-17
+59;185;Conferência;Sem pedido de compra;2025-01-14;2025-02-03
+60;185;Ateste;Ateste pendente na área;2025-02-12;2025-02-20
+61;189;Conferência;Divergência de quantidade;2025-01-15;2025-01-21
+62;189;Ateste;Ateste pendente na área;2025-01-31;2025-02-07
+63;192;Conferência;DIVERGÊNCIA DE VALOR;2025-01-15;2025-01-21
+64;197;Fiscal;Dados fiscais incorretos;2025-01-20;2025-02-04
+65;201;Ateste;Ateste pendente na área;2025-01-24;2025-02-12
+66;204;Conferência;Sem pedido;2025-01-16;2025-01-30
+67;205;Conferência;Sem pedido de compra;2025-01-16;2025-01-27
+68;205;Ateste;Ateste pendente na área;2025-02-05;2025-02-20
+69;207;Ateste;Ateste pendente na área;2025-01-29;2025-02-06
+70;210;Conferência;SEM PEDIDO DE COMPRA;2025-01-16;2025-02-05
+71;210;Ateste;Ateste pendente na area;2025-02-17;2025-03-11
+72;212;Conferência;Divergencia de valor;2025-01-16;2025-01-17
+73;216;Conferência;Sem pedido de compra;2025-01-16;2025-01-30
+74;216;Ateste;Ateste pendente na área;2025-02-10;2025-02-11
+75;218;Conferência;Sem pedido de compra;2025-01-16;2025-01-23
+76;218;Ateste;Ateste pendente na área;2025-02-04;2025-02-13
+77;220;Conferência;Sem pedido de compra;2025-01-16;2025-01-31
+78;222;Ateste;Ateste pendente na área;2025-01-29;2025-02-25
+79;222;Fiscal;Dados fiscais incorretos;2025-02-25;2025-02-27
+80;230;Ateste;Ateste pendente na área;2025-01-29;2025-02-04
+81;233;Conferência;Divergência de valor;2025-01-17;2025-01-21
+82;233;Ateste;Ateste pendente na área;2025-01-31;2025-02-05
+83;241;Conferência;Sem pedido de compra;2025-01-20;2025-02-07
+84;241;Ateste;Ateste pendente na área;2025-02-19;2025-03-06
+85;242;Ateste;Ateste pendente na area;2025-01-30;2025-02-03
+86;244;Conferência;Divergência de valor;2025-01-17;2025-02-03
+87;245;Fiscal;Dados fiscais incorretos;2025-01-22;2025-01-31
+88;250;Fiscal;Dados fiscais incorretos;2025-01-29;2025-01-31
+89;254;Conferência;Sem pedido de compra;2025-01-21;2025-02-04
+90;255;Conferência;Divergência de valor;2025-01-20;2025-01-24
+91;264;Ateste;Ateste pendente na área;2025-01-29;2025-01-30
+92;266;Fiscal;Dados fiscais incorretos;2025-01-24;2025-02-07
+93;267;Ateste;ATESTE PENDENTE;2025-02-03;2025-02-12
+94;268;Conferência;SEM PEDIDO DE COMPRA;2025-01-22;2025-02-03
+95;268;Ateste;Ateste pendente na area;2025-02-13;2025-02-14
+96;270;Conferência;Sem pedido de compra;2025-01-21;2025-02-14
+97;270;Ateste;Ateste pendente na área;2025-02-26;2025-02-27
+98;272;Fiscal;Dados fiscais incorretos;2025-01-28;2025-01-30
+99;273;Conferência;Divergência de quantidade;2025-01-21;2025-01-30
+100;277;Conferência;Divergência de valor;2025-01-22;2025-02-05
+101;278;Conferência;SEM PEDIDO DE COMPRA;2025-01-21;2025-02-04
+102;290;Conferência;Divergencia de valor;2025-01-23;2025-01-30
+103;290;Fiscal;Dados fiscais incorretos;2025-02-05;2025-02-13
+104;296;Conferência;Divergência de valor;2025-01-23;2025-02-04
+105;297;Conferência;Divergência de valor;2025-01-23;2025-01-29
+106;300;Conferência;Sem pedido de compra;2025-01-23;2025-02-05
+107;300;Ateste;Ateste pendente na area;2025-02-14;2025-03-07
+108;303;Ateste;Ateste pendente na área;2025-02-06;2025-02-21
+109;305;Conferência;Sem pedido de compra;2025-01-24;2025-02-18
+110;312;Ateste;Ateste pendente na área;2025-02-05;2025-03-07
+111;315;Ateste;Ateste pendente na área;2025-02-03;2025-02-06
+112;318;Conferência;Divergência de valor;2025-01-23;2025-02-04
+113;321;Ateste;Ateste pendente na área;2025-02-04;2025-02-05
+114;330;Ateste;Ateste pendente na área;2025-02-03;2025-02-05
+115;335;Ateste;Ateste pendente na área;2025-02-04;2025-02-07
+116;339;Conferência;Divergência de quantidade;2025-01-24;2025-01-30
+117;341;Conferência;Sem pedido;2025-01-27;2025-02-12
+118;345;Conferência;Sem pedido de compra;2025-01-28;2025-02-05
+119;362;Ateste;Ateste pendente na área;2025-02-06;2025-02-14
+120;368;Conferência;SEM PEDIDO DE COMPRA;2025-01-27;2025-02-06
+121;369;Ateste;Ateste pendente na área;2025-02-07;2025-02-21
+122;372;Fiscal;Dados fiscais incorretos;2025-01-31;2025-02-05
+123;375;Ateste;Ateste pendente na área;2025-02-11;2025-02-14
+124;379;Ateste;Ateste pendente na area;2025-02-07;2025-02-11
+125;381;Conferência;Divergência de valor;2025-01-28;2025-02-03
+126;388;Fiscal;Certidão do fornecedor vencida;2025-01-31;2025-02-05
+127;391;Conferência;Divergência de quantidade;2025-01-28;2025-01-29
+128;398;Conferência;Sem pedido de compra;2025-01-28;2025-02-07
+129;399;Conferência;Divergência de quantidade;2025-01-31;2025-02-05
+130;402;Fiscal;Dados fiscais incorretos;2025-02-04;2025-02-13
+131;404;Conferência;Sem pedido de compra;2025-01-31;2025-02-10
+132;404;Ateste;Ateste pendente na área;2025-02-20;2025-03-13
+133;406;Ateste;ATESTE PENDENTE;2025-02-14;2025-02-17
+134;407;Conferência;Divergência de quantidade;2025-01-29;2025-02-04
+135;416;Conferência;Divergência de valor;2025-01-30;2025-02-04
+136;417;Fiscal;Dados fiscais incorretos;2025-02-06;2025-02-19
+137;426;Ateste;Ateste pendente na área;2025-02-10;2025-02-12
+138;426;Fiscal;Certidão do fornecedor vencida;2025-02-12;2025-02-19
+139;427;Conferência;DIVERGÊNCIA DE VALOR;2025-02-03;2025-02-10
+140;428;Ateste;Ateste pendente na área;2025-02-11;2025-02-13
+141;433;Conferência;SEM PEDIDO DE COMPRA;2025-01-30;2025-02-07
+142;437;Conferência;Sem pedido de compra;2025-01-31;2025-02-14
+143;439;Conferência;Sem pedido de compra;2025-01-30;2025-02-10
+144;439;Ateste;Ateste pendente na área;2025-02-19;2025-03-05
+145;440;Conferência;Divergência de quantidade;2025-01-31;2025-02-04
+146;440;Ateste;Ateste pendente na area;2025-02-17;2025-02-18
+147;443;Conferência;sem pedido de compra ;2025-01-31;2025-03-06
+148;449;Fiscal;Dados fiscais incorretos;2025-02-06;2025-02-10
+149;451;Ateste;Ateste pendente na área;2025-02-14;2025-02-27
+150;455;Conferência;Sem pedido;2025-02-03;2025-02-11
+151;455;Ateste;ATESTE PENDENTE;2025-02-25;2025-03-24
+152;456;Ateste;Ateste pendente na área;2025-02-13;2025-02-21
+153;457;Conferência;Divergência de valor;2025-01-31;2025-02-05
+154;460;Conferência;Divergência de quantidade;2025-01-31;2025-02-05
+155;465;Fiscal;Dados fiscais incorretos;2025-02-06;2025-02-14
+156;468;Ateste;ATESTE PENDENTE;2025-02-13;2025-03-06
+157;469;Ateste;Ateste pendente na área;2025-02-13;2025-02-17
+158;471;Ateste;Ateste pendente na área;2025-02-13;2025-02-14
+159;473;Fiscal;Dados fiscais incorretos;2025-02-11;2025-02-21
+160;477;Conferência;Sem pedido de compra;2025-02-04;2025-02-20
+161;480;Conferência;Sem pedido de compra;2025-02-03;2025-02-25
+162;483;Conferência;Sem pedido de compra;2025-02-05;2025-02-21
+163;483;Ateste;Ateste pendente na área;2025-03-07;2025-03-11
+164;484;Conferência;Sem pedido de compra;2025-02-05;2025-02-13
+165;486;Ateste;ATESTE PENDENTE;2025-02-17;2025-02-18
+166;489;Conferência;Sem pedido;2025-02-04;2025-02-12
+167;493;Conferência;Sem pedido de compra;2025-02-04;2025-02-13
+168;494;Conferência;Divergência de quantidade;2025-02-04;2025-02-11
+169;497;Conferência;Sem pedido de compra;2025-02-04;2025-02-18
+170;507;Fiscal;Dados fiscais incorretos;2025-02-17;2025-02-21
+171;514;Ateste;Ateste pendente na área;2025-02-18;2025-02-19
+172;516;Ateste;Ateste pendente na área;2025-02-14;2025-02-20
+173;519;Conferência;Divergência de valor;2025-02-05;2025-02-07
+174;524;Conferência;Divergência de quantidade;2025-02-06;2025-02-14
+175;529;Conferência;Divergência de valor;2025-02-06;2025-02-11
+176;531;Fiscal;Dados fiscais incorretos;2025-02-11;2025-02-18
+177;546;Conferência;Sem pedido de compra;2025-02-07;2025-02-14
+178;547;Conferência;SEM PEDIDO DE COMPRA;2025-02-11;2025-03-12
+179;549;Fiscal;Dados fiscais incorretos;2025-02-12;2025-02-18
+180;551;Conferência;Sem pedido de compra;2025-02-07;2025-03-05
+181;551;Ateste;Ateste pendente na área;2025-03-18;2025-03-21
+182;552;Conferência;Sem pedido de compra;2025-02-07;2025-02-17
+183;553;Conferência;Sem pedido de compra;2025-02-07;2025-02-21
+184;555;Ateste;Ateste pendente na área;2025-02-20;2025-02-26
+185;558;Conferência;Sem pedido de compra;2025-02-07;2025-02-19
+186;565;Ateste;Ateste pendente na área;2025-02-19;2025-02-21
+187;568;Ateste;Ateste pendente na área;2025-02-19;2025-03-06
+188;571;Conferência;Divergência de valor;2025-02-11;2025-02-18
+189;571;Ateste;Ateste pendente na área;2025-02-28;2025-03-20
+190;576;Conferência;sem pedido de compra ;2025-02-11;2025-02-21
+191;576;Ateste;Ateste pendente na área;2025-03-10;2025-03-27
+192;578;Ateste;Ateste pendente na área;2025-02-26;2025-02-28
+193;579;Ateste;Ateste pendente na área;2025-02-24;2025-03-07
+194;581;Fiscal;Dados fiscais incorretos;2025-02-14;2025-02-26
+195;584;Conferência;Divergência de valor;2025-02-11;2025-02-19
+196;591;Conferência;Divergência de valor;2025-02-11;2025-02-13
+197;598;Ateste;Ateste pendente na área;2025-02-21;2025-03-06
+198;598;Fiscal;Certidão do fornecedor vencida;2025-03-06;2025-03-13
+199;601;Conferência;Divergência de quantidade;2025-02-11;2025-02-17
+200;605;Ateste;Ateste pendente na área;2025-02-20;2025-03-13
+201;606;Conferência;Sem pedido de compra;2025-02-12;2025-02-25
+202;612;Conferência;Sem pedido de compra;2025-02-12;2025-03-10
+203;612;Ateste;Ateste pendente na área;2025-03-24;2025-03-28
+204;619;Ateste;Ateste pendente na área;2025-02-24;2025-02-26
+205;620;Ateste;ATESTE PENDENTE;2025-02-25;2025-03-11
+206;621;Conferência;sem pedido de compra ;2025-02-12;2025-02-24
+207;625;Conferência;Sem pedido de compra;2025-02-12;2025-02-28
+208;625;Ateste;Ateste pendente na área;2025-03-13;2025-03-14
+209;629;Ateste;Ateste pendente na área;2025-02-24;2025-03-26
+210;630;Conferência;Divergência de valor;2025-02-14;2025-02-19
+211;631;Conferência;Divergência de quantidade;2025-02-17;2025-02-18
+212;631;Ateste;Ateste pendente na área;2025-02-27;2025-03-05
+213;634;Conferência;Sem pedido de compra;2025-02-13;2025-02-20
+214;635;Ateste;Ateste pendente na área;2025-02-24;2025-02-25
+215;636;Ateste;Ateste pendente na área;2025-02-27;2025-03-07
+216;642;Fiscal;Dados fiscais incorretos;2025-02-19;2025-02-21
+217;646;Ateste;Ateste pendente na área;2025-02-25;2025-02-26
+218;653;Conferência;Divergência de valor;2025-02-17;2025-02-25
+219;656;Ateste;Ateste pendente na área;2025-02-27;2025-03-07
+220;658;Conferência;Divergência de quantidade;2025-02-14;2025-02-20
+221;673;Fiscal;Certidão do fornecedor vencida;2025-02-21;2025-03-14
+222;675;Conferência;Sem pedido de compra;2025-02-18;2025-03-14
+223;675;Ateste;Ateste pendente na área;2025-03-25;2025-04-22
+224;677;Conferência;Divergencia de valor;2025-02-17;2025-02-20
+225;678;Conferência;Sem pedido de compra;2025-02-18;2025-03-10
+226;680;Ateste;Ateste pendente na área;2025-02-26;2025-02-27
+227;681;Conferência;Sem pedido de compra;2025-02-18;2025-02-27
+228;681;Ateste;Ateste pendente na área;2025-03-14;2025-03-20
+229;682;Fiscal;Dados fiscais incorretos ;2025-02-20;2025-02-27
+230;684;Fiscal;Dados fiscais incorretos;2025-02-25;2025-03-10
+231;685;Conferência;Sem pedido de compra;2025-02-21;2025-03-14
+232;686;Ateste;Ateste pendente na área;2025-02-28;2025-03-18
+233;688;Fiscal;Dados fiscais incorretos ;2025-02-26;2025-03-06
+234;689;Conferência;Sem pedido de compra;2025-02-17;2025-02-26
+235;689;Ateste;Ateste pendente na área;2025-03-13;2025-03-17
+236;690;Conferência;Sem pedido de compra;2025-02-17;2025-03-07
+237;690;Ateste;Ateste pendente na area;2025-03-20;2025-03-25
+238;691;Ateste;Ateste pendente na área;2025-03-05;2025-03-10
+239;697;Fiscal;Dados fiscais incorretos ;2025-02-24;2025-03-10
+240;701;Conferência;Divergência de valor;2025-02-19;2025-02-21
+241;701;Ateste;Ateste pendente na área;2025-03-07;2025-03-11
+242;707;Fiscal;Certidão do fornecedor vencida;2025-02-21;2025-03-17
+243;709;Conferência;Sem pedido de compra;2025-02-18;2025-02-26
+244;711;Fiscal;Certidão do fornecedor vencida;2025-02-24;2025-03-12
+245;714;Ateste;Ateste pendente na área;2025-03-06;2025-03-12
+246;716;Fiscal;DADOS FISCAIS INCORRETOS;2025-02-25;2025-02-28
+247;717;Ateste;Ateste pendente na área;2025-03-05;2025-03-11
+248;717;Fiscal;Dados fiscais incorretos;2025-03-11;2025-03-20
+249;728;Ateste;Ateste pendente na área;2025-03-05;2025-03-25
+250;734;Conferência;Sem pedido de compra;2025-02-20;2025-02-26
+251;734;Ateste;Ateste pendente na área;2025-03-11;2025-03-18
+252;738;Ateste;Ateste pendente na área;2025-03-05;2025-03-14
+253;741;Conferência;DIVERGÊNCIA DE VALOR;2025-02-21;2025-02-26
+254;745;Conferência;Sem pedido de compra;2025-02-20;2025-02-26
+255;747;Ateste;Ateste pendente na área;2025-03-07;2025-03-11
+256;748;Conferência;Sem pedido de compra;2025-02-20;2025-03-19
+257;748;Ateste;Ateste pendente na área;2025-03-28;2025-04-08
+258;749;Fiscal;Dados fiscais incorretos ;2025-03-06;2025-03-11
+259;750;Ateste;Ateste pendente na área;2025-03-07;2025-03-10
+260;763;Fiscal;Dados fiscais incorretos;2025-02-28;2025-03-11
+261;764;Ateste;Ateste pendente na area;2025-03-10;2025-03-13
+262;765;Conferência;Divergência de valor;2025-02-24;2025-03-05
+263;769;Conferência;Sem pedido de compra;2025-02-24;2025-03-06
+264;775;Fiscal;Dados fiscais incorretos;2025-03-11;2025-03-14
+265;778;Conferência;Sem pedido de compra;2025-02-24;2025-03-17
+266;778;Ateste;Ateste pendente na área;2025-03-27;2025-04-09
+267;779;Conferência;Sem pedido de compra;2025-02-25;2025-03-13
+268;782;Conferência;Divergência de quantidade;2025-02-25;2025-02-28
+269;786;Conferência;Divergência de valor;2025-02-25;2025-03-05
+270;786;Ateste;Ateste pendente na área;2025-03-18;2025-03-21
+271;787;Ateste;Ateste pendente na área;2025-03-11;2025-03-24
+272;788;Fiscal;Dados fiscais incorretos;2025-03-06;2025-03-10
+273;789;Conferência;Divergencia de valor;2025-02-25;2025-03-13
+274;791;Ateste;Ateste pendente na área;2025-03-07;2025-03-28
+275;797;Conferência;Divergência de valor;2025-02-25;2025-03-13
+276;798;Ateste;ATESTE PENDENTE;2025-03-11;2025-03-14
+277;801;Ateste;Ateste pendente na área;2025-03-13;2025-03-20
+278;806;Ateste;ATESTE PENDENTE;2025-03-12;2025-03-14
+279;812;Conferência;Divergencia de valor;2025-02-25;2025-03-07
+280;817;Conferência;Sem pedido de compra;2025-03-05;2025-03-19
+281;817;Ateste;Ateste pendente na área;2025-04-01;2025-04-16
+282;820;Conferência;Sem pedido de compra;2025-02-27;2025-03-13
+283;821;Fiscal;Dados fiscais incorretos;2025-03-06;2025-03-13
+284;824;Fiscal;Dados fiscais incorretos;2025-03-12;2025-03-26
+285;831;Conferência;Sem pedido de compra;2025-02-26;2025-03-26
+286;841;Conferência;Divergência de valor;2025-02-28;2025-03-07
+287;843;Ateste;Ateste pendente na área;2025-03-14;2025-03-27
+288;848;Fiscal;Dados fiscais incorretos;2025-03-07;2025-03-26
+289;850;Ateste;Ateste pendente na área;2025-03-13;2025-03-19
+290;851;Ateste;Ateste pendente na área;2025-03-17;2025-03-18
+291;852;Ateste;Ateste pendente na area;2025-03-14;2025-03-18
+292;855;Conferência;Sem pedido de compra;2025-02-28;2025-03-14
+293;858;Conferência;Sem pedido;2025-03-05;2025-04-16
+294;860;Ateste;Ateste pendente na área;2025-03-19;2025-03-21
+295;864;Ateste;Ateste pendente na área;2025-03-18;2025-03-27
+296;865;Conferência;Sem pedido de compra;2025-03-05;2025-03-13
+297;873;Conferência;Sem pedido de compra;2025-02-28;2025-03-31
+298;873;Ateste;Ateste pendente na área;2025-04-09;2025-04-25
+299;879;Conferência;Divergência de valor;2025-03-05;2025-03-12
+300;880;Conferência;Sem pedido de compra;2025-03-06;2025-03-21
+301;880;Ateste;Ateste pendente na área;2025-04-02;2025-04-23
+302;882;Ateste;Ateste pendente na área;2025-03-20;2025-03-21
+303;884;Ateste;Ateste pendente na área;2025-03-21;2025-03-27
+304;885;Conferência;Sem pedido de compra;2025-03-06;2025-04-07
+305;885;Ateste;Ateste pendente na área;2025-04-23;2025-04-24
+306;890;Conferência;Sem pedido de compra;2025-03-10;2025-03-19
+307;890;Fiscal;Dados fiscais incorretos;2025-03-26;2025-03-31
+308;891;Conferência;Sem pedido de compra;2025-03-07;2025-03-25
+309;893;Ateste;Ateste pendente na área;2025-03-17;2025-03-31
+310;895;Conferência;Sem pedido de compra;2025-03-06;2025-03-20
+311;895;Fiscal;Dados fiscais incorretos;2025-03-27;2025-04-04
+312;899;Conferência;Sem pedido de compra;2025-03-07;2025-03-21
+313;899;Ateste;ATESTE PENDENTE;2025-04-01;2025-04-02
+314;901;Conferência;DIVERGÊNCIA DE VALOR;2025-03-06;2025-03-13
+315;904;Ateste;Ateste pendente na área;2025-03-19;2025-04-01
+316;908;Conferência;Sem pedido de compra;2025-03-07;2025-03-17
+317;912;Conferência;SEM PEDIDO DE COMPRA;2025-03-07;2025-03-24
+318;913;Conferência;Divergência de quantidade;2025-03-07;2025-03-14
+319;921;Ateste;Ateste pendente na área;2025-03-19;2025-04-10
+320;923;Conferência;Sem pedido de compra;2025-03-10;2025-03-17
+321;923;Ateste;Ateste pendente na área;2025-03-28;2025-04-01
+322;924;Fiscal;Dados fiscais incorretos;2025-03-11;2025-03-19
+323;929;Conferência;Sem pedido de compra;2025-03-07;2025-03-18
+324;930;Ateste;Ateste pendente na área;2025-03-19;2025-03-21
+325;934;Conferência;Divergência de valor;2025-03-12;2025-03-18
+326;935;Ateste;Ateste pendente na área;2025-03-21;2025-03-27
+327;940;Ateste;Ateste pendente na área;2025-03-20;2025-03-27
+328;942;Fiscal;Certidão do fornecedor vencida;2025-03-17;2025-03-21
+329;944;Conferência;Sem pedido de compra;2025-03-11;2025-03-20
+330;944;Ateste;Ateste pendente na área;2025-03-31;2025-04-08
+331;952;Conferência;Divergência de quantidade;2025-03-11;2025-03-13
+332;952;Fiscal;Dados fiscais incorretos;2025-03-21;2025-03-27
+333;955;Ateste;Ateste pendente na area;2025-03-21;2025-04-09
+334;957;Conferência;Divergência de valor;2025-03-12;2025-03-17
+335;959;Conferência;Divergência de valor;2025-03-12;2025-03-18
+336;961;Ateste;Ateste pendente na área;2025-03-24;2025-03-25
+337;964;Conferência;Sem pedido de compra;2025-03-11;2025-03-18
+338;964;Ateste;Ateste pendente na área;2025-03-27;2025-04-09
+339;966;Conferência;Sem pedido de compra;2025-03-11;2025-03-31
+340;969;Conferência;Sem pedido de compra;2025-03-13;2025-03-20
+341;969;Ateste;Ateste pendente na área;2025-04-01;2025-04-15
+342;971;Conferência;DIVERGÊNCIA DE VALOR;2025-03-12;2025-03-17
+343;971;Ateste;ATESTE PENDENTE;2025-03-26;2025-03-31
+344;979;Fiscal;Certidão do fornecedor vencida;2025-03-19;2025-03-27
+345;985;Conferência;sem pedido de compra ;2025-03-12;2025-04-01
+346;985;Fiscal;Dados fiscais incorretos;2025-04-11;2025-04-15
+347;986;Conferência;Sem pedido de compra;2025-03-13;2025-04-08
+348;988;Conferência;Divergencia de valor;2025-03-13;2025-03-18
+349;994;Conferência;Sem pedido de compra;2025-03-12;2025-03-24
+350;997;Conferência;sem pedido de compra ;2025-03-12;2025-04-03
+351;998;Ateste;Ateste pendente na área;2025-03-26;2025-03-27
+352;1000;Conferência;Divergência de valor;2025-03-14;2025-03-25
+353;1002;Conferência;Sem pedido de compra;2025-03-13;2025-04-03
+354;1005;Conferência;Sem pedido de compra;2025-03-13;2025-03-24
+355;1005;Ateste;Ateste pendente na área;2025-04-04;2025-04-15
+356;1007;Ateste;Ateste pendente na área;2025-03-27;2025-04-09
+357;1008;Conferência;Sem pedido de compra;2025-03-14;2025-04-02
+358;1008;Ateste;Ateste pendente na área;2025-04-11;2025-04-17
+359;1009;Ateste;Ateste pendente na área;2025-03-24;2025-04-16
+360;1012;Conferência;Sem pedido de compra;2025-03-13;2025-03-19
+361;1013;Ateste;Ateste pendente na área;2025-03-24;2025-03-25
+362;1014;Conferência;DIVERGÊNCIA DE VALOR;2025-03-13;2025-03-19
+363;1018;Conferência;Divergência de valor;2025-03-13;2025-03-20
+364;1020;Ateste;Ateste pendente na área;2025-03-26;2025-03-27
+365;1022;Fiscal;Dados fiscais incorretos;2025-03-19;2025-03-24
+366;1026;Ateste;Ateste pendente na área;2025-03-27;2025-03-31
+367;1035;Ateste;Ateste pendente na area;2025-03-28;2025-04-11
+368;1044;Conferência;SEM PEDIDO DE COMPRA;2025-03-14;2025-03-25
+369;1045;Conferência;Divergência de quantidade;2025-03-14;2025-03-25
+370;1048;Fiscal;Dados fiscais incorretos;2025-03-19;2025-04-02
+371;1050;Conferência;Sem pedido de compra;2025-03-14;2025-03-24
+372;1050;Ateste;Ateste pendente na área;2025-04-04;2025-04-09
+373;1059;Conferência;Sem pedido de compra;2025-03-18;2025-04-22
+374;1059;Ateste;Ateste pendente na área;2025-05-07;2025-05-12
+375;1060;Conferência;Divergência de quantidade;2025-03-17;2025-03-20
+376;1067;Conferência;DIVERGÊNCIA DE VALOR;2025-03-17;2025-03-21
+377;1068;Fiscal;Dados fiscais incorretos;2025-03-27;2025-04-02
+378;1070;Conferência;Sem pedido de compra;2025-03-18;2025-04-10
+379;1071;Conferência;Sem pedido de compra;2025-03-18;2025-03-26
+380;1071;Ateste;Ateste pendente na área;2025-04-07;2025-04-10
+381;1072;Conferência;Sem pedido de compra;2025-03-18;2025-03-26
+382;1072;Ateste;Ateste pendente na área;2025-04-07;2025-04-25
+383;1073;Fiscal;Dados fiscais incorretos ;2025-03-27;2025-04-04
+384;1074;Conferência;Sem pedido de compra;2025-03-17;2025-03-21
+385;1082;Conferência;Divergência de valor;2025-03-18;2025-03-19
+386;1083;Conferência;Sem pedido de compra;2025-03-19;2025-03-31
+387;1084;Fiscal;Dados fiscais incorretos;2025-03-28;2025-04-04
+388;1085;Fiscal;Dados fiscais incorretos;2025-03-28;2025-04-03
+389;1088;Conferência;Divergência de quantidade;2025-03-19;2025-03-21
+390;1096;Conferência;Divergência de quantidade;2025-03-19;2025-03-25
+391;1100;Ateste;Ateste pendente na área;2025-03-27;2025-03-31
+392;1103;Fiscal;Dados fiscais incorretos;2025-03-27;2025-04-04
+393;1105;Conferência;SEM PEDIDO DE COMPRA;2025-03-20;2025-04-14
+394;1105;Ateste;Ateste pendente na área;2025-04-29;2025-05-21
+395;1105;Fiscal;Dados fiscais incorretos;2025-05-21;2025-05-27
+396;1110;Conferência;Sem pedido de compra;2025-03-21;2025-04-04
+397;1111;Conferência;Sem pedido de compra;2025-03-19;2025-04-01
+398;1111;Ateste;Ateste pendente na área;2025-04-14;2025-04-16
+399;1118;Ateste;Ateste pendente na área;2025-03-28;2025-04-02
+400;1122;Fiscal;Dados fiscais incorretos;2025-03-31;2025-04-03
+401;1123;Fiscal;Dados fiscais incorretos;2025-03-26;2025-04-10
+402;1132;Conferência;Divergência de valor;2025-03-20;2025-03-24
+403;1135;Ateste;Ateste pendente na área;2025-04-01;2025-04-09
+404;1139;Conferência;Divergência de quantidade;2025-03-20;2025-04-01
+405;1141;Ateste;Ateste pendente na área;2025-04-01;2025-04-23
+406;1142;Conferência;Sem pedido de compra;2025-03-21;2025-04-16
+407;1142;Ateste;Ateste pendente na área;2025-05-02;2025-05-06
+408;1144;Ateste;Ateste pendente na área;2025-04-02;2025-04-08
+409;1147;Conferência;Sem pedido de compra;2025-03-24;2025-04-01
+410;1147;Ateste;Ateste pendente na área;2025-04-10;2025-04-25
+411;1148;Conferência;Divergência de quantidade;2025-03-21;2025-03-27
+412;1150;Ateste;Ateste pendente na área;2025-04-02;2025-04-09
+413;1155;Ateste;Ateste pendente na área;2025-04-04;2025-04-16
+414;1156;Ateste;Ateste pendente na área;2025-04-02;2025-04-04
+415;1159;Conferência;Divergencia de valor;2025-03-24;2025-03-27
+416;1162;Fiscal;Certidão do fornecedor vencida;2025-03-26;2025-03-28
+417;1163;Ateste;Ateste pendente na área;2025-04-03;2025-04-07
+418;1164;Ateste;Ateste pendente na área;2025-04-02;2025-04-09
+419;1165;Fiscal;Dados fiscais incorretos;2025-03-26;2025-03-31
+420;1169;Ateste;Ateste pendente na area;2025-04-03;2025-04-04
+421;1170;Ateste;Ateste pendente na área;2025-04-02;2025-04-08
+422;1171;Conferência;SEM PEDIDO DE COMPRA;2025-03-25;2025-04-22
+423;1171;Fiscal;Dados fiscais incorretos;2025-04-23;2025-04-28
+424;1175;Conferência;Divergência de valor;2025-03-26;2025-03-27
+425;1176;Ateste;Ateste pendente na área;2025-04-04;2025-04-08
+426;1186;Conferência;Divergência de quantidade;2025-03-26;2025-04-10
+427;1189;Conferência;Sem pedido de compra;2025-03-27;2025-04-09
+428;1189;Fiscal;Dados fiscais incorretos;2025-04-11;2025-04-24
+429;1201;Fiscal;Certidão do fornecedor vencida;2025-03-27;2025-04-08
+430;1204;Fiscal;Dados fiscais incorretos;2025-03-28;2025-04-08
+431;1207;Conferência;Sem pedido de compra;2025-03-27;2025-05-07
+432;1211;Conferência;Divergência de quantidade;2025-03-27;2025-04-08
+433;1212;Ateste;Ateste pendente na área;2025-04-07;2025-04-08
+434;1213;Conferência;Sem pedido de compra;2025-03-26;2025-04-08
+435;1215;Conferência;Sem pedido de compra;2025-03-26;2025-04-10
+436;1217;Conferência;Divergência de valor;2025-03-26;2025-04-04
+437;1219;Ateste;Ateste pendente na área;2025-04-04;2025-04-08
+438;1227;Fiscal;Dados fiscais incorretos;2025-04-04;2025-04-09
+439;1228;Conferência;Sem pedido de compra;2025-03-28;2025-04-17
+440;1228;Fiscal;Certidão do fornecedor vencida;2025-04-25;2025-05-15
+441;1231;Ateste;ATESTE PENDENTE;2025-04-07;2025-04-08
+442;1232;Conferência;Sem pedido de compra;2025-03-27;2025-04-07
+443;1232;Ateste;Ateste pendente na área;2025-04-17;2025-04-30
+444;1234;Conferência;Divergência de valor;2025-03-27;2025-03-31
+445;1237;Conferência;Divergência de quantidade;2025-03-28;2025-04-02
+446;1239;Fiscal;Dados fiscais incorretos ;2025-03-31;2025-04-23
+447;1240;Conferência;Divergência de valor;2025-03-27;2025-03-28
+448;1244;Conferência;sem pedido de compra ;2025-03-28;2025-04-09
+449;1247;Conferência;Sem pedido de compra;2025-03-28;2025-04-14
+450;1248;Conferência;Divergência de quantidade;2025-03-28;2025-04-03
+451;1250;Fiscal;Dados fiscais incorretos;2025-04-02;2025-04-07
+452;1255;Ateste;Ateste pendente na área;2025-04-08;2025-04-22
+453;1258;Ateste;Ateste pendente na área;2025-04-10;2025-04-16
+454;1263;Ateste;Ateste pendente na área;2025-04-11;2025-04-14
+455;1266;Ateste;Ateste pendente na área;2025-04-10;2025-04-23
+456;1268;Conferência;Sem pedido de compra;2025-04-01;2025-04-11
+457;1268;Ateste;Ateste pendente na área;2025-04-25;2025-04-28
+458;1269;Conferência;DIVERGÊNCIA DE VALOR;2025-03-31;2025-04-03
+459;1274;Ateste;Ateste pendente na área;2025-04-10;2025-04-22
+460;1277;Conferência;Divergência de valor;2025-03-31;2025-04-01
+461;1277;Ateste;Ateste pendente na área;2025-04-11;2025-04-24
+462;1279;Conferência;sem pedido de compra ;2025-03-31;2025-04-10
+463;1279;Ateste;Ateste pendente na área;2025-04-24;2025-05-05
+464;1280;Ateste;Ateste pendente na área;2025-04-11;2025-04-22
+465;1281;Conferência;Divergência de valor;2025-04-02;2025-04-07
+466;1283;Fiscal;Dados fiscais incorretos;2025-04-04;2025-04-17
+467;1284;Conferência;Sem pedido de compra;2025-04-02;2025-04-16
+468;1289;Ateste;Ateste pendente na área;2025-04-11;2025-04-14
+469;1290;Conferência;Sem pedido de compra;2025-04-01;2025-04-09
+470;1303;Conferência;Sem pedido de compra;2025-04-01;2025-04-09
+471;1304;Ateste;Ateste pendente na área;2025-04-15;2025-04-30
+472;1305;Fiscal;Certidão do fornecedor vencida;2025-04-07;2025-04-22
+473;1307;Conferência;Divergência de valor;2025-04-02;2025-04-08
+474;1312;Fiscal;Certidão do fornecedor vencida;2025-04-07;2025-04-11
+475;1313;Fiscal;Dados fiscais incorretos ;2025-04-11;2025-04-22
+476;1314;Conferência;Divergência de valor;2025-04-02;2025-04-16
+477;1319;Conferência;Sem pedido de compra;2025-04-03;2025-05-08
+478;1320;Fiscal;Dados fiscais incorretos;2025-04-11;2025-04-24
+479;1321;Conferência;Divergencia de valor;2025-04-03;2025-04-04
+480;1329;Conferência;Sem pedido de compra;2025-04-03;2025-04-15
+481;1339;Fiscal;Dados fiscais incorretos ;2025-04-08;2025-04-11
+482;1343;Conferência;Sem pedido;2025-04-03;2025-04-24
+483;1350;Conferência;SEM PEDIDO DE COMPRA;2025-04-04;2025-04-22
+484;1351;Conferência;Sem pedido de compra;2025-04-04;2025-04-30
+485;1358;Conferência;Divergência de valor;2025-04-04;2025-04-15
+486;1363;Ateste;Ateste pendente na área;2025-04-25;2025-05-05
+487;1373;Fiscal;Certidão do fornecedor vencida;2025-04-14;2025-04-16
+488;1374;Conferência;Sem pedido;2025-04-07;2025-04-15
+489;1374;Ateste;Ateste pendente na área;2025-04-29;2025-05-12
+490;1379;Ateste;Ateste pendente na área;2025-04-24;2025-04-30
+491;1380;Conferência;Sem pedido de compra;2025-04-07;2025-04-16
+492;1385;Fiscal;Certidão do fornecedor vencida;2025-04-09;2025-04-16
+493;1388;Conferência;Divergência de valor;2025-04-07;2025-04-14
+494;1395;Conferência;Sem pedido;2025-04-08;2025-04-17
+495;1398;Ateste;Ateste pendente na área;2025-04-22;2025-05-14
+496;1399;Conferência;Sem pedido de compra;2025-04-09;2025-04-30
+497;1399;Ateste;Ateste pendente na área;2025-05-12;2025-05-21
+498;1401;Conferência;Divergência de valor;2025-04-09;2025-04-22
+499;1403;Fiscal;Dados fiscais incorretos;2025-04-16;2025-04-25
+500;1407;Conferência;Divergência de valor;2025-04-08;2025-04-14
+501;1408;Fiscal;Dados fiscais incorretos;2025-04-11;2025-04-25
+502;1410;Ateste;Ateste pendente na área;2025-04-22;2025-05-09
+503;1417;Fiscal;Dados fiscais incorretos;2025-04-15;2025-04-28
+504;1419;Conferência;Sem pedido de compra;2025-04-09;2025-05-09
+505;1419;Ateste;Ateste pendente na área;2025-05-22;2025-06-11
+506;1421;Fiscal;Dados fiscais incorretos;2025-04-14;2025-04-22
+507;1431;Conferência;Sem pedido de compra;2025-04-10;2025-04-24
+508;1436;Conferência;Sem pedido;2025-04-11;2025-04-28
+509;1438;Conferência;Sem pedido de compra;2025-04-14;2025-04-23
+510;1439;Fiscal;Dados fiscais incorretos;2025-04-22;2025-04-30
+511;1440;Ateste;Ateste pendente na área;2025-04-24;2025-04-28
+512;1443;Conferência;Divergência de quantidade;2025-04-10;2025-04-14
+513;1445;Fiscal;Certidão do fornecedor vencida;2025-04-17;2025-04-30
+514;1448;Conferência;Divergencia de valor;2025-04-10;2025-04-11
+515;1457;Fiscal;Dados fiscais incorretos;2025-04-14;2025-04-22
+516;1458;Fiscal;Certidão do fornecedor vencida;2025-04-16;2025-04-28
+517;1461;Conferência;Sem pedido de compra;2025-04-14;2025-05-05
+518;1464;Fiscal;Dados fiscais incorretos;2025-04-17;2025-04-28
+519;1471;Conferência;Sem pedido de compra;2025-04-14;2025-04-24
+520;1471;Ateste;Ateste pendente na área;2025-05-06;2025-05-09
+521;1473;Conferência;Sem pedido de compra;2025-04-15;2025-04-24
+522;1480;Conferência;Sem pedido de compra;2025-04-14;2025-04-23
+523;1481;Conferência;Sem pedido de compra;2025-04-14;2025-04-29
+524;1484;Conferência;Divergência de valor;2025-04-14;2025-04-24
+525;1484;Ateste;Ateste pendente na área;2025-05-06;2025-05-08
+526;1485;Conferência;DIVERGÊNCIA DE VALOR;2025-04-14;2025-04-25
+527;1486;Conferência;Sem pedido de compra;2025-04-15;2025-05-07
+528;1488;Ateste;Ateste pendente na área;2025-04-28;2025-04-30
+529;1489;Conferência;Sem pedido de compra;2025-04-16;2025-05-05
+530;1489;Ateste;Ateste pendente na área;2025-05-15;2025-05-20
+531;1497;Ateste;Ateste pendente na área;2025-05-02;2025-05-05
+532;1499;Ateste;Ateste pendente na área;2025-04-29;2025-05-13
+533;1501;Fiscal;Dados fiscais incorretos;2025-04-23;2025-04-28
+534;1510;Fiscal;Certidão do fornecedor vencida;2025-04-25;2025-05-15
+535;1512;Conferência;Sem pedido;2025-04-17;2025-04-28
+536;1513;Conferência;Sem pedido de compra;2025-04-16;2025-05-06
+537;1513;Ateste;Ateste pendente na área;2025-05-20;2025-06-05
+538;1515;Fiscal;Dados fiscais incorretos;2025-04-24;2025-04-29
+539;1516;Fiscal;Dados fiscais incorretos;2025-04-24;2025-05-14
+540;1519;Conferência;Divergência de valor;2025-04-16;2025-04-24
+541;1522;Conferência;sem pedido de compra ;2025-04-16;2025-04-29
+542;1526;Conferência;Sem pedido de compra;2025-04-17;2025-04-30
+543;1526;Fiscal;Dados fiscais incorretos;2025-05-09;2025-05-23
+544;1528;Conferência;Sem pedido de compra;2025-04-22;2025-05-02
+545;1528;Ateste;Ateste pendente na área;2025-05-15;2025-05-19
+546;1532;Conferência;Divergência de quantidade;2025-04-17;2025-05-05
+547;1533;Fiscal;Dados fiscais incorretos;2025-04-29;2025-05-06
+548;1534;Ateste;Ateste pendente na área;2025-05-02;2025-05-09
+549;1538;Ateste;ATESTE PENDENTE;2025-05-02;2025-05-07
+550;1543;Conferência;Divergência de quantidade;2025-04-22;2025-04-23
+551;1545;Conferência;Sem pedido;2025-04-22;2025-04-30
+552;1545;Ateste;Ateste pendente na área;2025-05-12;2025-05-16
+553;1548;Fiscal;Certidão do fornecedor vencida;2025-04-28;2025-05-08
+554;1554;Conferência;Sem pedido de compra;2025-04-23;2025-05-07
+555;1556;Ateste;Ateste pendente na área;2025-05-02;2025-05-06
+556;1557;Fiscal;Certidão do fornecedor vencida;2025-04-28;2025-05-05
+557;1567;Conferência;SEM PEDIDO DE COMPRA;2025-04-22;2025-05-13
+558;1567;Fiscal;Dados fiscais incorretos ;2025-05-20;2025-06-03
+559;1570;Ateste;Ateste pendente na área;2025-05-06;2025-05-07
+560;1571;Conferência;Sem pedido de compra;2025-04-23;2025-04-30
+561;1577;Conferência;Divergência de valor;2025-04-23;2025-05-06
+562;1579;Fiscal;Certidão do fornecedor vencida;2025-04-29;2025-05-08
+563;1583;Ateste;Ateste pendente na área;2025-05-07;2025-05-21
+564;1588;Conferência;Divergência de valor;2025-04-23;2025-04-30
+565;1590;Conferência;Sem pedido de compra;2025-04-23;2025-05-07
+566;1590;Ateste;ATESTE PENDENTE;2025-05-19;2025-05-26
+567;1595;Ateste;Ateste pendente na área;2025-05-07;2025-05-12
+568;1602;Conferência;Sem pedido de compra;2025-04-25;2025-05-21
+569;1602;Ateste;Ateste pendente na área;2025-06-02;2025-07-15
+570;1609;Conferência;Divergência de valor;2025-04-24;2025-04-29
+571;1610;Ateste;Ateste pendente na área;2025-05-07;2025-05-09
+572;1611;Conferência;Sem pedido de compra;2025-04-24;2025-05-08
+573;1611;Ateste;Ateste pendente na área;2025-05-21;2025-06-12
+574;1616;Conferência;Sem pedido de compra;2025-04-28;2025-05-06
+575;1617;Ateste;Ateste pendente na área;2025-05-12;2025-05-19
+576;1618;Ateste;Ateste pendente na area;2025-05-09;2025-05-12
+577;1621;Conferência;Divergência de quantidade;2025-04-28;2025-04-30
+578;1622;Conferência;Divergencia de valor;2025-04-25;2025-05-08
+579;1625;Ateste;Ateste pendente na área;2025-05-07;2025-05-14
+580;1627;Ateste;Ateste pendente na área;2025-05-07;2025-05-28
+581;1628;Conferência;Sem pedido de compra;2025-04-28;2025-05-05
+582;1628;Ateste;Ateste pendente na área;2025-05-15;2025-06-09
+583;1628;Fiscal;Certidão do fornecedor vencida;2025-06-09;2025-06-23
+584;1629;Conferência;Divergência de quantidade;2025-04-25;2025-05-07
+585;1631;Conferência;Divergência de valor;2025-04-25;2025-05-02
+586;1632;Fiscal;Certidão do fornecedor vencida;2025-04-30;2025-05-15
+587;1638;Conferência;Divergência de quantidade;2025-04-28;2025-05-05
+588;1640;Conferência;Divergência de valor;2025-04-30;2025-05-06
+589;1641;Ateste;Ateste pendente na área;2025-05-12;2025-06-02
+590;1643;Ateste;ATESTE PENDENTE;2025-05-09;2025-05-20
+591;1644;Ateste;Ateste pendente na área;2025-05-08;2025-05-12
+592;1645;Conferência;Divergência de valor;2025-04-29;2025-05-20
+593;1646;Conferência;Divergência de quantidade;2025-04-28;2025-05-05
+594;1648;Conferência;Sem pedido de compra;2025-04-28;2025-05-14
+595;1651;Fiscal;Dados fiscais incorretos;2025-05-05;2025-05-16
+596;1662;Conferência;Sem pedido de compra;2025-04-29;2025-05-19
+597;1663;Ateste;Ateste pendente na área;2025-05-15;2025-05-19
+598;1671;Ateste;Ateste pendente na área;2025-05-09;2025-05-15
+599;1675;Ateste;ATESTE PENDENTE;2025-05-16;2025-05-30
+600;1683;Conferência;Sem pedido de compra;2025-04-30;2025-05-12
+601;1683;Ateste;Ateste pendente na área;2025-05-21;2025-06-03
+602;1685;Ateste;ATESTE PENDENTE;2025-05-14;2025-05-15
+603;1689;Fiscal;Certidão do fornecedor vencida;2025-05-07;2025-05-20
+604;1692;Ateste;Ateste pendente na área;2025-05-13;2025-05-19
+605;1693;Ateste;Ateste pendente na área;2025-05-14;2025-06-05
+606;1694;Conferência;Divergência de quantidade;2025-04-30;2025-05-06
+607;1701;Ateste;Ateste pendente na área;2025-05-13;2025-05-14
+608;1707;Ateste;Ateste pendente na área;2025-05-13;2025-05-16
+609;1708;Ateste;ATESTE PENDENTE;2025-05-13;2025-05-29
+610;1712;Fiscal;Dados fiscais incorretos;2025-05-08;2025-05-14
+611;1715;Conferência;Divergência de quantidade;2025-05-05;2025-05-08
+612;1716;Fiscal;Dados fiscais incorretos;2025-05-06;2025-05-09
+613;1719;Conferência;Sem pedido de compra;2025-05-02;2025-05-14
+614;1719;Ateste;Ateste pendente na área;2025-05-23;2025-06-05
+615;1725;Conferência;Sem pedido de compra;2025-05-05;2025-05-16
+616;1729;Conferência;sem pedido de compra ;2025-05-05;2025-05-09
+617;1730;Ateste;Ateste pendente na área;2025-05-14;2025-05-15
+618;1732;Conferência;Divergência de quantidade;2025-05-06;2025-05-09
+619;1733;Fiscal;Certidão do fornecedor vencida;2025-05-09;2025-05-14
+620;1736;Conferência;Sem pedido;2025-05-06;2025-05-14
+621;1737;Conferência;Divergência de quantidade;2025-05-05;2025-05-12
+622;1738;Conferência;Sem pedido de compra;2025-05-06;2025-05-14
+623;1738;Ateste;Ateste pendente na área;2025-05-23;2025-05-29
+624;1741;Conferência;Sem pedido de compra;2025-05-07;2025-05-22
+625;1744;Fiscal;Dados fiscais incorretos;2025-05-08;2025-05-14
+626;1746;Ateste;ATESTE PENDENTE;2025-05-20;2025-05-29
+627;1748;Fiscal;Certidão do fornecedor vencida;2025-05-07;2025-05-14
+628;1750;Conferência;Divergência de valor;2025-05-06;2025-05-27
+629;1750;Ateste;Ateste pendente na área;2025-06-05;2025-06-06
+630;1753;Conferência;Sem pedido de compra;2025-05-08;2025-05-22
+631;1753;Ateste;Ateste pendente na área;2025-06-03;2025-06-12
+632;1761;Fiscal;Dados fiscais incorretos;2025-05-12;2025-05-19
+633;1762;Conferência;Sem pedido de compra;2025-05-07;2025-06-05
+634;1764;Ateste;Ateste pendente na área;2025-05-21;2025-05-22
+635;1770;Conferência;Sem pedido de compra;2025-05-08;2025-05-19
+636;1770;Ateste;Ateste pendente na área;2025-05-28;2025-06-03
+637;1773;Conferência;Sem pedido de compra;2025-05-08;2025-06-05
+638;1776;Ateste;Ateste pendente na área;2025-05-20;2025-06-10
+639;1776;Fiscal;Certidão do fornecedor vencida;2025-06-10;2025-06-20
+640;1784;Conferência;Divergência de valor;2025-05-09;2025-05-12
+641;1786;Conferência;Sem pedido de compra;2025-05-08;2025-05-21
+642;1786;Ateste;Ateste pendente na área;2025-05-30;2025-06-25
+643;1787;Fiscal;Dados fiscais incorretos;2025-05-13;2025-06-06
+644;1788;Conferência;Sem pedido de compra;2025-05-08;2025-06-04
+645;1788;Ateste;Ateste pendente na área;2025-06-16;2025-07-18
+646;1789;Fiscal;Dados fiscais incorretos;2025-05-16;2025-05-21
+647;1791;Conferência;Sem pedido de compra;2025-05-08;2025-05-19
+648;1794;Conferência;Divergencia de valor;2025-05-08;2025-05-19
+649;1796;Ateste;Ateste pendente na área;2025-05-20;2025-06-11
+650;1797;Conferência;Sem pedido de compra;2025-05-08;2025-05-16
+651;1797;Ateste;Ateste pendente na área;2025-05-29;2025-06-11
+652;1801;Ateste;Ateste pendente na área;2025-05-20;2025-05-26
+653;1808;Conferência;Divergência de valor;2025-05-12;2025-05-14
+654;1808;Fiscal;Dados fiscais incorretos;2025-05-16;2025-05-28
+655;1810;Conferência;SEM PEDIDO DE COMPRA;2025-05-13;2025-05-21
+656;1810;Ateste;Ateste pendente na área;2025-06-02;2025-06-03
+657;1811;Fiscal;Dados fiscais incorretos;2025-05-13;2025-05-20
+658;1815;Ateste;Ateste pendente na área;2025-05-23;2025-05-26
+659;1824;Ateste;Ateste pendente na área;2025-05-26;2025-05-30
+660;1826;Conferência;Sem pedido de compra;2025-05-12;2025-05-23
+661;1826;Ateste;Ateste pendente na area;2025-06-04;2025-06-06
+662;1828;Ateste;Ateste pendente na área;2025-05-22;2025-05-23
+663;1834;Ateste;Ateste pendente na área;2025-05-26;2025-06-09
+664;1838;Ateste;Ateste pendente na área;2025-05-26;2025-05-27
+665;1841;Conferência;Sem pedido de compra;2025-05-15;2025-05-23
+666;1842;Ateste;Ateste pendente na área;2025-05-23;2025-05-27
+667;1845;Conferência;Sem pedido de compra;2025-05-14;2025-05-22
+668;1847;Conferência;Sem pedido de compra;2025-05-14;2025-06-02
+669;1852;Fiscal;Certidão do fornecedor vencida;2025-05-20;2025-05-29
+670;1854;Conferência;Sem pedido de compra;2025-05-14;2025-06-05
+671;1854;Ateste;Ateste pendente na área;2025-06-23;2025-07-09
+672;1856;Conferência;DIVERGÊNCIA DE VALOR;2025-05-15;2025-06-06
+673;1859;Conferência;Divergência de valor;2025-05-14;2025-05-20
+674;1860;Ateste;Ateste pendente na área;2025-05-26;2025-05-28
+675;1864;Conferência;Divergência de valor;2025-05-14;2025-05-15
+676;1865;Conferência;Sem pedido de compra;2025-05-15;2025-06-09
+677;1868;Conferência;Divergência de valor;2025-05-15;2025-05-19
+678;1875;Conferência;Sem pedido de compra;2025-05-15;2025-05-27
+679;1876;Conferência;Sem pedido de compra;2025-05-14;2025-05-20
+680;1876;Ateste;Ateste pendente na área;2025-05-29;2025-06-03
+681;1877;Conferência;Sem pedido de compra;2025-05-14;2025-05-22
+682;1881;Conferência;Sem pedido de compra;2025-05-14;2025-05-30
+683;1881;Ateste;Ateste pendente na área;2025-06-10;2025-06-27
+684;1884;Conferência;Divergência de quantidade;2025-05-15;2025-05-27
+685;1888;Conferência;Sem pedido de compra;2025-05-16;2025-05-23
+686;1891;Fiscal;Dados fiscais incorretos;2025-05-20;2025-05-23
+687;1892;Ateste;Ateste pendente na área;2025-05-26;2025-05-27
+688;1904;Fiscal;Certidão do fornecedor vencida;2025-05-22;2025-06-05
+689;1910;Conferência;Divergência de valor;2025-05-16;2025-05-27
+690;1913;Conferência;Divergência de valor;2025-05-16;2025-05-22
+691;1917;Ateste;Ateste pendente na área;2025-05-28;2025-05-29
+692;1918;Conferência;Sem pedido de compra;2025-05-16;2025-05-26
+693;1927;Ateste;Ateste pendente na área;2025-05-29;2025-05-30
+694;1931;Conferência;Sem pedido de compra;2025-05-19;2025-06-06
+695;1931;Ateste;Ateste pendente na área;2025-06-18;2025-06-24
+696;1931;Fiscal;Dados fiscais incorretos;2025-06-24;2025-06-27
+697;1934;Ateste;Ateste pendente na área;2025-06-04;2025-06-10
+698;1939;Ateste;Ateste pendente na área;2025-05-29;2025-05-30
+699;1940;Ateste;Ateste pendente na área;2025-05-30;2025-06-04
+700;1948;Fiscal;Dados fiscais incorretos;2025-05-21;2025-05-30
+701;1956;Conferência;Sem pedido de compra;2025-05-21;2025-06-06
+702;1961;Ateste;Ateste pendente na área;2025-05-30;2025-06-03
+703;1963;Conferência;Divergência de valor;2025-05-21;2025-05-27
+704;1966;Ateste;Ateste pendente na área;2025-05-30;2025-06-02
+705;1967;Ateste;Ateste pendente na área;2025-05-29;2025-06-13
+706;1968;Ateste;Ateste pendente na área;2025-05-30;2025-06-03
+707;1969;Conferência;DIVERGÊNCIA DE VALOR;2025-05-20;2025-05-22
+708;1971;Ateste;Ateste pendente na área;2025-05-30;2025-06-11
+709;1972;Ateste;Ateste pendente na área;2025-05-29;2025-06-05
+710;1973;Conferência;SEM PEDIDO DE COMPRA;2025-05-20;2025-05-28
+711;1975;Conferência;Sem pedido de compra;2025-05-21;2025-05-30
+712;1978;Fiscal;DADOS FISCAIS INCORRETOS;2025-05-27;2025-06-06
+713;1983;Ateste;Ateste pendente na área;2025-06-02;2025-06-03
+714;1984;Conferência;Divergência de quantidade;2025-05-21;2025-06-03
+715;1990;Conferência;Divergência de valor;2025-05-21;2025-06-04
+716;1998;Conferência;Divergência de valor;2025-05-23;2025-06-05
+717;2002;Ateste;Ateste pendente na área;2025-06-03;2025-06-04
+718;2003;Ateste;Ateste pendente na área;2025-06-03;2025-06-23
+719;2004;Conferência;Sem pedido de compra;2025-05-22;2025-06-12
+720;2004;Fiscal;Dados fiscais incorretos;2025-06-23;2025-06-27
+721;2005;Conferência;Sem pedido de compra;2025-05-23;2025-05-30
+722;2005;Ateste;Ateste pendente na área;2025-06-12;2025-06-24
+723;2006;Ateste;Ateste pendente na área;2025-06-03;2025-06-11
+724;2007;Conferência;Divergência de valor;2025-05-22;2025-05-27
+725;2008;Ateste;Ateste pendente na área;2025-06-02;2025-06-06
+726;2011;Conferência;sem pedido de compra ;2025-05-22;2025-05-28
+727;2011;Ateste;Ateste pendente na área;2025-06-10;2025-06-12
+728;2014;Ateste;Ateste pendente na area;2025-06-04;2025-06-05
+729;2015;Fiscal;DADOS FISCAIS INCORRETOS;2025-05-29;2025-06-04
+730;2031;Ateste;Ateste pendente na área;2025-06-05;2025-06-06
+731;2033;Conferência;Sem pedido de compra;2025-05-26;2025-06-12
+732;2033;Ateste;Ateste pendente na área;2025-06-25;2025-07-08
+733;2035;Conferência;Sem pedido de compra;2025-05-26;2025-06-09
+734;2040;Fiscal;DADOS FISCAIS INCORRETOS;2025-05-29;2025-06-03
+735;2041;Ateste;Ateste pendente na área;2025-06-05;2025-06-11
+736;2045;Conferência;Divergência de quantidade;2025-05-26;2025-05-28
+737;2051;Conferência;Sem pedido de compra;2025-05-26;2025-06-09
+738;2051;Ateste;ATESTE PENDENTE;2025-06-18;2025-06-25
+739;2057;Conferência;Divergência de valor;2025-05-26;2025-06-03
+740;2060;Conferência;Sem pedido de compra;2025-05-26;2025-06-10
+741;2060;Ateste;Ateste pendente na área;2025-06-20;2025-06-27
+742;2062;Fiscal;Certidão do fornecedor vencida;2025-05-28;2025-06-02
+743;2063;Ateste;Ateste pendente na área;2025-06-05;2025-06-30
+744;2063;Fiscal;Dados fiscais incorretos;2025-06-30;2025-07-07
+745;2064;Ateste;Ateste pendente na área;2025-06-06;2025-06-10
+746;2071;Conferência;Sem pedido de compra;2025-05-27;2025-06-18
+747;2071;Ateste;ATESTE PENDENTE;2025-06-30;2025-07-01
+748;2073;Conferência;Sem pedido de compra;2025-05-27;2025-06-11
+749;2076;Ateste;Ateste pendente na área;2025-06-06;2025-06-09
+750;2076;Fiscal;Dados fiscais incorretos;2025-06-09;2025-06-17
+751;2079;Conferência;Sem pedido de compra;2025-05-27;2025-06-11
+752;2082;Ateste;Ateste pendente na área;2025-06-05;2025-06-06
+753;2084;Fiscal;Certidão do fornecedor vencida;2025-05-30;2025-06-09
+754;2088;Conferência;Divergência de valor;2025-05-28;2025-06-05
+755;2090;Conferência;Sem pedido de compra;2025-05-27;2025-06-04
+756;2092;Conferência;Sem pedido de compra;2025-05-28;2025-06-20
+757;2092;Ateste;Ateste pendente na área;2025-07-03;2025-07-11
+758;2097;Fiscal;Certidão do fornecedor vencida;2025-06-03;2025-06-09
+759;2101;Conferência;Divergência de quantidade;2025-05-29;2025-06-02
+760;2101;Ateste;Ateste pendente na área;2025-06-11;2025-07-08
+761;2105;Ateste;Ateste pendente na área;2025-06-09;2025-06-17
+762;2107;Ateste;Ateste pendente na área;2025-06-11;2025-06-12
+763;2108;Conferência;Sem pedido de compra;2025-05-28;2025-06-11
+764;2112;Ateste;Ateste pendente na área;2025-06-10;2025-06-13
+765;2114;Conferência;Divergência de valor;2025-05-30;2025-06-04
+766;2118;Conferência;Sem pedido de compra;2025-05-29;2025-06-30
+767;2118;Ateste;Ateste pendente na área;2025-07-10;2025-07-17
+768;2123;Conferência;Divergência de valor;2025-05-29;2025-06-02
+769;2125;Conferência;Sem pedido de compra;2025-05-30;2025-06-16
+770;2125;Ateste;Ateste pendente na área;2025-06-27;2025-07-14
+771;2126;Conferência;Sem pedido de compra;2025-05-29;2025-06-05
+772;2136;Conferência;Divergencia de valor;2025-05-29;2025-06-06
+773;2136;Ateste;Ateste pendente na área;2025-06-18;2025-06-23
+774;2137;Conferência;Divergência de valor;2025-05-29;2025-06-04
+775;2140;Conferência;Sem pedido de compra;2025-06-02;2025-06-23
+776;2140;Ateste;Ateste pendente na área;2025-07-02;2025-07-08
+777;2143;Conferência;Sem pedido;2025-06-02;2025-06-17
+778;2143;Ateste;Ateste pendente na área;2025-07-02;2025-07-03
+779;2146;Conferência;Divergência de valor;2025-05-30;2025-06-12
+780;2149;Conferência;Sem pedido de compra;2025-05-30;2025-06-11
+781;2149;Fiscal;Certidão do fornecedor vencida;2025-06-17;2025-07-01
+782;2152;Ateste;ATESTE PENDENTE;2025-06-13;2025-06-25
+783;2167;Ateste;Ateste pendente na area;2025-06-12;2025-06-13
+784;2168;Conferência;Sem pedido de compra;2025-06-03;2025-07-02
+785;2171;Conferência;Sem pedido de compra;2025-06-03;2025-06-17
+786;2171;Ateste;Ateste pendente na área;2025-06-27;2025-07-07
+787;2175;Conferência;Divergência de valor;2025-06-03;2025-06-05
+788;2181;Conferência;Divergencia de valor;2025-06-02;2025-06-05
+789;2184;Conferência;Sem pedido de compra;2025-06-02;2025-06-10
+790;2184;Ateste;Ateste pendente na área;2025-06-23;2025-07-01
+791;2188;Fiscal;Certidão do fornecedor vencida;2025-06-05;2025-06-23
+792;2190;Conferência;Sem pedido de compra;2025-06-04;2025-06-24
+793;2190;Ateste;Ateste pendente na área;2025-07-04;2025-07-18
+794;2194;Conferência;Sem pedido de compra;2025-06-04;2025-06-16
+795;2195;Conferência;DIVERGÊNCIA DE VALOR;2025-06-04;2025-06-10
+796;2197;Fiscal;Dados fiscais incorretos ;2025-06-06;2025-06-16
+797;2199;Fiscal;Dados fiscais incorretos;2025-06-06;2025-06-18
+798;2204;Conferência;Divergência de valor;2025-06-04;2025-06-10
+799;2206;Conferência;Sem pedido de compra;2025-06-04;2025-06-11
+800;2207;Conferência;DIVERGÊNCIA DE VALOR;2025-06-05;2025-06-13
+801;2215;Ateste;Ateste pendente na área;2025-06-13;2025-06-25
+802;2218;Conferência;Sem pedido de compra;2025-06-05;2025-06-27
+803;2218;Ateste;Ateste pendente na área;2025-07-09;2025-07-16
+804;2219;Conferência;Divergência de valor;2025-06-05;2025-06-09
+805;2221;Conferência;DIVERGÊNCIA DE VALOR;2025-06-05;2025-06-09
+806;2232;Fiscal;Certidão do fornecedor vencida;2025-06-09;2025-06-13
+807;2233;Ateste;Ateste pendente na área;2025-06-16;2025-06-27
+808;2234;Conferência;Divergência de quantidade;2025-06-06;2025-06-10
+809;2236;Ateste;Ateste pendente na area;2025-06-17;2025-06-20
+810;2240;Conferência;Divergência de valor;2025-06-06;2025-06-10
+811;2251;Ateste;Ateste pendente na area;2025-06-17;2025-06-26
+812;2255;Conferência;Divergência de valor;2025-06-06;2025-06-11
+813;2257;Conferência;Sem pedido de compra;2025-06-06;2025-06-18
+814;2260;Conferência;Sem pedido;2025-06-10;2025-06-16
+815;2260;Ateste;Ateste pendente na área;2025-06-26;2025-07-08
+816;2261;Fiscal;Certidão do fornecedor vencida;2025-06-16;2025-07-03
+817;2262;Fiscal;Dados fiscais incorretos;2025-06-11;2025-06-13
+818;2268;Ateste;Ateste pendente na area;2025-06-18;2025-06-20
+819;2271;Conferência;Divergência de valor;2025-06-09;2025-06-17
+820;2277;Conferência;Sem pedido de compra;2025-06-06;2025-07-04
+821;2278;Conferência;Sem pedido de compra;2025-06-09;2025-07-04
+822;2278;Ateste;Ateste pendente na área;2025-07-15;2025-08-19
+823;2282;Conferência;Sem pedido de compra;2025-06-12;2025-06-20
+824;2284;Conferência;Sem pedido de compra;2025-06-10;2025-06-23
+825;2285;Ateste;Ateste pendente na área;2025-06-23;2025-07-08
+826;2287;Conferência;Sem pedido de compra;2025-06-09;2025-07-02
+827;2289;Conferência;Sem pedido de compra;2025-06-09;2025-06-13
+828;2289;Ateste;Ateste pendente na área;2025-06-26;2025-07-07
+829;2290;Ateste;Ateste pendente na área;2025-06-23;2025-07-01
+830;2291;Conferência;DIVERGÊNCIA DE VALOR;2025-06-10;2025-06-11
+831;2294;Conferência;Sem pedido de compra;2025-06-09;2025-06-18
+832;2294;Ateste;ATESTE PENDENTE;2025-07-01;2025-07-04
+833;2295;Ateste;Ateste pendente na área;2025-06-20;2025-07-01
+834;2299;Fiscal;Dados fiscais incorretos;2025-06-12;2025-06-25
+835;2300;Fiscal;Dados fiscais incorretos;2025-06-12;2025-06-27
+836;2314;Conferência;Divergência de valor;2025-06-10;2025-06-25
+837;2315;Fiscal;Dados fiscais incorretos;2025-06-20;2025-06-27
+838;2317;Fiscal;Dados fiscais incorretos;2025-06-18;2025-06-23
+839;2322;Conferência;Divergência de valor;2025-06-12;2025-06-20
+840;2323;Fiscal;Certidão do fornecedor vencida;2025-06-16;2025-06-23
+841;2326;Conferência;Sem pedido de compra;2025-06-10;2025-06-24
+842;2326;Ateste;Ateste pendente na área;2025-07-04;2025-07-18
+843;2327;Conferência;Sem pedido de compra;2025-06-11;2025-07-04
+844;2327;Ateste;Ateste pendente na área;2025-07-15;2025-07-22
+845;2328;Conferência;Sem pedido de compra;2025-06-12;2025-06-24
+846;2328;Ateste;Ateste pendente na area;2025-07-03;2025-07-07
+847;2330;Conferência;Divergência de quantidade;2025-06-12;2025-06-17
+848;2334;Fiscal;Dados fiscais incorretos;2025-06-18;2025-06-30
+849;2340;Conferência;Divergencia de valor;2025-06-12;2025-06-18
+850;2344;Fiscal;DADOS FISCAIS INCORRETOS;2025-06-20;2025-07-03
+851;2345;Conferência;Sem pedido de compra;2025-06-16;2025-07-10
+852;2351;Conferência;Divergência de valor;2025-06-12;2025-06-17
+853;2353;Conferência;Divergência de valor;2025-06-12;2025-06-17
+854;2356;Conferência;Divergência de valor;2025-06-13;2025-06-27
+855;2358;Conferência;Divergência de quantidade;2025-06-12;2025-06-17
+856;2364;Conferência;Sem pedido de compra;2025-06-12;2025-06-25
+857;2366;Ateste;Ateste pendente na área;2025-06-26;2025-06-30
+858;2367;Conferência;Sem pedido de compra;2025-06-13;2025-07-18
+859;2367;Ateste;Ateste pendente na área;2025-08-04;2025-08-27
+860;2369;Conferência;Divergência de valor;2025-06-13;2025-06-23
+861;2373;Fiscal;DADOS FISCAIS INCORRETOS;2025-06-18;2025-06-25
+862;2376;Ateste;Ateste pendente na area;2025-06-25;2025-06-27
+863;2379;Ateste;Ateste pendente na área;2025-06-26;2025-07-01
+864;2381;Conferência;Sem pedido de compra;2025-06-13;2025-06-26
+865;2386;Conferência;Sem pedido de compra;2025-06-16;2025-06-27
+866;2389;Fiscal;Dados fiscais incorretos;2025-06-24;2025-07-08
+867;2392;Conferência;Sem pedido de compra;2025-06-17;2025-07-03
+868;2399;Ateste;Ateste pendente na área;2025-06-30;2025-07-03
+869;2400;Ateste;Ateste pendente na área;2025-06-27;2025-07-04
+870;2403;Conferência;Sem pedido de compra;2025-06-17;2025-06-26
+871;2403;Ateste;Ateste pendente na área;2025-07-07;2025-07-08
+872;2407;Conferência;sem pedido de compra ;2025-06-17;2025-06-26
+873;2407;Ateste;Ateste pendente na area;2025-07-10;2025-07-29
+874;2410;Conferência;Divergência de valor;2025-06-17;2025-06-26
+875;2411;Conferência;Sem pedido de compra;2025-06-17;2025-07-02
+876;2411;Ateste;ATESTE PENDENTE;2025-07-14;2025-08-08
+877;2412;Conferência;Divergência de valor;2025-06-16;2025-06-17
+878;2412;Ateste;Ateste pendente na área;2025-06-30;2025-07-16
+879;2423;Conferência;Sem pedido de compra;2025-06-17;2025-06-25
+880;2423;Ateste;Ateste pendente na área;2025-07-08;2025-07-29
+881;2423;Fiscal;Certidão do fornecedor vencida;2025-07-29;2025-08-05
+882;2424;Ateste;ATESTE PENDENTE;2025-07-01;2025-07-02
+883;2425;Conferência;Divergência de valor;2025-06-17;2025-06-24
+884;2428;Fiscal;Certidão do fornecedor vencida;2025-06-23;2025-06-27
+885;2429;Conferência;Sem pedido de compra;2025-06-17;2025-07-10
+886;2430;Conferência;Sem pedido de compra;2025-06-20;2025-07-21
+887;2439;Conferência;Divergência de valor;2025-06-20;2025-06-27
+888;2440;Fiscal;Dados fiscais incorretos;2025-06-26;2025-07-02
+889;2442;Fiscal;Dados fiscais incorretos;2025-06-25;2025-07-01
+890;2443;Conferência;Sem pedido de compra;2025-06-17;2025-06-26
+891;2450;Conferência;Divergência de quantidade;2025-06-18;2025-06-24
+892;2452;Conferência;Divergencia de valor;2025-06-18;2025-06-27
+893;2453;Conferência;Sem pedido de compra;2025-06-18;2025-06-30
+894;2457;Conferência;Sem pedido de compra;2025-06-18;2025-07-11
+895;2462;Conferência;Sem pedido de compra;2025-06-20;2025-06-27
+896;2462;Ateste;Ateste pendente na área;2025-07-10;2025-07-11
+897;2465;Ateste;ATESTE PENDENTE;2025-07-01;2025-07-07
+898;2468;Ateste;Ateste pendente na área;2025-07-01;2025-07-07
+899;2486;Conferência;SEM PEDIDO DE COMPRA;2025-06-23;2025-07-25
+900;2488;Ateste;Ateste pendente na area;2025-07-02;2025-07-03
+901;2496;Conferência;Divergência de quantidade;2025-06-23;2025-06-25
+902;2496;Ateste;Ateste pendente na área;2025-07-04;2025-07-09
+903;2501;Conferência;Divergência de valor;2025-06-23;2025-06-25
+904;2503;Ateste;ATESTE PENDENTE;2025-07-03;2025-07-22
+905;2504;Conferência;Sem pedido de compra;2025-06-23;2025-07-03
+906;2504;Ateste;Ateste pendente na área;2025-07-16;2025-07-30
+907;2508;Conferência;Divergência de valor;2025-06-23;2025-06-25
+908;2511;Fiscal;Dados fiscais incorretos;2025-06-30;2025-07-08
+909;2512;Ateste;Ateste pendente na área;2025-07-04;2025-07-08
+910;2520;Ateste;Ateste pendente na área;2025-07-04;2025-07-14
+911;2526;Conferência;Divergência de valor;2025-06-24;2025-07-02
+912;2527;Conferência;Divergência de valor;2025-06-24;2025-07-02
+913;2527;Ateste;Ateste pendente na área;2025-07-16;2025-07-18
+914;2533;Conferência;Divergência de quantidade;2025-06-25;2025-06-27
+915;2536;Conferência;Sem pedido de compra;2025-06-26;2025-07-04
+916;2542;Ateste;ATESTE PENDENTE;2025-07-07;2025-07-30
+917;2544;Conferência;Sem pedido de compra;2025-06-25;2025-07-04
+918;2544;Ateste;Ateste pendente na área;2025-07-15;2025-08-06
+919;2546;Ateste;Ateste pendente na área;2025-07-08;2025-07-16
+920;2553;Conferência;SEM PEDIDO DE COMPRA;2025-06-26;2025-07-16
+921;2553;Ateste;Ateste pendente na área;2025-07-29;2025-08-14
+922;2554;Conferência;Sem pedido de compra;2025-06-25;2025-07-11
+923;2554;Ateste;Ateste pendente na área;2025-07-24;2025-07-25
+924;2556;Conferência;Divergência de valor;2025-06-26;2025-06-30
+925;2561;Fiscal;Dados fiscais incorretos;2025-06-30;2025-07-03
+926;2564;Conferência;Sem pedido de compra;2025-06-26;2025-07-04
+927;2566;Ateste;Ateste pendente na área;2025-07-07;2025-08-01
+928;2570;Ateste;Ateste pendente na área;2025-07-07;2025-07-16
+929;2572;Fiscal;Certidão do fornecedor vencida;2025-07-02;2025-07-09
+930;2573;Ateste;Ateste pendente na área;2025-07-10;2025-07-16
+931;2575;Ateste;Ateste pendente na área;2025-07-07;2025-07-09
+932;2578;Conferência;Sem pedido de compra;2025-06-27;2025-07-08
+933;2578;Ateste;Ateste pendente na área;2025-07-18;2025-07-22
+934;2581;Fiscal;Dados fiscais incorretos;2025-07-01;2025-07-08
+935;2583;Conferência;DIVERGÊNCIA DE VALOR;2025-06-27;2025-07-04
+936;2595;Conferência;SEM PEDIDO DE COMPRA;2025-06-27;2025-07-24
+937;2607;Ateste;Ateste pendente na área;2025-07-14;2025-07-18
+938;2610;Conferência;Sem pedido de compra;2025-06-30;2025-07-10
+939;2611;Conferência;Sem pedido de compra;2025-07-01;2025-07-15
+940;2619;Conferência;Sem pedido de compra;2025-06-30;2025-07-09
+941;2624;Conferência;Divergência de valor;2025-07-01;2025-07-04
+942;2626;Fiscal;Dados fiscais incorretos;2025-07-03;2025-07-11
+943;2628;Conferência;Divergência de valor;2025-07-01;2025-07-07
+944;2634;Fiscal;DADOS FISCAIS INCORRETOS;2025-07-07;2025-07-11
+945;2635;Conferência;Sem pedido de compra;2025-07-02;2025-07-29
+946;2636;Conferência;Sem pedido de compra;2025-07-01;2025-07-11
+947;2636;Ateste;Ateste pendente na área;2025-07-22;2025-07-23
+948;2646;Conferência;Sem pedido de compra;2025-07-02;2025-07-28
+949;2646;Ateste;Ateste pendente na área;2025-08-07;2025-08-15
+950;2651;Ateste;Ateste pendente na área;2025-07-11;2025-08-07
+951;2652;Ateste;ATESTE PENDENTE;2025-07-11;2025-07-17
+952;2653;Conferência;Divergência de valor;2025-07-01;2025-07-16
+953;2653;Ateste;Ateste pendente na area;2025-07-28;2025-07-30
+954;2654;Fiscal;Certidão do fornecedor vencida;2025-07-08;2025-07-14
+955;2655;Conferência;Sem pedido de compra;2025-07-02;2025-08-05
+956;2665;Ateste;Ateste pendente na area;2025-07-11;2025-07-14
+957;2666;Conferência;Divergência de quantidade;2025-07-02;2025-07-11
+958;2670;Fiscal;Certidão do fornecedor vencida;2025-07-04;2025-07-09
+959;2673;Conferência;Sem pedido de compra;2025-07-03;2025-07-17
+960;2674;Conferência;Divergência de valor;2025-07-02;2025-07-08
+961;2676;Fiscal;Dados fiscais incorretos;2025-07-08;2025-07-24
+962;2681;Conferência;sem pedido de compra ;2025-07-03;2025-07-23
+963;2681;Ateste;ATESTE PENDENTE;2025-08-06;2025-08-07
+964;2690;Conferência;Divergência de valor;2025-07-03;2025-07-08
+965;2702;Conferência;Sem pedido de compra;2025-07-04;2025-07-22
+966;2703;Conferência;Divergência de valor;2025-07-04;2025-07-11
+967;2707;Conferência;Sem pedido;2025-07-07;2025-07-21
+968;2707;Ateste;Ateste pendente na área;2025-08-01;2025-08-13
+969;2710;Conferência;Sem pedido;2025-07-07;2025-07-21
+970;2710;Ateste;ATESTE PENDENTE;2025-08-01;2025-08-06
+971;2712;Conferência;Sem pedido de compra;2025-07-04;2025-07-16
+972;2712;Ateste;Ateste pendente na área;2025-07-25;2025-08-07
+973;2714;Ateste;Ateste pendente na área;2025-07-18;2025-08-07
+974;2715;Ateste;Ateste pendente na área;2025-07-18;2025-07-21
+975;2715;Fiscal;DADOS FISCAIS INCORRETOS;2025-07-21;2025-08-01
+976;2720;Conferência;Divergência de valor;2025-07-08;2025-07-15
+977;2722;Ateste;ATESTE PENDENTE;2025-07-16;2025-07-18
+978;2723;Ateste;Ateste pendente na área;2025-07-17;2025-07-23
+979;2732;Conferência;Divergência de valor;2025-07-08;2025-07-21
+980;2734;Conferência;Sem pedido de compra;2025-07-07;2025-07-16
+981;2734;Ateste;Ateste pendente na área;2025-07-29;2025-08-20
+982;2735;Fiscal;Dados fiscais incorretos;2025-07-10;2025-07-17
+983;2738;Conferência;Divergência de quantidade;2025-07-08;2025-07-15
+984;2742;Conferência;Divergência de quantidade;2025-07-09;2025-07-11
+985;2745;Fiscal;Dados fiscais incorretos;2025-07-10;2025-07-28
+986;2746;Fiscal;Dados fiscais incorretos;2025-07-09;2025-07-18
+987;2749;Ateste;Ateste pendente na área;2025-07-18;2025-07-21
+988;2758;Ateste;Ateste pendente na área;2025-07-21;2025-07-30
+989;2760;Ateste;Ateste pendente na área;2025-07-21;2025-07-23
+990;2764;Conferência;Sem pedido de compra;2025-07-09;2025-07-28
+991;2766;Conferência;Divergência de quantidade;2025-07-10;2025-07-11
+992;2774;Ateste;Ateste pendente na área;2025-07-22;2025-08-12
+993;2776;Fiscal;Dados fiscais incorretos;2025-07-16;2025-07-24
+994;2777;Conferência;Divergência de quantidade;2025-07-09;2025-07-10
+995;2778;Ateste;Ateste pendente na área;2025-07-22;2025-07-24
+996;2780;Fiscal;Dados fiscais incorretos;2025-07-17;2025-07-23
+997;2781;Ateste;Ateste pendente na área;2025-07-24;2025-08-04
+998;2782;Conferência;Divergência de valor;2025-07-10;2025-08-04
+999;2785;Ateste;Ateste pendente na área;2025-07-22;2025-07-25
+1000;2792;Ateste;Ateste pendente na área;2025-07-25;2025-08-04
+1001;2793;Ateste;Ateste pendente na área;2025-07-24;2025-07-25
+1002;2796;Conferência;Divergência de valor;2025-07-10;2025-07-14
+1003;2798;Fiscal;DADOS FISCAIS INCORRETOS;2025-07-16;2025-07-23
+1004;2799;Fiscal;Dados fiscais incorretos;2025-07-17;2025-07-25
+1005;2802;Conferência;Sem pedido de compra;2025-07-11;2025-07-28
+1006;2802;Ateste;Ateste pendente na área;2025-08-08;2025-08-13
+1007;2803;Conferência;Divergência de valor;2025-07-14;2025-07-30
+1008;2805;Conferência;Sem pedido de compra;2025-07-11;2025-07-22
+1009;2809;Conferência;Divergencia de valor;2025-07-14;2025-07-16
+1010;2809;Ateste;Ateste pendente na área;2025-07-28;2025-07-29
+1011;2811;Ateste;Ateste pendente na área;2025-07-24;2025-07-25
+1012;2812;Conferência;Divergência de valor;2025-07-14;2025-07-16
+1013;2813;Ateste;Ateste pendente na área;2025-07-25;2025-07-30
+1014;2814;Fiscal;Dados fiscais incorretos;2025-07-16;2025-08-05
+1015;2819;Ateste;Ateste pendente na área;2025-07-24;2025-07-29
+1016;2824;Conferência;Sem pedido de compra;2025-07-14;2025-08-04
+1017;2829;Conferência;Sem pedido de compra;2025-07-14;2025-07-22
+1018;2834;Conferência;Sem pedido;2025-07-15;2025-08-01
+1019;2834;Ateste;Ateste pendente na área;2025-08-13;2025-09-08
+1020;2847;Conferência;Sem pedido;2025-07-14;2025-08-29
+1021;2849;Conferência;Sem pedido de compra;2025-07-14;2025-07-24
+1022;2850;Fiscal;Dados fiscais incorretos;2025-07-22;2025-07-29
+1023;2855;Conferência;Sem pedido de compra;2025-07-16;2025-09-03
+1024;2858;Conferência;Sem pedido de compra;2025-07-15;2025-07-29
+1025;2863;Ateste;ATESTE PENDENTE;2025-07-25;2025-07-29
+1026;2865;Fiscal;Dados fiscais incorretos;2025-07-22;2025-07-28
+1027;2868;Ateste;Ateste pendente na área;2025-07-24;2025-08-01
+1028;2869;Conferência;Sem pedido de compra;2025-07-15;2025-07-25
+1029;2870;Conferência;Sem pedido de compra;2025-07-15;2025-07-24
+1030;2874;Conferência;Sem pedido de compra;2025-07-15;2025-07-30
+1031;2874;Fiscal;Dados fiscais incorretos;2025-08-05;2025-08-12
+1032;2876;Ateste;Ateste pendente na area;2025-07-24;2025-07-25
+1033;2878;Conferência;Sem pedido de compra;2025-07-17;2025-09-02
+1034;2882;Ateste;Ateste pendente na área;2025-07-25;2025-08-04
+1035;2883;Ateste;Ateste pendente na área;2025-07-30;2025-08-01
+1036;2885;Fiscal;Dados fiscais incorretos;2025-07-23;2025-08-06
+1037;2886;Fiscal;Dados fiscais incorretos;2025-07-18;2025-07-28
+1038;2892;Conferência;Divergência de quantidade;2025-07-17;2025-07-21
+1039;2893;Fiscal;Dados fiscais incorretos;2025-07-23;2025-08-01
+1040;2896;Ateste;Ateste pendente na área;2025-07-28;2025-08-04
+1041;2899;Fiscal;Dados fiscais incorretos;2025-07-22;2025-07-28
+1042;2900;Conferência;Divergência de valor;2025-07-17;2025-07-22
+1043;2904;Fiscal;Dados fiscais incorretos ;2025-07-22;2025-08-06
+1044;2907;Conferência;Sem pedido de compra;2025-07-17;2025-08-06
+1045;2907;Ateste;Ateste pendente na área;2025-08-18;2025-10-02
+1046;2914;Ateste;Ateste pendente na área;2025-07-29;2025-08-01
+1047;2918;Conferência;Divergência de valor;2025-07-18;2025-07-28
+1048;2920;Ateste;Ateste pendente na área;2025-07-28;2025-07-30
+1049;2926;Ateste;Ateste pendente na área;2025-07-30;2025-08-06
+1050;2928;Conferência;Divergência de valor;2025-07-18;2025-07-24
+1051;2932;Conferência;Sem pedido de compra;2025-07-18;2025-07-30
+1052;2932;Ateste;Ateste pendente na área;2025-08-12;2025-09-16
+1053;2936;Fiscal;Dados fiscais incorretos;2025-07-24;2025-08-04
+1054;2942;Ateste;Ateste pendente na área;2025-07-30;2025-08-04
+1055;2947;Ateste;Ateste pendente na área;2025-08-01;2025-08-04
+1056;2951;Ateste;Ateste pendente na área;2025-08-04;2025-08-22
+1057;2957;Conferência;Divergência de valor;2025-07-22;2025-07-30
+1058;2957;Ateste;Ateste pendente na área;2025-08-14;2025-08-19
+1059;2959;Conferência;Sem pedido de compra;2025-07-21;2025-07-30
+1060;2959;Ateste;Ateste pendente na área;2025-08-12;2025-08-22
+1061;2961;Ateste;Ateste pendente na área;2025-07-30;2025-08-07
+1062;2962;Conferência;Divergência de valor;2025-07-23;2025-07-24
+1063;2963;Conferência;Sem pedido de compra;2025-07-22;2025-08-04
+1064;2964;Conferência;Sem pedido de compra;2025-07-23;2025-08-04
+1065;2964;Ateste;Ateste pendente na área;2025-08-13;2025-08-18
+1066;2967;Conferência;Divergência de valor;2025-07-22;2025-08-04
+1067;2968;Conferência;Sem pedido de compra;2025-07-22;2025-08-01
+1068;2971;Conferência;Sem pedido de compra;2025-07-23;2025-08-12
+1069;2973;Conferência;Divergência de valor;2025-07-24;2025-07-25
+1070;2978;Fiscal;Dados fiscais incorretos;2025-07-23;2025-08-08
+1071;2988;Conferência;Divergencia de valor;2025-07-23;2025-08-06
+1072;2989;Conferência;Divergência de valor;2025-07-23;2025-08-04
+1073;2994;Conferência;Divergência de valor;2025-07-23;2025-07-29
+1074;2994;Ateste;Ateste pendente na área;2025-08-08;2025-08-11
+1075;2999;Ateste;Ateste pendente na área;2025-08-05;2025-08-12
+1076;3002;Fiscal;Dados fiscais incorretos;2025-08-04;2025-08-08
+1077;3003;Conferência;Sem pedido de compra;2025-07-23;2025-07-30
+1078;3009;Fiscal;Certidão do fornecedor vencida;2025-08-05;2025-08-25
+1079;3012;Conferência;Divergência de valor;2025-07-25;2025-08-11
+1080;3012;Fiscal;Dados fiscais incorretos;2025-08-18;2025-08-25
+1081;3018;Ateste;Ateste pendente na área;2025-08-06;2025-08-15
+1082;3024;Conferência;Sem pedido de compra;2025-07-24;2025-08-01
+1083;3030;Conferência;Sem pedido de compra;2025-07-24;2025-08-20
+1084;3031;Ateste;Ateste pendente na área;2025-08-06;2025-08-14
+1085;3036;Conferência;SEM PEDIDO DE COMPRA;2025-07-28;2025-08-18
+1086;3043;Conferência;Sem pedido de compra;2025-07-28;2025-08-07
+1087;3045;Conferência;Sem pedido de compra;2025-07-25;2025-08-05
+1088;3046;Conferência;Divergência de valor;2025-07-28;2025-08-04
+1089;3049;Conferência;Divergência de valor;2025-07-28;2025-07-30
+1090;3051;Conferência;Sem pedido de compra;2025-07-25;2025-08-14
+1091;3052;Conferência;Sem pedido de compra;2025-07-25;2025-08-12
+1092;3057;Fiscal;Dados fiscais incorretos;2025-07-29;2025-08-07
+1093;3060;Ateste;Ateste pendente na área;2025-08-06;2025-08-07
+1094;3062;Ateste;ATESTE PENDENTE;2025-08-06;2025-08-13
+1095;3063;Conferência;Sem pedido de compra;2025-07-25;2025-08-12
+1096;3072;Ateste;Ateste pendente na área;2025-08-12;2025-08-13
+1097;3073;Ateste;Ateste pendente na area;2025-08-08;2025-08-12
+1098;3074;Conferência;SEM PEDIDO DE COMPRA;2025-07-28;2025-08-21
+1099;3076;Fiscal;Dados fiscais incorretos;2025-08-06;2025-08-12
+1100;3078;Conferência;Divergência de quantidade;2025-07-28;2025-07-29
+1101;3080;Conferência;Sem pedido;2025-07-28;2025-08-28
+1102;3081;Conferência;Divergência de quantidade;2025-07-29;2025-07-30
+1103;3089;Conferência;SEM PEDIDO DE COMPRA;2025-07-29;2025-08-12
+1104;3093;Ateste;Ateste pendente na área;2025-08-07;2025-08-11
+1105;3095;Conferência;sem pedido de compra ;2025-07-29;2025-08-11
+1106;3095;Ateste;Ateste pendente na área;2025-08-21;2025-09-03
+1107;3098;Ateste;Ateste pendente na área;2025-08-15;2025-08-18
+1108;3098;Fiscal;Dados fiscais incorretos;2025-08-18;2025-09-03
+1109;3100;Ateste;Ateste pendente na área;2025-08-12;2025-08-14
+1110;3105;Conferência;Sem pedido de compra;2025-07-29;2025-08-20
+1111;3105;Ateste;Ateste pendente na área;2025-09-01;2025-09-04
+1112;3111;Ateste;Ateste pendente na área;2025-08-12;2025-08-15
+1113;3112;Ateste;ATESTE PENDENTE;2025-08-13;2025-08-14
+1114;3119;Conferência;Sem pedido de compra;2025-07-30;2025-09-08
+1115;3120;Conferência;Sem pedido de compra;2025-08-01;2025-08-11
+1116;3122;Conferência;Divergência de valor;2025-07-30;2025-08-04
+1117;3131;Conferência;sem pedido de compra ;2025-08-01;2025-08-12
+1118;3139;Conferência;sem pedido de compra ;2025-08-01;2025-08-08
+1119;3139;Ateste;Ateste pendente na área;2025-08-20;2025-08-28
+1120;3141;Ateste;Ateste pendente na área;2025-08-14;2025-08-19
+1121;3143;Fiscal;Dados fiscais incorretos;2025-08-06;2025-08-14
+1122;3144;Conferência;Sem pedido de compra;2025-08-01;2025-08-18
+1123;3144;Ateste;ATESTE PENDENTE;2025-08-27;2025-10-06
+1124;3147;Conferência;Divergência de quantidade;2025-08-04;2025-08-11
+1125;3147;Ateste;Ateste pendente na área;2025-08-22;2025-08-25
+1126;3148;Fiscal;Dados fiscais incorretos;2025-08-07;2025-08-11
+1127;3151;Conferência;Divergência de valor;2025-08-04;2025-08-07
+1128;3151;Ateste;Ateste pendente na área;2025-08-19;2025-08-20
+1129;3152;Conferência;Divergência de valor;2025-08-01;2025-08-05
+1130;3152;Fiscal;Certidão do fornecedor vencida;2025-08-12;2025-08-25
+1131;3155;Conferência;SEM PEDIDO DE COMPRA;2025-08-04;2025-08-08
+1132;3155;Ateste;Ateste pendente na area;2025-08-20;2025-08-22
+1133;3159;Fiscal;Dados fiscais incorretos;2025-08-11;2025-08-13
+1134;3165;Conferência;DIVERGÊNCIA DE VALOR;2025-08-05;2025-08-08
+1135;3168;Conferência;SEM PEDIDO DE COMPRA;2025-08-06;2025-08-18
+1136;3171;Conferência;Divergência de valor;2025-08-05;2025-08-11
+1137;3174;Conferência;Sem pedido de compra;2025-08-05;2025-08-13
+1138;3174;Fiscal;Dados fiscais incorretos;2025-08-26;2025-08-29
+1139;3176;Conferência;Divergência de quantidade;2025-08-05;2025-08-07
+1140;3178;Conferência;Sem pedido de compra;2025-08-04;2025-08-21
+1141;3182;Conferência;Divergência de valor;2025-08-05;2025-08-06
+1142;3184;Conferência;sem pedido de compra ;2025-08-05;2025-08-28
+1143;3184;Ateste;Ateste pendente na área;2025-09-08;2025-09-11
+1144;3190;Conferência;Sem pedido de compra;2025-08-05;2025-08-14
+1145;3190;Ateste;Ateste pendente na área;2025-08-29;2025-09-01
+1146;3194;Conferência;Divergência de valor;2025-08-05;2025-08-11
+1147;3195;Ateste;Ateste pendente na área;2025-08-18;2025-08-21
+1148;3196;Fiscal;DADOS FISCAIS INCORRETOS;2025-08-08;2025-08-14
+1149;3201;Conferência;Divergência de valor;2025-08-06;2025-08-11
+1150;3207;Fiscal;Dados fiscais incorretos;2025-08-11;2025-08-21
+1151;3218;Conferência;Divergência de quantidade;2025-08-07;2025-08-28
+1152;3219;Conferência;Sem pedido de compra;2025-08-07;2025-08-20
+1153;3219;Ateste;Ateste pendente na área;2025-09-01;2025-09-11
+1154;3221;Conferência;Divergência de quantidade;2025-08-08;2025-08-13
+1155;3222;Conferência;Sem pedido;2025-08-08;2025-08-26
+1156;3228;Ateste;Ateste pendente na área;2025-08-20;2025-08-25
+1157;3231;Ateste;ATESTE PENDENTE;2025-08-18;2025-08-19
+1158;3233;Ateste;Ateste pendente na área;2025-08-18;2025-08-20
+1159;3235;Conferência;Sem pedido de compra;2025-08-08;2025-08-18
+1160;3238;Ateste;Ateste pendente na área;2025-08-22;2025-08-29
+1161;3238;Fiscal;Dados fiscais incorretos;2025-08-29;2025-09-09
+1162;3239;Conferência;Sem pedido de compra;2025-08-08;2025-08-21
+1163;3239;Fiscal;Dados fiscais incorretos;2025-09-02;2025-09-09
+1164;3243;Fiscal;Dados fiscais incorretos;2025-08-12;2025-08-21
+1165;3245;Conferência;Sem pedido;2025-08-08;2025-08-25
+1166;3245;Ateste;Ateste pendente na área;2025-09-04;2025-09-08
+1167;3246;Conferência;Divergência de quantidade;2025-08-11;2025-08-15
+1168;3250;Conferência;Sem pedido de compra;2025-08-12;2025-09-17
+1169;3250;Ateste;Ateste pendente na área;2025-09-26;2025-10-03
+1170;3251;Conferência;Sem pedido de compra;2025-08-11;2025-08-27
+1171;3253;Ateste;Ateste pendente na área;2025-08-22;2025-08-29
+1172;3257;Ateste;ATESTE PENDENTE;2025-08-22;2025-08-25
+1173;3258;Conferência;Divergência de valor;2025-08-11;2025-08-18
+1174;3258;Fiscal;Certidão do fornecedor vencida;2025-08-21;2025-08-27
+1175;3260;Ateste;Ateste pendente na área;2025-08-25;2025-09-11
+1176;3262;Conferência;Divergência de quantidade;2025-08-11;2025-08-14
+1177;3266;Conferência;Sem pedido de compra;2025-08-13;2025-08-22
+1178;3266;Ateste;Ateste pendente na área;2025-09-04;2025-09-18
+1179;3267;Ateste;ATESTE PENDENTE;2025-08-22;2025-08-26
+1180;3274;Conferência;Sem pedido de compra;2025-08-12;2025-08-29
+1181;3281;Conferência;Sem pedido de compra;2025-08-12;2025-08-21
+1182;3283;Conferência;Divergência de valor;2025-08-12;2025-08-14
+1183;3284;Fiscal;Dados fiscais incorretos ;2025-08-14;2025-08-26
+1184;3290;Conferência;Sem pedido;2025-08-12;2025-08-26
+1185;3290;Ateste;Ateste pendente na área;2025-09-04;2025-09-11
+1186;3295;Conferência;Divergência de valor;2025-08-14;2025-08-19
+1187;3300;Ateste;Ateste pendente na área;2025-08-28;2025-09-12
+1188;3302;Conferência;Divergência de valor;2025-08-13;2025-08-15
+1189;3305;Conferência;Sem pedido de compra;2025-08-13;2025-08-22
+1190;3305;Ateste;Ateste pendente na área;2025-09-03;2025-09-10
+1191;3306;Conferência;sem pedido de compra ;2025-08-14;2025-08-28
+1192;3310;Conferência;Sem pedido de compra;2025-08-14;2025-09-12
+1193;3312;Conferência;Divergência de quantidade;2025-08-13;2025-08-14
+1194;3314;Conferência;Sem pedido de compra;2025-08-13;2025-08-26
+1195;3316;Fiscal;Dados fiscais incorretos;2025-08-20;2025-08-25
+1196;3321;Fiscal;Dados fiscais incorretos;2025-08-19;2025-08-21
+1197;3324;Conferência;Sem pedido de compra;2025-08-14;2025-08-28
+1198;3324;Ateste;Ateste pendente na área;2025-09-10;2025-09-12
+1199;3326;Fiscal;Dados fiscais incorretos;2025-08-20;2025-08-25
+1200;3327;Conferência;Sem pedido;2025-08-14;2025-08-29
+1201;3332;Conferência;Divergencia de valor;2025-08-15;2025-08-21
+1202;3332;Fiscal;Dados fiscais incorretos;2025-08-27;2025-09-08
+1203;3333;Ateste;Ateste pendente na área;2025-08-26;2025-09-02
+1204;3337;Conferência;Sem pedido de compra;2025-08-18;2025-08-26
+1205;3338;Conferência;Divergência de valor;2025-08-18;2025-08-22
+1206;3338;Fiscal;Dados fiscais incorretos ;2025-08-25;2025-09-15
+1207;3343;Fiscal;Dados fiscais incorretos;2025-08-19;2025-08-26
+1208;3346;Ateste;Ateste pendente na área;2025-08-28;2025-08-29
+1209;3348;Conferência;SEM PEDIDO DE COMPRA;2025-08-15;2025-09-04
+1210;3348;Ateste;Ateste pendente na área;2025-09-16;2025-09-22
+1211;3352;Conferência;Divergência de valor;2025-08-19;2025-09-01
+1212;3361;Conferência;Divergência de valor;2025-08-19;2025-08-25
+1213;3365;Fiscal;Certidão do fornecedor vencida;2025-08-27;2025-09-05
+1214;3366;Conferência;Sem pedido de compra;2025-08-18;2025-09-08
+1215;3371;Conferência;Divergência de valor;2025-08-18;2025-08-26
+1216;3372;Fiscal;Certidão do fornecedor vencida;2025-08-27;2025-09-01
+1217;3380;Conferência;Divergência de quantidade;2025-08-18;2025-08-21
+1218;3381;Conferência;Sem pedido;2025-08-18;2025-09-12
+1219;3382;Conferência;Divergência de valor;2025-08-19;2025-08-28
+1220;3384;Fiscal;Certidão do fornecedor vencida;2025-08-25;2025-08-28
+1221;3389;Conferência;Divergência de valor;2025-08-20;2025-08-27
+1222;3389;Fiscal;Certidão do fornecedor vencida;2025-09-03;2025-09-09
+1223;3400;Ateste;Ateste pendente na área;2025-09-03;2025-09-17
+1224;3401;Conferência;DIVERGÊNCIA DE VALOR;2025-08-21;2025-08-25
+1225;3403;Ateste;ATESTE PENDENTE;2025-09-02;2025-09-19
+1226;3404;Fiscal;Certidão do fornecedor vencida;2025-08-21;2025-09-01
+1227;3405;Conferência;Divergência de valor;2025-08-19;2025-09-04
+1228;3407;Ateste;ATESTE PENDENTE;2025-09-01;2025-09-04
+1229;3411;Ateste;Ateste pendente na área;2025-09-02;2025-09-03
+1230;3412;Conferência;Sem pedido de compra;2025-08-20;2025-09-10
+1231;3412;Fiscal;Certidão do fornecedor vencida;2025-09-15;2025-09-23
+1232;3417;Ateste;Ateste pendente na área;2025-09-04;2025-09-08
+1233;3418;Fiscal;Certidão do fornecedor vencida;2025-09-01;2025-09-15
+1234;3419;Fiscal;Certidão do fornecedor vencida;2025-08-26;2025-09-11
+1235;3423;Ateste;Ateste pendente na área;2025-09-01;2025-09-05
+1236;3424;Conferência;Sem pedido de compra;2025-08-20;2025-09-18
+1237;3425;Ateste;ATESTE PENDENTE;2025-09-01;2025-09-09
+1238;3425;Fiscal;Certidão do fornecedor vencida;2025-09-09;2025-09-26
+1239;3429;Ateste;Ateste pendente na área;2025-09-03;2025-09-09
+1240;3429;Fiscal;Dados fiscais incorretos;2025-09-09;2025-10-02
+1241;3431;Ateste;ATESTE PENDENTE;2025-09-02;2025-09-03
+1242;3435;Conferência;Sem pedido de compra;2025-08-22;2025-09-09
+1243;3435;Ateste;Ateste pendente na área;2025-09-24;2025-09-25
+1244;3438;Ateste;Ateste pendente na área;2025-09-02;2025-09-03
+1245;3441;Conferência;Sem pedido de compra;2025-08-21;2025-09-02
+1246;3441;Fiscal;Dados fiscais incorretos;2025-09-04;2025-09-12
+1247;3450;Conferência;Divergência de valor;2025-08-22;2025-09-11
+1248;3454;Conferência;Divergência de quantidade;2025-08-25;2025-09-03
+1249;3455;Conferência;Sem pedido de compra;2025-08-25;2025-09-10
+1250;3455;Ateste;Ateste pendente na área;2025-09-22;2025-10-17
+1251;3461;Conferência;Sem pedido de compra;2025-08-22;2025-09-04
+1252;3463;Ateste;Ateste pendente na área;2025-09-03;2025-09-16
+1253;3464;Ateste;Ateste pendente na área;2025-09-03;2025-10-13
+1254;3465;Fiscal;Dados fiscais incorretos;2025-08-29;2025-09-08
+1255;3466;Conferência;Divergência de quantidade;2025-08-26;2025-08-29
+1256;3467;Fiscal;Dados fiscais incorretos ;2025-08-28;2025-09-02
+1257;3473;Conferência;Divergência de quantidade;2025-08-22;2025-08-25
+1258;3474;Ateste;Ateste pendente na área;2025-09-11;2025-10-06
+1259;3476;Ateste;Ateste pendente na area;2025-09-04;2025-09-05
+1260;3480;Conferência;Divergência de valor;2025-08-26;2025-09-01
+1261;3485;Conferência;Sem pedido de compra;2025-08-25;2025-09-02
+1262;3500;Ateste;Ateste pendente na área;2025-09-04;2025-09-26
+1263;3502;Conferência;Divergência de quantidade;2025-08-26;2025-09-04
+1264;3503;Conferência;DIVERGÊNCIA DE VALOR;2025-08-26;2025-08-29
+1265;3504;Ateste;ATESTE PENDENTE;2025-09-08;2025-09-10
+1266;3506;Ateste;Ateste pendente na área;2025-09-05;2025-09-18
+1267;3509;Ateste;Ateste pendente na área;2025-09-08;2025-09-10
+1268;3510;Conferência;Sem pedido de compra;2025-08-27;2025-09-09
+1269;3510;Ateste;Ateste pendente na área;2025-09-19;2025-09-24
+1270;3511;Ateste;Ateste pendente na área;2025-09-05;2025-09-08
+1271;3513;Conferência;Divergência de quantidade;2025-08-27;2025-09-03
+1272;3515;Conferência;Sem pedido de compra;2025-08-26;2025-09-09
+1273;3519;Ateste;Ateste pendente na área;2025-09-05;2025-09-15
+1274;3520;Conferência;Sem pedido de compra;2025-08-26;2025-09-12
+1275;3520;Ateste;ATESTE PENDENTE;2025-09-29;2025-10-01
+1276;3520;Fiscal;Dados fiscais incorretos;2025-10-01;2025-10-17
+1277;3521;Ateste;Ateste pendente na área;2025-09-09;2025-09-16
+1278;3531;Conferência;Divergência de valor;2025-08-27;2025-09-04
+1279;3531;Fiscal;Dados fiscais incorretos;2025-09-15;2025-09-19
+1280;3533;Conferência;Divergência de quantidade;2025-08-27;2025-09-04
+1281;3534;Fiscal;Dados fiscais incorretos;2025-09-02;2025-09-09
+1282;3536;Ateste;Ateste pendente na área;2025-09-09;2025-09-17
+1283;3546;Conferência;Divergência de quantidade;2025-08-27;2025-09-01
+1284;3554;Ateste;Ateste pendente na area;2025-09-10;2025-09-11
+1285;3556;Conferência;Sem pedido de compra;2025-08-28;2025-09-17
+1286;3562;Ateste;Ateste pendente na área;2025-09-09;2025-09-10
+1287;3563;Conferência;Sem pedido de compra;2025-08-29;2025-09-17
+1288;3563;Ateste;Ateste pendente na área;2025-09-29;2025-10-21
+1289;3566;Ateste;Ateste pendente na área;2025-09-11;2025-09-15
+1290;3567;Conferência;Sem pedido de compra;2025-08-29;2025-09-05
+1291;3569;Fiscal;Dados fiscais incorretos;2025-09-03;2025-09-11
+1292;3570;Fiscal;Dados fiscais incorretos;2025-09-02;2025-09-05
+1293;3572;Conferência;Divergência de valor;2025-08-29;2025-09-04
+1294;3581;Conferência;DIVERGÊNCIA DE VALOR;2025-09-01;2025-09-02
+1295;3581;Ateste;Ateste pendente na área;2025-09-15;2025-09-18
+1296;3582;Fiscal;Dados fiscais incorretos;2025-09-02;2025-09-10
+1297;3586;Conferência;Divergência de quantidade;2025-08-29;2025-09-03
+1298;3586;Ateste;Ateste pendente na área;2025-09-16;2025-09-19
+1299;3588;Ateste;Ateste pendente na área;2025-09-10;2025-09-12
+1300;3590;Ateste;Ateste pendente na área;2025-09-15;2025-10-02
+1301;3593;Conferência;Divergência de quantidade;2025-09-01;2025-09-02
+1302;3595;Ateste;Ateste pendente na área;2025-09-10;2025-10-06
+1303;3600;Ateste;Ateste pendente na área;2025-09-12;2025-09-23
+1304;3602;Conferência;Divergência de quantidade;2025-09-01;2025-09-03
+1305;3602;Ateste;Ateste pendente na área;2025-09-15;2025-09-16
+1306;3604;Ateste;ATESTE PENDENTE;2025-09-12;2025-09-15
+1307;3604;Fiscal;Dados fiscais incorretos ;2025-09-15;2025-09-25
+1308;3606;Conferência;Sem pedido de compra;2025-09-01;2025-10-03
+1309;3606;Ateste;Ateste pendente na área;2025-10-16;2025-11-07
+1310;3608;Fiscal;Dados fiscais incorretos;2025-09-04;2025-09-12
+1311;3609;Ateste;Ateste pendente na área;2025-09-12;2025-10-10
+1312;3610;Conferência;Sem pedido de compra;2025-09-01;2025-09-09
+1313;3616;Ateste;Ateste pendente na área;2025-09-12;2025-09-16
+1314;3617;Conferência;Sem pedido de compra;2025-09-02;2025-09-12
+1315;3623;Conferência;Divergência de valor;2025-09-03;2025-09-11
+1316;3625;Conferência;Divergência de valor;2025-09-02;2025-09-08
+1317;3627;Ateste;Ateste pendente na área;2025-09-12;2025-09-16
+1318;3630;Conferência;Sem pedido de compra;2025-09-02;2025-09-16
+1319;3630;Ateste;Ateste pendente na área;2025-09-25;2025-09-30
+1320;3631;Conferência;SEM PEDIDO DE COMPRA;2025-09-02;2025-09-17
+1321;3631;Ateste;Ateste pendente na área;2025-09-29;2025-10-28
+1322;3634;Ateste;Ateste pendente na área;2025-09-16;2025-09-19
+1323;3635;Fiscal;Dados fiscais incorretos;2025-09-10;2025-09-15
+1324;3642;Ateste;Ateste pendente na área;2025-09-15;2025-09-18
+1325;3643;Ateste;Ateste pendente na área;2025-09-17;2025-09-23
+1326;3643;Fiscal;Dados fiscais incorretos;2025-09-23;2025-09-30
+1327;3644;Conferência;Sem pedido de compra;2025-09-03;2025-09-23
+1328;3645;Ateste;Ateste pendente na área;2025-09-15;2025-09-23
+1329;3648;Conferência;Divergencia de valor;2025-09-04;2025-09-15
+1330;3648;Ateste;Ateste pendente na área;2025-09-29;2025-10-13
+1331;3649;Fiscal;Dados fiscais incorretos;2025-09-10;2025-09-16
+1332;3650;Conferência;Divergência de valor;2025-09-03;2025-09-11
+1333;3650;Ateste;ATESTE PENDENTE;2025-09-26;2025-10-01
+1334;3652;Ateste;Ateste pendente na area;2025-09-17;2025-09-29
+1335;3656;Conferência;Sem pedido de compra;2025-09-04;2025-09-25
+1336;3656;Ateste;Ateste pendente na área;2025-10-08;2025-12-26
+1337;3657;Ateste;Ateste pendente na área;2025-09-17;2025-09-22
+1338;3658;Fiscal;Dados fiscais incorretos ;2025-09-10;2025-09-16
+1339;3660;Conferência;Sem pedido de compra;2025-09-05;2025-09-29
+1340;3666;Conferência;Divergência de quantidade;2025-09-05;2025-09-11
+1341;3667;Ateste;Ateste pendente na área;2025-09-16;2025-09-18
+1342;3669;Conferência;Sem pedido de compra;2025-09-04;2025-09-15
+1343;3669;Ateste;Ateste pendente na área;2025-09-25;2025-09-26
+1344;3673;Fiscal;Dados fiscais incorretos;2025-09-11;2025-10-01
+1345;3674;Conferência;Sem pedido de compra;2025-09-08;2025-09-18
+1346;3680;Ateste;Ateste pendente na área;2025-09-16;2025-09-17
+1347;3681;Conferência;Sem pedido de compra;2025-09-05;2025-09-22
+1348;3683;Ateste;Ateste pendente na área;2025-09-16;2025-09-25
+1349;3684;Ateste;Ateste pendente na área;2025-09-17;2025-10-07
+1350;3688;Ateste;Ateste pendente na área;2025-09-16;2025-10-20
+1351;3690;Ateste;Ateste pendente na área;2025-09-22;2025-10-10
+1352;3691;Ateste;Ateste pendente na área;2025-09-16;2025-10-01
+1353;3693;Conferência;Sem pedido de compra;2025-09-08;2025-10-09
+1354;3693;Ateste;Ateste pendente na área;2025-10-21;2025-10-22
+1355;3694;Conferência;Divergência de valor;2025-09-09;2025-09-11
+1356;3698;Conferência;Divergência de valor;2025-09-08;2025-09-17
+1357;3702;Fiscal;Dados fiscais incorretos;2025-09-16;2025-09-23
+1358;3704;Conferência;Sem pedido de compra;2025-09-08;2025-09-19
+1359;3704;Ateste;Ateste pendente na area;2025-09-30;2025-10-03
+1360;3707;Fiscal;Dados fiscais incorretos;2025-09-10;2025-09-19
+1361;3713;Ateste;Ateste pendente na área;2025-09-19;2025-10-10
+1362;3715;Ateste;ATESTE PENDENTE;2025-09-22;2025-09-23
+1363;3716;Ateste;Ateste pendente na area;2025-09-19;2025-09-26
+1364;3716;Fiscal;Dados fiscais incorretos;2025-09-26;2025-10-03
+1365;3723;Conferência;sem pedido de compra ;2025-09-10;2025-09-24
+1366;3723;Ateste;Ateste pendente na area;2025-10-06;2025-10-16
+1367;3726;Fiscal;Certidão do fornecedor vencida;2025-09-15;2025-09-18
+1368;3727;Conferência;Divergência de quantidade;2025-09-10;2025-09-15
+1369;3728;Ateste;Ateste pendente na area;2025-09-26;2025-10-08
+1370;3733;Ateste;Ateste pendente na área;2025-09-22;2025-09-23
+1371;3740;Fiscal;Dados fiscais incorretos;2025-09-17;2025-09-22
+1372;3742;Fiscal;Dados fiscais incorretos;2025-09-16;2025-09-30
+1373;3744;Conferência;Sem pedido de compra;2025-09-10;2025-10-07
+1374;3744;Ateste;Ateste pendente na area;2025-10-16;2025-10-20
+1375;3745;Conferência;Divergência de valor;2025-09-10;2025-09-15
+1376;3750;Ateste;Ateste pendente na área;2025-09-23;2025-10-03
+1377;3752;Ateste;Ateste pendente na área;2025-09-22;2025-09-26
+1378;3754;Ateste;Ateste pendente na área;2025-09-23;2025-10-21
+1379;3755;Conferência;Sem pedido de compra;2025-09-15;2025-10-01
+1380;3756;Ateste;ATESTE PENDENTE;2025-09-23;2025-09-25
+1381;3758;Ateste;Ateste pendente na área;2025-09-22;2025-10-10
+1382;3759;Conferência;Sem pedido de compra;2025-09-11;2025-09-29
+1383;3759;Fiscal;Dados fiscais incorretos;2025-10-03;2025-10-07
+1384;3763;Ateste;Ateste pendente na área;2025-09-24;2025-10-20
+1385;3764;Fiscal;Dados fiscais incorretos;2025-09-19;2025-10-01
+1386;3771;Fiscal;Dados fiscais incorretos ;2025-09-18;2025-09-24
+1387;3779;Ateste;Ateste pendente na área;2025-09-24;2025-10-06
+1388;3781;Fiscal;Dados fiscais incorretos;2025-09-17;2025-09-23
+1389;3782;Conferência;Sem pedido de compra;2025-09-11;2025-10-09
+1390;3783;Ateste;Ateste pendente na área;2025-09-23;2025-09-24
+1391;3784;Conferência;SEM PEDIDO DE COMPRA;2025-09-12;2025-09-25
+1392;3784;Ateste;Ateste pendente na área;2025-10-07;2025-10-14
+1393;3789;Ateste;Ateste pendente na área;2025-09-24;2025-10-01
+1394;3789;Fiscal;Dados fiscais incorretos;2025-10-01;2025-10-07
+1395;3796;Ateste;Ateste pendente na área;2025-09-24;2025-10-24
+1396;3798;Conferência;Sem pedido de compra;2025-09-12;2025-09-22
+1397;3800;Ateste;ATESTE PENDENTE;2025-09-25;2025-10-07
+1398;3802;Conferência;Divergência de valor;2025-09-12;2025-09-17
+1399;3804;Conferência;Sem pedido de compra;2025-09-12;2025-10-02
+1400;3807;Conferência;Sem pedido de compra;2025-09-16;2025-09-25
+1401;3808;Ateste;Ateste pendente na área;2025-09-26;2025-09-29
+1402;3815;Ateste;Ateste pendente na área;2025-09-24;2025-09-26
+1403;3816;Conferência;Sem pedido de compra;2025-09-16;2025-09-30
+1404;3817;Conferência;Divergencia de valor;2025-09-15;2025-09-16
+1405;3818;Conferência;Sem pedido de compra;2025-09-15;2025-09-25
+1406;3819;Conferência;Sem pedido de compra;2025-09-15;2025-09-26
+1407;3819;Ateste;Ateste pendente na área;2025-10-07;2025-10-08
+1408;3821;Fiscal;Certidão do fornecedor vencida;2025-09-18;2025-09-26
+1409;3823;Conferência;Sem pedido de compra;2025-09-15;2025-09-23
+1410;3823;Ateste;Ateste pendente na área;2025-10-03;2025-10-27
+1411;3823;Fiscal;Certidão do fornecedor vencida;2025-10-27;2025-11-03
+1412;3825;Conferência;Divergência de valor;2025-09-16;2025-09-19
+1413;3829;Conferência;Sem pedido de compra;2025-09-16;2025-09-23
+1414;3829;Ateste;Ateste pendente na área;2025-10-02;2025-10-06
+1415;3829;Fiscal;Dados fiscais incorretos;2025-10-06;2025-10-09
+1416;3830;Conferência;Divergência de valor;2025-09-15;2025-09-17
+1417;3835;Conferência;Sem pedido de compra;2025-09-16;2025-09-29
+1418;3835;Ateste;Ateste pendente na área;2025-10-13;2025-10-24
+1419;3838;Conferência;Divergência de valor;2025-09-18;2025-09-23
+1420;3841;Conferência;Divergência de valor;2025-09-17;2025-09-24
+1421;3845;Conferência;Sem pedido de compra;2025-09-16;2025-09-23
+1422;3846;Ateste;ATESTE PENDENTE;2025-09-30;2025-10-07
+1423;3847;Ateste;Ateste pendente na área;2025-09-25;2025-10-16
+1424;3849;Conferência;Sem pedido de compra;2025-09-16;2025-09-24
+1425;3849;Ateste;Ateste pendente na área;2025-10-06;2025-11-04
+1426;3850;Ateste;ATESTE PENDENTE;2025-09-25;2025-10-08
+1427;3853;Conferência;Sem pedido de compra;2025-09-16;2025-09-22
+1428;3853;Ateste;Ateste pendente na área;2025-10-02;2025-10-17
+1429;3855;Conferência;Divergência de valor;2025-09-17;2025-09-19
+1430;3859;Conferência;Divergência de valor;2025-09-17;2025-09-24
+1431;3860;Conferência;Divergência de quantidade;2025-09-18;2025-09-26
+1432;3864;Conferência;Sem pedido de compra;2025-09-17;2025-09-24
+1433;3864;Ateste;Ateste pendente na área;2025-10-03;2025-10-21
+1434;3868;Conferência;Divergência de quantidade;2025-09-18;2025-09-19
+1435;3868;Ateste;Ateste pendente na área;2025-10-02;2025-10-08
+1436;3869;Fiscal;Dados fiscais incorretos;2025-09-22;2025-10-03
+1437;3871;Conferência;Divergência de quantidade;2025-09-19;2025-09-24
+1438;3883;Ateste;Ateste pendente na área;2025-09-30;2025-10-28
+1439;3885;Ateste;Ateste pendente na área;2025-10-01;2025-10-02
+1440;3887;Conferência;Sem pedido;2025-09-18;2025-10-09
+1441;3887;Ateste;ATESTE PENDENTE;2025-10-21;2025-10-23
+1442;3888;Conferência;Sem pedido de compra;2025-09-18;2025-10-02
+1443;3893;Fiscal;Certidão do fornecedor vencida;2025-09-22;2025-10-07
+1444;3895;Ateste;Ateste pendente na area;2025-09-29;2025-10-14
+1445;3898;Conferência;SEM PEDIDO DE COMPRA;2025-09-18;2025-09-29
+1446;3902;Conferência;Sem pedido;2025-09-19;2025-09-30
+1447;3902;Ateste;Ateste pendente na área;2025-10-10;2025-10-13
+1448;3904;Conferência;Sem pedido de compra;2025-09-22;2025-10-02
+1449;3905;Conferência;Sem pedido de compra;2025-09-19;2025-10-01
+1450;3905;Ateste;Ateste pendente na área;2025-10-13;2025-10-14
+1451;3908;Conferência;SEM PEDIDO DE COMPRA;2025-09-22;2025-10-07
+1452;3908;Ateste;Ateste pendente na área;2025-10-16;2025-11-06
+1453;3910;Fiscal;Dados fiscais incorretos;2025-09-24;2025-10-01
+1454;3916;Conferência;SEM PEDIDO DE COMPRA;2025-09-23;2025-10-02
+1455;3924;Ateste;Ateste pendente na área;2025-10-01;2025-10-10
+1456;3934;Ateste;Ateste pendente na área;2025-10-01;2025-10-17
+1457;3938;Ateste;Ateste pendente na área;2025-10-02;2025-10-17
+1458;3939;Ateste;ATESTE PENDENTE;2025-10-02;2025-10-15
+1459;3945;Conferência;Divergência de valor;2025-09-23;2025-10-01
+1460;3946;Conferência;Sem pedido de compra;2025-09-23;2025-10-10
+1461;3949;Conferência;Divergência de valor;2025-09-25;2025-09-30
+1462;3950;Fiscal;Dados fiscais incorretos;2025-09-29;2025-10-02
+1463;3952;Fiscal;Certidão do fornecedor vencida;2025-10-03;2025-10-13
+1464;3959;Fiscal;Dados fiscais incorretos;2025-10-06;2025-10-09
+1465;3967;Conferência;Sem pedido de compra;2025-09-24;2025-09-30
+1466;3967;Ateste;Ateste pendente na área;2025-10-09;2025-10-22
+1467;3968;Fiscal;Dados fiscais incorretos;2025-10-02;2025-10-15
+1468;3969;Fiscal;Dados fiscais incorretos;2025-10-06;2025-10-14
+1469;3970;Ateste;Ateste pendente na area;2025-10-08;2025-10-29
+1470;3972;Conferência;Divergência de valor;2025-09-24;2025-09-29
+1471;3972;Ateste;Ateste pendente na área;2025-10-09;2025-10-14
+1472;3973;Conferência;Divergência de valor;2025-09-25;2025-09-30
+1473;3974;Conferência;sem pedido de compra ;2025-09-24;2025-10-02
+1474;3974;Ateste;Ateste pendente na area;2025-10-13;2025-10-30
+1475;3977;Conferência;Divergência de quantidade;2025-09-25;2025-09-30
+1476;3978;Conferência;Divergência de valor;2025-09-29;2025-10-03
+1477;3979;Fiscal;Dados fiscais incorretos;2025-10-01;2025-10-14
+1478;3980;Conferência;Divergência de valor;2025-09-29;2025-10-06
+1479;3983;Conferência;sem pedido de compra ;2025-09-26;2025-10-03
+1480;3986;Conferência;DIVERGÊNCIA DE VALOR;2025-09-25;2025-09-26
+1481;3988;Ateste;Ateste pendente na area;2025-10-08;2025-10-24
+1482;3992;Conferência;SEM PEDIDO DE COMPRA;2025-09-26;2025-10-15
+1483;3993;Fiscal;DADOS FISCAIS INCORRETOS;2025-09-29;2025-10-02
+1484;3994;Conferência;Sem pedido de compra;2025-09-25;2025-10-13
+1485;4001;Ateste;Ateste pendente na área;2025-10-13;2025-10-24
+1486;4002;Conferência;Divergência de quantidade;2025-09-26;2025-09-30
+1487;4003;Ateste;Ateste pendente na área;2025-10-09;2025-10-17
+1488;4005;Conferência;Sem pedido de compra;2025-09-26;2025-10-06
+1489;4005;Ateste;Ateste pendente na área;2025-10-15;2025-10-16
+1490;4012;Conferência;Divergência de valor;2025-09-29;2025-10-08
+1491;4013;Conferência;SEM PEDIDO DE COMPRA;2025-09-29;2025-10-16
+1492;4013;Ateste;Ateste pendente na área;2025-10-28;2025-11-04
+1493;4014;Conferência;Divergência de quantidade;2025-09-30;2025-10-06
+1494;4014;Ateste;Ateste pendente na área;2025-10-16;2025-10-30
+1495;4015;Ateste;Ateste pendente na área;2025-10-09;2025-10-13
+1496;4017;Fiscal;Dados fiscais incorretos;2025-10-08;2025-10-16
+1497;4018;Fiscal;Dados fiscais incorretos;2025-10-01;2025-10-07
+1498;4019;Conferência;Sem pedido de compra;2025-09-30;2025-10-10
+1499;4021;Fiscal;Dados fiscais incorretos;2025-10-01;2025-10-08
+1500;4024;Conferência;Sem pedido de compra;2025-09-29;2025-10-03
+1501;4025;Ateste;Ateste pendente na área;2025-10-10;2025-10-22
+1502;4027;Conferência;Sem pedido de compra;2025-09-29;2025-10-13
+1503;4028;Ateste;Ateste pendente na área;2025-10-10;2025-10-17
+1504;4029;Conferência;Divergência de valor;2025-09-29;2025-10-02
+1505;4029;Ateste;Ateste pendente na área;2025-10-13;2025-11-04
+1506;4033;Conferência;DIVERGÊNCIA DE VALOR;2025-09-29;2025-09-30
+1507;4034;Conferência;Sem pedido de compra;2025-10-01;2025-10-21
+1508;4035;Conferência;Sem pedido de compra;2025-09-30;2025-10-22
+1509;4035;Ateste;Ateste pendente na área;2025-10-31;2025-11-17
+1510;4035;Fiscal;Dados fiscais incorretos;2025-11-17;2025-11-26
+1511;4036;Fiscal;Dados fiscais incorretos;2025-10-07;2025-10-10
+1512;4043;Conferência;Divergência de quantidade;2025-10-01;2025-10-03
+1513;4043;Fiscal;Certidão do fornecedor vencida;2025-10-10;2025-10-21
+1514;4044;Conferência;Divergência de valor;2025-10-01;2025-10-03
+1515;4044;Fiscal;Dados fiscais incorretos;2025-10-08;2025-10-13
+1516;4045;Fiscal;Dados fiscais incorretos;2025-10-13;2025-10-24
+1517;4047;Ateste;Ateste pendente na área;2025-10-09;2025-12-17
+1518;4049;Ateste;Ateste pendente na área;2025-10-16;2025-10-22
+1519;4052;Fiscal;Dados fiscais incorretos;2025-10-03;2025-10-10
+1520;4053;Conferência;Divergência de valor;2025-10-01;2025-10-09
+1521;4054;Conferência;Sem pedido de compra;2025-10-01;2025-10-17
+1522;4061;Conferência;Sem pedido de compra;2025-10-02;2025-10-22
+1523;4061;Ateste;Ateste pendente na área;2025-10-31;2025-11-19
+1524;4064;Fiscal;Certidão do fornecedor vencida;2025-10-08;2025-10-14
+1525;4068;Conferência;Sem pedido de compra;2025-10-01;2025-10-15
+1526;4068;Ateste;Ateste pendente na área;2025-10-28;2025-11-25
+1527;4071;Conferência;Divergência de valor;2025-10-02;2025-10-09
+1528;4073;Ateste;Ateste pendente na área;2025-10-13;2025-10-15
+1529;4074;Conferência;Divergência de quantidade;2025-10-02;2025-10-08
+1530;4077;Conferência;Divergência de quantidade;2025-10-02;2025-10-06
+1531;4081;Ateste;Ateste pendente na área;2025-10-15;2025-10-21
+1532;4082;Conferência;Divergência de valor;2025-10-02;2025-10-07
+1533;4083;Ateste;Ateste pendente na área;2025-10-14;2025-10-15
+1534;4084;Conferência;Divergência de valor;2025-10-03;2025-10-10
+1535;4084;Ateste;Ateste pendente na area;2025-10-23;2025-11-28
+1536;4088;Conferência;Sem pedido;2025-10-02;2025-10-15
+1537;4091;Conferência;Divergência de valor;2025-10-03;2025-10-23
+1538;4094;Conferência;Divergência de quantidade;2025-10-03;2025-10-13
+1539;4095;Fiscal;Dados fiscais incorretos;2025-10-09;2025-10-15
+1540;4096;Conferência;sem pedido de compra ;2025-10-02;2025-10-09
+1541;4096;Ateste;Ateste pendente na área;2025-10-21;2025-10-24
+1542;4104;Conferência;Divergência de quantidade;2025-10-09;2025-10-16
+1543;4105;Conferência;Sem pedido;2025-10-03;2025-10-15
+1544;4114;Conferência;Sem pedido de compra;2025-10-06;2025-10-17
+1545;4115;Conferência;Divergência de valor;2025-10-06;2025-10-13
+1546;4120;Ateste;Ateste pendente na área;2025-10-16;2025-10-22
+1547;4128;Ateste;Ateste pendente na area;2025-10-20;2025-10-31
+1548;4129;Ateste;Ateste pendente na área;2025-10-16;2025-10-27
+1549;4130;Conferência;Sem pedido;2025-10-06;2025-10-13
+1550;4134;Conferência;Sem pedido de compra;2025-10-06;2025-10-23
+1551;4136;Conferência;Sem pedido de compra;2025-10-07;2025-10-15
+1552;4136;Ateste;Ateste pendente na área;2025-10-29;2025-11-14
+1553;4142;Conferência;Divergência de quantidade;2025-10-08;2025-10-10
+1554;4146;Conferência;Divergência de valor;2025-10-07;2025-10-15
+1555;4147;Conferência;Divergência de quantidade;2025-10-09;2025-10-17
+1556;4154;Conferência;sem pedido de compra ;2025-10-07;2025-10-24
+1557;4155;Conferência;Divergência de valor;2025-10-08;2025-10-10
+1558;4160;Conferência;Sem pedido de compra;2025-10-09;2025-10-23
+1559;4160;Ateste;Ateste pendente na área;2025-11-04;2025-12-08
+1560;4161;Conferência;Sem pedido de compra;2025-10-08;2025-10-17
+1561;4161;Ateste;Ateste pendente na área;2025-10-28;2025-11-11
+1562;4169;Ateste;Ateste pendente na area;2025-10-21;2025-10-28
+1563;4171;Conferência;Sem pedido de compra;2025-10-09;2025-10-23
+1564;4171;Ateste;Ateste pendente na area;2025-11-03;2025-11-06
+1565;4173;Conferência;Divergência de valor;2025-10-10;2025-10-21
+1566;4179;Ateste;Ateste pendente na área;2025-10-20;2025-11-04
+1567;4181;Fiscal;Dados fiscais incorretos;2025-10-10;2025-10-23
+1568;4187;Fiscal;Dados fiscais incorretos;2025-10-16;2025-10-22
+1569;4189;Conferência;Sem pedido de compra;2025-10-09;2025-10-15
+1570;4189;Ateste;Ateste pendente na área;2025-10-27;2025-10-29
+1571;4191;Fiscal;Certidão do fornecedor vencida;2025-10-13;2025-10-15
+1572;4192;Fiscal;Dados fiscais incorretos ;2025-10-10;2025-10-16
+1573;4193;Ateste;Ateste pendente na área;2025-10-24;2025-11-10
+1574;4194;Conferência;Sem pedido de compra;2025-10-10;2025-11-12
+1575;4196;Fiscal;Dados fiscais incorretos;2025-10-14;2025-10-20
+1576;4198;Ateste;Ateste pendente na área;2025-10-21;2025-10-23
+1577;4198;Fiscal;Dados fiscais incorretos;2025-10-23;2025-10-31
+1578;4201;Ateste;Ateste pendente na área;2025-10-22;2025-10-24
+1579;4202;Ateste;Ateste pendente na área;2025-10-22;2025-11-03
+1580;4204;Conferência;Sem pedido de compra;2025-10-10;2025-10-27
+1581;4207;Ateste;Ateste pendente na área;2025-10-21;2025-10-27
+1582;4208;Conferência;Divergência de quantidade;2025-10-10;2025-10-13
+1583;4211;Conferência;Divergência de quantidade;2025-10-10;2025-10-14
+1584;4214;Conferência;sem pedido de compra ;2025-10-10;2025-10-23
+1585;4215;Fiscal;Dados fiscais incorretos;2025-10-20;2025-10-30
+1586;4218;Ateste;Ateste pendente na área;2025-10-21;2025-10-28
+1587;4220;Ateste;Ateste pendente na área;2025-10-22;2025-10-24
+1588;4226;Conferência;sem pedido de compra ;2025-10-13;2025-10-22
+1589;4226;Ateste;Ateste pendente na area;2025-11-03;2025-11-10
+1590;4228;Fiscal;Dados fiscais incorretos;2025-10-15;2025-10-22
+1591;4232;Ateste;Ateste pendente na área;2025-10-23;2025-11-18
+1592;4233;Ateste;Ateste pendente na área;2025-10-27;2025-11-06
+1593;4234;Fiscal;Dados fiscais incorretos;2025-10-16;2025-10-21
+1594;4235;Ateste;Ateste pendente na área;2025-10-24;2025-10-27
+1595;4237;Conferência;Sem pedido de compra;2025-10-13;2025-10-29
+1596;4237;Ateste;Ateste pendente na área;2025-11-07;
+1597;4242;Ateste;Ateste pendente na área;2025-10-29;2025-10-30
+1598;4243;Conferência;Divergência de valor;2025-10-13;2025-10-21
+1599;4246;Ateste;Ateste pendente na área;2025-10-23;2025-10-28
+1600;4247;Fiscal;Dados fiscais incorretos;2025-10-16;2025-10-20
+1601;4258;Conferência;Sem pedido de compra;2025-10-15;2025-10-27
+1602;4258;Ateste;Ateste pendente na área;2025-11-05;2025-11-18
+1603;4259;Conferência;Sem pedido de compra;2025-10-14;2025-10-24
+1604;4259;Ateste;Ateste pendente na área;2025-11-04;2025-11-13
+1605;4263;Conferência;Sem pedido de compra;2025-10-15;2025-10-28
+1606;4263;Ateste;Ateste pendente na área;2025-11-07;2025-11-17
+1607;4265;Ateste;Ateste pendente na área;2025-10-24;2025-11-18
+1608;4267;Ateste;Ateste pendente na area;2025-10-29;2025-10-30
+1609;4272;Ateste;Ateste pendente na área;2025-10-24;2025-11-18
+1610;4275;Conferência;Sem pedido de compra;2025-10-16;2025-10-28
+1611;4275;Ateste;Ateste pendente na área;2025-11-10;2025-11-21
+1612;4275;Fiscal;Certidão do fornecedor vencida;2025-11-21;2025-12-02
+1613;4288;Conferência;Sem pedido de compra;2025-10-15;2025-10-27
+1614;4288;Ateste;Ateste pendente na área;2025-11-10;2025-11-21
+1615;4291;Conferência;Sem pedido de compra;2025-10-17;2025-11-06
+1616;4291;Ateste;Ateste pendente na área;2025-11-21;2025-12-03
+1617;4295;Fiscal;Dados fiscais incorretos;2025-10-17;2025-10-22
+1618;4300;Fiscal;Certidão do fornecedor vencida;2025-10-29;2025-11-06
+1619;4302;Ateste;Ateste pendente na área;2025-10-27;2025-11-03
+1620;4304;Conferência;sem pedido de compra ;2025-10-20;2025-10-27
+1621;4304;Ateste;Ateste pendente na área;2025-11-06;2025-12-11
+1622;4305;Conferência;Divergência de valor;2025-10-16;2025-10-22
+1623;4306;Ateste;Ateste pendente na área;2025-10-29;2025-11-05
+1624;4307;Conferência;Sem pedido de compra;2025-10-16;2025-10-24
+1625;4307;Ateste;Ateste pendente na área;2025-11-07;2025-11-25
+1626;4308;Conferência;Divergência de quantidade;2025-10-17;2025-10-20
+1627;4309;Fiscal;Dados fiscais incorretos;2025-10-23;2025-10-28
+1628;4310;Conferência;Divergência de valor;2025-10-16;2025-10-22
+1629;4312;Ateste;Ateste pendente na área;2025-10-28;2025-10-30
+1630;4314;Ateste;Ateste pendente na área;2025-10-30;2025-10-31
+1631;4322;Conferência;Sem pedido de compra;2025-10-17;2025-10-23
+1632;4323;Conferência;Sem pedido de compra;2025-10-17;2025-11-04
+1633;4323;Ateste;Ateste pendente na área;2025-11-13;2025-12-01
+1634;4324;Ateste;Ateste pendente na área;2025-10-29;
+1635;4327;Fiscal;Dados fiscais incorretos;2025-10-21;2025-10-27
+1636;4328;Ateste;Ateste pendente na área;2025-10-28;2025-12-10
+1637;4330;Ateste;Ateste pendente na área;2025-11-03;2025-11-06
+1638;4331;Ateste;Ateste pendente na área;2025-10-28;2025-11-03
+1639;4335;Conferência;Divergência de valor;2025-10-20;2025-10-22
+1640;4338;Ateste;Ateste pendente na area;2025-10-30;2025-11-06
+1641;4339;Conferência;Sem pedido de compra;2025-10-22;2025-10-30
+1642;4339;Ateste;Ateste pendente na área;2025-11-11;2025-12-31
+1643;4343;Conferência;Sem pedido;2025-10-21;2025-11-06
+1644;4343;Ateste;ATESTE PENDENTE;2025-11-17;2025-11-27
+1645;4345;Ateste;Ateste pendente na área;2025-10-30;2025-11-07
+1646;4348;Conferência;Divergência de valor;2025-10-20;2025-10-27
+1647;4348;Ateste;Ateste pendente na area;2025-11-07;2025-11-11
+1648;4351;Fiscal;Certidão do fornecedor vencida;2025-10-29;2025-11-12
+1649;4352;Conferência;Divergência de valor;2025-10-21;2025-10-27
+1650;4357;Ateste;Ateste pendente na área;2025-11-03;2025-11-07
+1651;4367;Ateste;Ateste pendente na área;2025-11-03;2025-11-24
+1652;4368;Ateste;Ateste pendente na área;2025-11-04;2025-11-06
+1653;4370;Ateste;Ateste pendente na área;2025-10-31;2025-11-11
+1654;4371;Fiscal;Dados fiscais incorretos;2025-10-27;2025-11-04
+1655;4379;Ateste;Ateste pendente na área;2025-11-05;2025-12-04
+1656;4381;Ateste;Ateste pendente na área;2025-11-03;2025-11-11
+1657;4383;Fiscal;Dados fiscais incorretos;2025-10-27;2025-11-05
+1658;4385;Conferência;Sem pedido de compra;2025-10-23;2025-11-05
+1659;4385;Ateste;Ateste pendente na área;2025-11-17;2025-12-18
+1660;4389;Conferência;Sem pedido de compra;2025-10-23;2025-11-14
+1661;4390;Ateste;Ateste pendente na área;2025-11-03;2025-11-18
+1662;4391;Conferência;Divergência de quantidade;2025-10-23;2025-10-29
+1663;4394;Ateste;Ateste pendente na área;2025-11-04;2025-11-05
+1664;4395;Conferência;Divergencia de valor;2025-10-24;2025-11-13
+1665;4397;Fiscal;Certidão do fornecedor vencida;2025-10-29;2025-11-06
+1666;4400;Conferência;sem pedido de compra ;2025-10-24;2025-11-18
+1667;4400;Ateste;Ateste pendente na área;2025-11-28;2025-12-01
+1668;4404;Conferência;Divergência de quantidade;2025-10-23;2025-10-28
+1669;4409;Fiscal;DADOS FISCAIS INCORRETOS;2025-10-31;2025-11-14
+1670;4413;Conferência;Divergência de valor;2025-10-24;2025-10-31
+1671;4414;Conferência;Divergência de valor;2025-10-27;2025-10-29
+1672;4414;Ateste;Ateste pendente na area;2025-11-07;2025-11-21
+1673;4415;Conferência;Divergência de valor;2025-10-27;2025-10-29
+1674;4415;Ateste;Ateste pendente na área;2025-11-07;2025-12-04
+1675;4418;Ateste;Ateste pendente na área;2025-11-06;2025-11-27
+1676;4421;Ateste;Ateste pendente na área;2025-11-04;2025-11-28
+1677;4427;Conferência;Sem pedido;2025-10-24;2025-11-05
+1678;4427;Ateste;Ateste pendente na área;2025-11-14;2025-11-18
+1679;4432;Conferência;Divergência de quantidade;2025-10-24;2025-10-31
+1680;4436;Conferência;Sem pedido de compra;2025-10-27;2025-11-05
+1681;4438;Ateste;Ateste pendente na área;2025-11-06;2025-11-07
+1682;4441;Conferência;Sem pedido de compra;2025-10-27;2025-11-12
+1683;4441;Ateste;Ateste pendente na área;2025-11-25;2025-12-19
+1684;4445;Conferência;Divergência de quantidade;2025-10-27;2025-10-29
+1685;4445;Fiscal;Dados fiscais incorretos;2025-10-31;2025-11-04
+1686;4449;Fiscal;Dados fiscais incorretos;2025-11-03;2025-11-12
+1687;4450;Conferência;Divergencia de valor;2025-10-28;2025-10-31
+1688;4452;Conferência;Sem pedido;2025-10-27;2025-11-12
+1689;4452;Ateste;Ateste pendente na área;2025-11-25;2025-12-10
+1690;4455;Conferência;Divergência de valor;2025-10-27;2025-10-31
+1691;4458;Conferência;Sem pedido;2025-10-28;2025-11-13
+1692;4458;Ateste;Ateste pendente na área;2025-11-26;2025-12-11
+1693;4459;Conferência;Sem pedido de compra;2025-10-28;2025-11-19
+1694;4460;Conferência;Divergência de valor;2025-10-28;2025-11-04
+1695;4466;Conferência;Divergência de valor;2025-10-28;2025-10-30
+1696;4466;Ateste;Ateste pendente na área;2025-11-12;2025-11-13
+1697;4471;Conferência;Sem pedido;2025-10-29;2025-11-17
+1698;4471;Ateste;Ateste pendente na área;2025-11-28;2025-12-22
+1699;4471;Fiscal;Dados fiscais incorretos;2025-12-22;2025-12-29
+1700;4472;Ateste;ATESTE PENDENTE;2025-11-07;2025-11-28
+1701;4477;Ateste;Ateste pendente na área;2025-11-10;2025-11-25
+1702;4478;Conferência;Divergência de quantidade;2025-10-29;2025-11-06
+1703;4479;Ateste;Ateste pendente na area;2025-11-12;2025-12-12
+1704;4481;Conferência;Sem pedido de compra;2025-10-29;2025-11-04
+1705;4482;Fiscal;Certidão do fornecedor vencida;2025-11-06;2025-11-14
+1706;4483;Fiscal;Dados fiscais incorretos;2025-11-03;2025-11-07
+1707;4487;Ateste;Ateste pendente na area;2025-11-11;2025-12-01
+1708;4493;Conferência;Divergência de quantidade;2025-10-30;2025-10-31
+1709;4497;Conferência;Sem pedido de compra;2025-10-29;2025-11-12
+1710;4497;Ateste;Ateste pendente na area;2025-11-28;2025-12-04
+1711;4498;Fiscal;Dados fiscais incorretos;2025-11-04;2025-11-14
+1712;4502;Conferência;DIVERGÊNCIA DE VALOR;2025-10-29;2025-11-07
+1713;4503;Conferência;Divergência de valor;2025-10-30;2025-11-03
+1714;4504;Conferência;Sem pedido de compra;2025-10-30;2025-11-17
+1715;4504;Ateste;Ateste pendente na area;2025-11-28;2025-12-10
+1716;4508;Conferência;Sem pedido de compra;2025-11-03;2025-11-13
+1717;4508;Fiscal;Dados fiscais incorretos;2025-11-25;2025-12-05
+1718;4510;Ateste;Ateste pendente na área;2025-11-11;2025-11-17
+1719;4513;Fiscal;Dados fiscais incorretos;2025-11-07;2025-11-13
+1720;4514;Conferência;Sem pedido de compra;2025-10-30;2025-11-10
+1721;4514;Ateste;Ateste pendente na área;2025-11-21;2025-12-24
+1722;4522;Fiscal;DADOS FISCAIS INCORRETOS;2025-11-06;2025-11-25
+1723;4523;Ateste;Ateste pendente na área;2025-11-14;2025-11-17
+1724;4525;Ateste;Ateste pendente na área;2025-11-10;2025-11-26
+1725;4525;Fiscal;Certidão do fornecedor vencida;2025-11-26;2025-12-01
+1726;4532;Conferência;Sem pedido de compra;2025-10-31;2025-11-06
+1727;4534;Conferência;Divergência de quantidade;2025-11-03;2025-11-04
+1728;4540;Conferência;Sem pedido de compra;2025-11-03;2025-11-14
+1729;4542;Conferência;Divergência de valor;2025-11-03;2025-11-12
+1730;4543;Fiscal;DADOS FISCAIS INCORRETOS;2025-11-06;2025-11-14
+1731;4546;Fiscal;Dados fiscais incorretos;2025-11-06;2025-11-11
+1732;4547;Conferência;Sem pedido;2025-11-03;2025-12-04
+1733;4550;Ateste;Ateste pendente na área;2025-11-12;2025-12-02
+1734;4550;Fiscal;Certidão do fornecedor vencida;2025-12-02;2025-12-10
+1735;4553;Ateste;Ateste pendente na área;2025-11-12;2025-11-14
+1736;4559;Conferência;Sem pedido de compra;2025-11-03;2025-11-14
+1737;4561;Ateste;Ateste pendente na área;2025-11-14;2025-11-21
+1738;4566;Fiscal;Dados fiscais incorretos;2025-11-05;2025-11-11
+1739;4567;Conferência;Divergência de quantidade;2025-11-04;2025-11-07
+1740;4567;Ateste;Ateste pendente na área;2025-11-18;2025-11-27
+1741;4569;Conferência;Divergencia de valor;2025-11-05;2025-11-10
+1742;4572;Fiscal;Certidão do fornecedor vencida;2025-11-13;2025-11-27
+1743;4574;Fiscal;Dados fiscais incorretos;2025-11-12;2025-11-14
+1744;4578;Conferência;Sem pedido de compra;2025-11-06;2025-11-25
+1745;4582;Ateste;Ateste pendente na área;2025-11-14;2025-12-03
+1746;4584;Conferência;sem pedido de compra ;2025-11-04;2025-11-11
+1747;4584;Ateste;ATESTE PENDENTE;2025-11-24;2025-12-03
+1748;4588;Conferência;sem pedido de compra ;2025-11-04;2025-11-18
+1749;4588;Ateste;Ateste pendente na área;2025-12-01;2025-12-02
+1750;4591;Ateste;Ateste pendente na área;2025-11-14;2025-11-19
+1751;4594;Ateste;Ateste pendente na área;2025-11-24;2025-12-22
+1752;4596;Ateste;Ateste pendente na área;2025-11-17;2025-11-21
+1753;4597;Fiscal;Certidão do fornecedor vencida;2025-11-07;2025-11-14
+1754;4598;Conferência;Sem pedido de compra;2025-11-06;2025-11-13
+1755;4598;Ateste;Ateste pendente na área;2025-11-28;2025-12-16
+1756;4600;Conferência;Sem pedido de compra;2025-11-06;2025-11-18
+1757;4602;Fiscal;Dados fiscais incorretos;2025-11-12;2025-11-26
+1758;4604;Conferência;Sem pedido de compra;2025-11-05;2025-11-28
+1759;4604;Ateste;Ateste pendente na área;2025-12-09;2025-12-23
+1760;4604;Fiscal;Certidão do fornecedor vencida;2025-12-23;
+1761;4613;Conferência;Divergência de valor;2025-11-07;2025-11-13
+1762;4615;Conferência;Sem pedido de compra;2025-11-06;2025-11-19
+1763;4616;Ateste;ATESTE PENDENTE;2025-11-18;2025-12-01
+1764;4617;Conferência;Divergência de valor;2025-11-06;2025-11-11
+1765;4620;Conferência;Divergência de quantidade;2025-11-06;2025-11-10
+1766;4620;Fiscal;Dados fiscais incorretos;2025-11-12;2025-11-19
+1767;4625;Conferência;Sem pedido de compra;2025-11-07;2025-11-19
+1768;4628;Conferência;Sem pedido de compra;2025-11-06;2025-11-14
+1769;4631;Conferência;Divergencia de valor;2025-11-06;2025-11-18
+1770;4635;Conferência;Sem pedido de compra;2025-11-10;2025-12-01
+1771;4635;Ateste;Ateste pendente na área;2025-12-10;2025-12-17
+1772;4643;Conferência;Sem pedido de compra;2025-11-07;2025-12-29
+1773;4644;Ateste;Ateste pendente na área;2025-11-21;2025-11-24
+1774;4647;Conferência;Sem pedido de compra;2025-11-07;2025-12-05
+1775;4649;Conferência;Sem pedido de compra;2025-11-07;2025-11-24
+1776;4654;Ateste;Ateste pendente na área;2025-11-24;2025-11-28
+1777;4656;Conferência;Sem pedido de compra;2025-11-10;2025-11-25
+1778;4656;Ateste;Ateste pendente na area;2025-12-05;
+1779;4659;Ateste;Ateste pendente na área;2025-11-27;2025-12-01
+1780;4659;Fiscal;Dados fiscais incorretos;2025-12-01;2025-12-11
+1781;4664;Conferência;Divergência de quantidade;2025-11-10;2025-11-13
+1782;4667;Conferência;Divergência de valor;2025-11-11;2025-11-13
+1783;4667;Ateste;Ateste pendente na área;2025-11-26;2025-11-27
+1784;4669;Ateste;Ateste pendente na área;2025-11-24;2025-12-01
+1785;4677;Ateste;Ateste pendente na área;2025-11-24;2025-11-26
+1786;4680;Ateste;Ateste pendente na área;2025-11-26;2025-12-04
+1787;4689;Ateste;Ateste pendente na área;2025-11-25;2025-12-02
+1788;4691;Fiscal;Dados fiscais incorretos;2025-11-13;2025-11-17
+1789;4694;Ateste;Ateste pendente na área;2025-11-26;2025-11-28
+1790;4695;Ateste;ATESTE PENDENTE;2025-11-28;2025-12-10
+1791;4702;Ateste;Ateste pendente na área;2025-11-27;2025-12-26
+1792;4706;Ateste;Ateste pendente na área;2025-11-28;2025-12-09
+1793;4708;Fiscal;Certidão do fornecedor vencida;2025-11-25;2025-12-01
+1794;4710;Conferência;Sem pedido de compra;2025-11-14;2025-11-24
+1795;4710;Ateste;Ateste pendente na área;2025-12-03;2025-12-05
+1796;4713;Conferência;Divergência de valor;2025-11-17;2025-11-18
+1797;4715;Ateste;Ateste pendente na área;2025-12-01;2025-12-24
+1798;4715;Fiscal;Certidão do fornecedor vencida;2025-12-24;
+1799;4716;Conferência;Sem pedido de compra;2025-11-14;2025-12-03
+1800;4718;Conferência;Sem pedido de compra;2025-11-17;2025-12-03
+1801;4719;Conferência;sem pedido de compra ;2025-11-17;2025-11-28
+1802;4719;Fiscal;Dados fiscais incorretos ;2025-12-05;2025-12-18
+1803;4721;Ateste;Ateste pendente na área;2025-11-28;2025-12-01
+1804;4724;Ateste;Ateste pendente na área;2025-11-28;2025-12-01
+1805;4729;Fiscal;Dados fiscais incorretos;2025-11-19;2025-11-28
+1806;4732;Ateste;Ateste pendente na área;2025-11-27;2025-12-04
+1807;4738;Fiscal;Dados fiscais incorretos;2025-11-19;2025-12-01
+1808;4741;Conferência;Sem pedido de compra;2025-11-17;2025-11-25
+1809;4741;Ateste;Ateste pendente na área;2025-12-05;2025-12-09
+1810;4743;Ateste;Ateste pendente na área;2025-11-27;2025-11-28
+1811;4746;Fiscal;Dados fiscais incorretos;2025-11-24;2025-11-27
+1812;4748;Conferência;Sem pedido de compra;2025-11-19;2025-11-27
+1813;4748;Ateste;Ateste pendente na área;2025-12-09;2025-12-11
+1814;4750;Conferência;Sem pedido de compra;2025-11-18;2025-12-10
+1815;4751;Ateste;Ateste pendente na área;2025-12-03;2025-12-08
+1816;4752;Conferência;Sem pedido de compra;2025-11-18;2025-11-28
+1817;4757;Ateste;Ateste pendente na área;2025-12-01;2025-12-03
+1818;4763;Fiscal;Dados fiscais incorretos;2025-11-24;2025-12-01
+1819;4768;Fiscal;Dados fiscais incorretos;2025-11-25;2025-12-01
+1820;4771;Conferência;Divergência de valor;2025-11-19;2025-11-24
+1821;4771;Ateste;Ateste pendente na area;2025-12-04;2025-12-18
+1822;4772;Conferência;Sem pedido de compra;2025-11-21;2025-12-09
+1823;4772;Ateste;Ateste pendente na área;2025-12-18;
+1824;4775;Conferência;Sem pedido de compra;2025-11-24;2025-12-17
+1825;4777;Conferência;Sem pedido de compra;2025-11-19;2025-12-01
+1826;4779;Conferência;Divergência de valor;2025-11-19;2025-11-25
+1827;4782;Conferência;Sem pedido de compra;2025-11-19;2025-11-26
+1828;4782;Ateste;Ateste pendente na área;2025-12-08;2025-12-17
+1829;4783;Fiscal;Dados fiscais incorretos;2025-12-01;2025-12-04
+1830;4786;Conferência;Sem pedido de compra;2025-11-21;2025-12-08
+1831;4786;Ateste;Ateste pendente na área;2025-12-17;2025-12-23
+1832;4787;Ateste;Ateste pendente na area;2025-12-02;
+1833;4792;Conferência;Divergência de valor;2025-11-21;2025-12-09
+1834;4793;Conferência;Divergência de quantidade;2025-11-24;2025-12-03
+1835;4793;Ateste;Ateste pendente na área;2025-12-12;2025-12-15
+1836;4795;Conferência;Sem pedido de compra;2025-11-21;2025-12-04
+1837;4805;Fiscal;Certidão do fornecedor vencida;2025-12-01;2025-12-10
+1838;4806;Ateste;Ateste pendente na área;2025-12-02;2025-12-04
+1839;4806;Fiscal;Dados fiscais incorretos;2025-12-04;2025-12-16
+1840;4809;Conferência;DIVERGÊNCIA DE VALOR;2025-11-24;2025-12-05
+1841;4811;Conferência;Divergência de quantidade;2025-11-24;2025-11-27
+1842;4812;Ateste;Ateste pendente na área;2025-12-03;2025-12-08
+1843;4814;Fiscal;Dados fiscais incorretos;2025-11-26;2025-12-09
+1844;4815;Conferência;Sem pedido de compra;2025-11-25;2025-12-12
+1845;4818;Conferência;Divergência de valor;2025-11-24;2025-11-27
+1846;4822;Fiscal;Dados fiscais incorretos;2025-12-02;2025-12-24
+1847;4827;Conferência;sem pedido de compra ;2025-11-25;2025-12-05
+1848;4827;Ateste;Ateste pendente na área;2025-12-17;
+1849;4831;Fiscal;Dados fiscais incorretos;2025-12-04;2025-12-10
+1850;4835;Conferência;sem pedido de compra ;2025-11-24;2025-12-05
+1851;4836;Fiscal;Dados fiscais incorretos;2025-11-27;2025-12-05
+1852;4837;Ateste;Ateste pendente na área;2025-12-05;
+1853;4838;Conferência;SEM PEDIDO DE COMPRA;2025-11-24;2025-12-08
+1854;4842;Conferência;Sem pedido de compra;2025-11-25;2025-12-08
+1855;4849;Ateste;Ateste pendente na área;2025-12-08;2025-12-10
+1856;4851;Fiscal;Dados fiscais incorretos;2025-12-04;2025-12-11
+1857;4857;Ateste;Ateste pendente na área;2025-12-08;2025-12-09
+1858;4860;Ateste;Ateste pendente na area;2025-12-08;2025-12-16
+1859;4863;Ateste;Ateste pendente na área;2025-12-08;2025-12-15
+1860;4864;Conferência;Sem pedido de compra;2025-11-27;2025-12-09
+1861;4864;Ateste;Ateste pendente na área;2025-12-18;2025-12-22
+1862;4870;Conferência;Divergência de quantidade;2025-11-26;2025-12-03
+1863;4870;Ateste;Ateste pendente na area;2025-12-12;2025-12-19
+1864;4871;Conferência;sem pedido de compra ;2025-11-26;2025-12-10
+1865;4875;Ateste;Ateste pendente na área;2025-12-10;2025-12-19
+1866;4876;Conferência;Divergência de valor;2025-11-26;2025-12-17
+1867;4877;Conferência;Divergência de valor;2025-11-26;2025-12-08
+1868;4882;Conferência;Divergência de valor;2025-11-27;2025-12-22
+1869;4883;Ateste;Ateste pendente na area;2025-12-10;2025-12-12
+1870;4884;Conferência;Sem pedido de compra;2025-11-27;2025-12-17
+1871;4885;Conferência;Sem pedido de compra;2025-11-26;2025-12-10
+1872;4886;Fiscal;Dados fiscais incorretos;2025-12-05;2025-12-12
+1873;4889;Conferência;Divergência de quantidade;2025-11-26;2025-11-28
+1874;4890;Fiscal;DADOS FISCAIS INCORRETOS;2025-12-05;2025-12-15
+1875;4893;Ateste;Ateste pendente na área;2025-12-09;2025-12-24
+1876;4903;Ateste;Ateste pendente na área;2025-12-11;2025-12-17
+1877;4905;Ateste;Ateste pendente na área;2025-12-08;2025-12-30
+1878;4906;Conferência;Sem pedido de compra;2025-11-27;2025-12-04
+1879;4906;Ateste;Ateste pendente na área;2025-12-18;2025-12-29
+1880;4908;Fiscal;Dados fiscais incorretos;2025-12-04;2025-12-09
+1881;4911;Fiscal;DADOS FISCAIS INCORRETOS;2025-12-08;2025-12-18
+1882;4914;Conferência;Sem pedido de compra;2025-11-28;2025-12-12
+1883;4914;Ateste;Ateste pendente na área;2025-12-24;2025-12-26
+1884;4915;Ateste;Ateste pendente na área;2025-12-10;2025-12-16
+1885;4917;Conferência;Sem pedido de compra;2025-11-28;2025-12-05
+1886;4922;Ateste;Ateste pendente na área;2025-12-09;2025-12-10
+1887;4923;Ateste;Ateste pendente na área;2025-12-10;2025-12-11
+1888;4924;Conferência;Sem pedido de compra;2025-12-01;2025-12-17
+1889;4924;Ateste;Ateste pendente na área;2025-12-29;
+1890;4930;Conferência;Divergência de valor;2025-12-01;2025-12-04
+1891;4932;Conferência;Sem pedido de compra;2025-12-01;2025-12-16
+1892;4932;Ateste;Ateste pendente na área;2025-12-29;2025-12-30
+1893;4933;Fiscal;Dados fiscais incorretos;2025-12-04;2025-12-17
+1894;4936;Ateste;Ateste pendente na area;2025-12-16;2025-12-19
+1895;4939;Fiscal;DADOS FISCAIS INCORRETOS;2025-12-08;2025-12-11
+1896;4940;Fiscal;Dados fiscais incorretos;2025-12-08;2025-12-24
+1897;4942;Fiscal;Dados fiscais incorretos;2025-12-11;2025-12-19
+1898;4943;Ateste;Ateste pendente na área;2025-12-15;2025-12-16
+1899;4951;Conferência;Divergência de valor;2025-12-01;2025-12-03
+1900;4956;Conferência;Sem pedido de compra;2025-12-02;2025-12-18
+1901;4956;Ateste;ATESTE PENDENTE;2025-12-30;2025-12-31
+1902;4959;Fiscal;Certidão do fornecedor vencida;2025-12-04;2025-12-19
+1903;4960;Ateste;Ateste pendente na área;2025-12-15;2025-12-24
+1904;4963;Conferência;Sem pedido de compra;2025-12-03;2025-12-11
+1905;4963;Ateste;Ateste pendente na área;2025-12-23;2025-12-24
+1906;4964;Conferência;DIVERGÊNCIA DE VALOR;2025-12-02;2025-12-10
+1907;4968;Conferência;Sem pedido de compra;2025-12-02;2025-12-15
+1908;4970;Conferência;Sem pedido de compra;2025-12-03;2025-12-15
+1909;4970;Fiscal;Dados fiscais incorretos;2025-12-24;2025-12-30
+1910;4972;Conferência;Divergência de quantidade;2025-12-03;2025-12-08
+1911;4972;Ateste;Ateste pendente na área;2025-12-19;2025-12-29
+1912;4975;Fiscal;Dados fiscais incorretos;2025-12-10;2025-12-23
+1913;4980;Conferência;Divergência de valor;2025-12-03;2025-12-05
+1914;4980;Ateste;Ateste pendente na área;2025-12-17;2025-12-22
+1915;4986;Fiscal;Certidão do fornecedor vencida;2025-12-08;2025-12-26
+1916;4994;Conferência;Sem pedido de compra;2025-12-03;2025-12-15
+1917;4997;Conferência;Sem pedido de compra;2025-12-03;2025-12-18
+1918;4998;Ateste;Ateste pendente na área;2025-12-12;2025-12-30
+1919;4999;Conferência;SEM PEDIDO DE COMPRA;2025-12-04;2025-12-16
+1920;4999;Ateste;Ateste pendente na area;2025-12-30;
+1921;5014;Conferência;Divergência de valor;2025-12-05;2025-12-10
+1922;5014;Ateste;Ateste pendente na área;2025-12-19;2025-12-23
+1923;5015;Conferência;Divergência de valor;2025-12-05;2025-12-19
+1924;5016;Conferência;Sem pedido de compra;2025-12-05;2025-12-12
+1925;5018;Fiscal;Dados fiscais incorretos;2025-12-11;2025-12-19
+1926;5020;Ateste;Ateste pendente na área;2025-12-16;2025-12-22
+1927;5024;Ateste;Ateste pendente na área;2025-12-17;2025-12-19
+1928;5026;Fiscal;Dados fiscais incorretos;2025-12-10;2025-12-23
+1929;5027;Conferência;Sem pedido de compra;2025-12-05;2025-12-22
+1930;5033;Ateste;Ateste pendente na área;2025-12-18;2025-12-31
+1931;5035;Conferência;Divergência de quantidade;2025-12-08;2025-12-10
+1932;5037;Conferência;SEM PEDIDO DE COMPRA;2025-12-09;2025-12-19
+1933;5039;Conferência;Sem pedido de compra;2025-12-09;2025-12-30
+1934;5046;Ateste;Ateste pendente na área;2025-12-17;2025-12-23
+1935;5049;Conferência;Divergência de valor;2025-12-08;2025-12-09
+1936;5052;Conferência;Sem pedido de compra;2025-12-10;2025-12-19
+1937;5053;Conferência;Sem pedido de compra;2025-12-11;2025-12-24
+1938;5058;Conferência;Divergência de quantidade;2025-12-10;2025-12-18
+1939;5060;Ateste;Ateste pendente na área;2025-12-23;
+1940;5061;Fiscal;DADOS FISCAIS INCORRETOS;2025-12-11;2025-12-18
+1941;5068;Conferência;Sem pedido de compra;2025-12-09;2025-12-15
+1942;5068;Ateste;Ateste pendente na área;2025-12-29;
+1943;5071;Conferência;Sem pedido de compra;2025-12-10;
+1944;5073;Fiscal;Dados fiscais incorretos;2025-12-19;
+1945;5075;Ateste;Ateste pendente na área;2025-12-19;2025-12-23
+1946;5079;Ateste;Ateste pendente na área;2025-12-18;2025-12-19
+1947;5080;Ateste;Ateste pendente na área;2025-12-26;2025-12-29
+1948;5088;Conferência;Sem pedido de compra;2025-12-10;2025-12-18
+1949;5088;Ateste;Ateste pendente na área;2025-12-30;
+1950;5094;Ateste;Ateste pendente na área;2025-12-22;
+1951;5097;Fiscal;Dados fiscais incorretos;2025-12-16;2025-12-24
+1952;5098;Ateste;Ateste pendente na área;2025-12-23;2025-12-26
+1953;5099;Fiscal;Dados fiscais incorretos;2025-12-22;2025-12-30
+1954;5107;Ateste;Ateste pendente na área;2025-12-22;
+1955;5109;Ateste;Ateste pendente na área;2025-12-24;2025-12-26
+1956;5112;Fiscal;Certidão do fornecedor vencida;2025-12-18;2025-12-29
+1957;5118;Fiscal;Certidão do fornecedor vencida;2025-12-18;2025-12-26
+1958;5119;Ateste;Ateste pendente na área;2025-12-22;2025-12-24
+1959;5120;Ateste;Ateste pendente na área;2025-12-26;2025-12-29
+1960;5127;Conferência;Divergencia de valor;2025-12-11;2025-12-17
+1961;5128;Conferência;SEM PEDIDO DE COMPRA;2025-12-11;2025-12-24
+1962;5132;Ateste;Ateste pendente na area;2025-12-29;2025-12-30
+1963;5132;Fiscal;Dados fiscais incorretos;2025-12-30;
+1964;5133;Conferência;Sem pedido de compra;2025-12-12;2025-12-19
+1965;5135;Conferência;Divergência de quantidade;2025-12-15;2025-12-23
+1966;5137;Conferência;Sem pedido de compra;2025-12-12;2025-12-22
+1967;5138;Fiscal;Dados fiscais incorretos;2025-12-17;2025-12-31
+1968;5153;Ateste;Ateste pendente na área;2025-12-29;
+1969;5155;Fiscal;Dados fiscais incorretos;2025-12-19;2025-12-26
+1970;5156;Conferência;Divergência de quantidade;2025-12-16;2025-12-18
+1971;5165;Ateste;Ateste pendente na área;2025-12-26;
+1972;5166;Ateste;Ateste pendente na área;2025-12-24;2025-12-29
+1973;5170;Conferência;Sem pedido de compra;2025-12-16;2025-12-24
+1974;5171;Ateste;Ateste pendente na área;2025-12-29;
+1975;5179;Conferência;Divergência de valor;2025-12-16;2025-12-18
+1976;5181;Conferência;Sem pedido de compra;2025-12-17;
+1977;5184;Ateste;Ateste pendente na área;2025-12-29;
+1978;5193;Ateste;Ateste pendente na área;2025-12-30;
+1979;5195;Ateste;Ateste pendente na área;2025-12-29;
+1980;5196;Ateste;Ateste pendente na área;2025-12-30;
+1981;5197;Conferência;Divergência de valor;2025-12-18;
+1982;5200;Conferência;Divergência de valor;2025-12-17;2025-12-23
+1983;5200;Fiscal;Dados fiscais incorretos;2025-12-29;
+1984;5202;Ateste;Ateste pendente na área;2025-12-30;
+1985;5203;Fiscal;Dados fiscais incorretos;2025-12-22;2025-12-30
+1986;5204;Conferência;Divergência de quantidade;2025-12-18;
+1987;5207;Conferência;Divergência de quantidade;2025-12-17;2025-12-18
+1988;5212;Fiscal;Certidão do fornecedor vencida;2025-12-26;
+1989;5223;Conferência;Divergência de quantidade;2025-12-19;2025-12-23
+1990;5223;Fiscal;Dados fiscais incorretos;2025-12-26;
+1991;5225;Conferência;Divergência de valor;2025-12-19;2025-12-26
+1992;5228;Conferência;Sem pedido;2025-12-22;
+1993;5233;Fiscal;Certidão do fornecedor vencida;2025-12-31;
+1994;5265;Conferência;Sem pedido de compra;2025-12-22;
+1995;5267;Conferência;Sem pedido de compra;2025-12-23;2025-12-31
+1996;5270;Conferência;Sem pedido;2025-12-22;
+1997;5272;Conferência;Divergência de quantidade;2025-12-22;2025-12-29
+1998;5283;Conferência;Sem pedido de compra;2025-12-24;
+1999;5298;Conferência;Sem pedido de compra;2025-12-24;
+2000;5301;Conferência;Sem pedido de compra;2025-12-29;
+2001;5322;Conferência;Sem pedido de compra;2025-12-26;
+2002;5334;Conferência;Sem pedido de compra;2025-12-30;
+2003;5336;Conferência;Sem pedido de compra;2025-12-30;
+2004;5337;Conferência;Divergência de valor;2025-12-30;2025-12-31
+2005;5359;Conferência;Sem pedido de compra;2025-12-30;
+2006;5360;Conferência;Divergência de valor;2025-12-31;
+2007;5375;Conferência;Sem pedido de compra;2025-12-31;
+2008;5377;Conferência;Divergência de quantidade;2025-12-31;
+2009;5386;Conferência;Divergência de valor;2025-12-31;
+2010;5389;Conferência;Sem pedido de compra;2025-12-31;
+2011;5400;Conferência;Sem pedido de compra;2025-12-31;

@@ -1,0 +1,199 @@
+/// Tabela auxiliar que reúne todas as medidas do relatório.
+table _Medidas
+
+	/// Quantidade de notas, sem os lançamentos em duplicidade.
+	measure 'Notas Recebidas' =
+			COUNTROWS ( fNotas )
+		formatString: #,0
+		displayFolder: 1 Volume
+
+	/// Soma do valor das notas recebidas.
+	measure 'Valor Recebido' =
+			SUM ( fNotas[Valor da Nota] )
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		displayFolder: 1 Volume
+
+	/// Notas com pelo menos uma retenção registrada.
+	measure 'Notas Retidas' =
+			CALCULATE ( [Notas Recebidas], KEEPFILTERS ( fNotas[Retida] = "Sim" ) )
+		formatString: #,0
+		displayFolder: 1 Volume
+
+	/// Parte das notas que ficou retida em alguma etapa.
+	measure '% Retidas' =
+			DIVIDE ( [Notas Retidas], [Notas Recebidas] )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 1 Volume
+
+	/// Parte das notas que chegou sem número de pedido de compra.
+	measure '% Sem Pedido' =
+			DIVIDE (
+			    CALCULATE ( [Notas Recebidas], KEEPFILTERS ( fNotas[Tem Pedido] = "Não" ) ),
+			    [Notas Recebidas]
+			)
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 1 Volume
+
+	/// Dias corridos do recebimento até a liberação. Notas em aberto ficam fora.
+	measure 'Dias Médios de Liberação' =
+			AVERAGE ( fNotas[Dias para Liberar] )
+		formatString: #,0.0
+		displayFolder: 2 Prazo
+
+	/// Metade das notas é liberada em até este prazo.
+	measure 'Mediana de Dias' =
+			MEDIAN ( fNotas[Dias para Liberar] )
+		formatString: #,0.0
+		displayFolder: 2 Prazo
+
+	/// 90% das notas são liberadas em até este prazo.
+	measure 'P90 de Dias' =
+			PERCENTILE.INC ( fNotas[Dias para Liberar], 0.9 )
+		formatString: #,0.0
+		displayFolder: 2 Prazo
+
+	/// Dias corridos em cada etapa, só de notas já liberadas.
+	measure 'Dias Médios na Etapa' =
+			CALCULATE ( AVERAGE ( fEtapas[Dias na Etapa] ), KEEPFILTERS ( fEtapas[Nota Liberada] = "Sim" ) )
+		formatString: #,0.0
+		displayFolder: 2 Prazo
+
+	/// Peso da etapa no tempo total de liberação.
+	measure '% do Tempo' =
+			VAR DiasEtapa =
+			    CALCULATE ( SUM ( fEtapas[Dias na Etapa] ), KEEPFILTERS ( fEtapas[Nota Liberada] = "Sim" ) )
+			VAR DiasTotais =
+			    CALCULATE (
+			        SUM ( fEtapas[Dias na Etapa] ),
+			        KEEPFILTERS ( fEtapas[Nota Liberada] = "Sim" ),
+			        ALLSELECTED ( dEtapas )
+			    )
+			RETURN
+			    DIVIDE ( DiasEtapa, DiasTotais )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 2 Prazo
+
+	/// Notas com pagamento até 31/12/2025.
+	measure 'Notas Pagas' =
+			COUNT ( fNotas[Data de Pagamento] )
+		formatString: #,0
+		displayFolder: 3 Atraso
+
+	/// Notas pagas depois do vencimento.
+	measure 'Pagas em Atraso' =
+			CALCULATE ( [Notas Pagas], KEEPFILTERS ( fNotas[Dias de Atraso] > 0 ) )
+		formatString: #,0
+		displayFolder: 3 Atraso
+
+	/// Parte das notas pagas depois do vencimento.
+	measure '% em Atraso' =
+			DIVIDE ( [Pagas em Atraso], [Notas Pagas] )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 3 Atraso
+
+	/// Multa de 2% e juros de 1% ao mês pagos por atraso.
+	measure 'Encargos Pagos' =
+			SUM ( fNotas[Encargos] )
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		displayFolder: 3 Atraso
+
+	/// Quantidade de retenções. Uma nota pode ter mais de uma.
+	measure 'Retenções' =
+			COUNTROWS ( fRetencoes )
+		formatString: #,0
+		displayFolder: 4 Retenção
+
+	/// Soma dos dias corridos das retenções encerradas.
+	measure 'Dias Parados' =
+			SUM ( fRetencoes[Dias Retida] )
+		formatString: #,0
+		displayFolder: 4 Retenção
+
+	/// Duração média de uma retenção encerrada.
+	measure 'Dias Médios Parados' =
+			AVERAGE ( fRetencoes[Dias Retida] )
+		formatString: #,0.0
+		displayFolder: 4 Retenção
+
+	/// Notas ainda não liberadas em 31/12/2025.
+	measure 'Notas em Aberto' =
+			CALCULATE ( [Notas Recebidas], KEEPFILTERS ( fNotas[Situação] = "Em aberto" ) )
+		formatString: #,0
+		displayFolder: 5 Fila
+
+	/// Valor das notas ainda não liberadas em 31/12/2025.
+	measure 'Valor em Aberto' =
+			CALCULATE ( [Valor Recebido], KEEPFILTERS ( fNotas[Situação] = "Em aberto" ) )
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		displayFolder: 5 Fila
+
+	/// Valor em aberto com vencimento anterior a 31/12/2025.
+	measure 'Valor Vencido em Aberto' =
+			CALCULATE ( [Valor em Aberto], KEEPFILTERS ( fNotas[Vencimento] < DATE ( 2025, 12, 31 ) ) )
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		displayFolder: 5 Fila
+
+	/// Limite escolhido no segmentador, em dias corridos. Sem escolha única, usa 7.
+	measure 'Limite do Ateste' =
+			SELECTEDVALUE ( pLimiteAteste[Limite em Dias], 7 )
+		formatString: 0
+		displayFolder: 6 Simulação
+
+	/// Notas que ainda atrasariam se o ateste respeitasse o limite.
+	measure 'Atrasos Simulados' =
+			VAR LimiteDias = [Limite do Ateste]
+			RETURN
+			    SUMX (
+			        FILTER ( fNotas, NOT ISBLANK ( fNotas[Data de Pagamento] ) ),
+			        VAR DiasEconomizados = MAX ( 0, fNotas[Dias no Ateste] - LimiteDias )
+			        VAR AtrasoSimulado = MAX ( 0, fNotas[Dias de Atraso] - DiasEconomizados )
+			        RETURN
+			            IF ( AtrasoSimulado > 0, 1, 0 )
+			    )
+		formatString: #,0
+		displayFolder: 6 Simulação
+
+	/// Parte das notas pagas que ainda atrasaria com o limite.
+	measure '% em Atraso Simulado' =
+			DIVIDE ( [Atrasos Simulados], [Notas Pagas] )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 6 Simulação
+
+	/// Encargos recalculados descontando do atraso os dias de ateste acima do limite.
+	measure 'Encargos Simulados' =
+			VAR LimiteDias = [Limite do Ateste]
+			RETURN
+			    SUMX (
+			        FILTER ( fNotas, NOT ISBLANK ( fNotas[Data de Pagamento] ) ),
+			        VAR DiasEconomizados = MAX ( 0, fNotas[Dias no Ateste] - LimiteDias )
+			        VAR AtrasoSimulado = MAX ( 0, fNotas[Dias de Atraso] - DiasEconomizados )
+			        RETURN
+			            IF (
+			                AtrasoSimulado > 0,
+			                fNotas[Valor da Nota]
+			                    * ( RELATED ( dFornecedores[Multa] ) + RELATED ( dFornecedores[Juros ao Mês] ) / 30 * AtrasoSimulado ),
+			                0
+			            )
+			    )
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		displayFolder: 6 Simulação
+
+	/// Economia estimada com o limite de ateste.
+	measure 'Encargos Evitados' =
+			[Encargos Pagos] - [Encargos Simulados]
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		displayFolder: 6 Simulação
+
+	column Auxiliar
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Auxiliar
+
+	partition _Medidas = m
+		mode: import
+		source =
+				let
+				    Fonte = #table(type table [Auxiliar = text], {})
+				in
+				    Fonte

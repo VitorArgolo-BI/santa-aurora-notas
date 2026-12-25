@@ -1,0 +1,43 @@
+relationship 'fNotas por Data'
+	fromColumn: fNotas.'Data de Recebimento'
+	toColumn: dCalendario.Data
+
+relationship 'fNotas por Setor'
+	fromColumn: fNotas.'Código Setor'
+	toColumn: dSetores.'Código Setor'
+
+relationship 'fNotas por Fornecedor'
+	fromColumn: fNotas.'Código Fornecedor'
+	toColumn: dFornecedores.'Código Fornecedor'
+
+relationship 'fEtapas por Data'
+	fromColumn: fEtapas.'Data de Recebimento'
+	toColumn: dCalendario.Data
+
+relationship 'fEtapas por Setor'
+	fromColumn: fEtapas.'Código Setor'
+	toColumn: dSetores.'Código Setor'
+
+relationship 'fEtapas por Fornecedor'
+	fromColumn: fEtapas.'Código Fornecedor'
+	toColumn: dFornecedores.'Código Fornecedor'
+
+relationship 'fRetencoes por Data'
+	fromColumn: fRetencoes.'Data de Recebimento'
+	toColumn: dCalendario.Data
+
+relationship 'fRetencoes por Setor'
+	fromColumn: fRetencoes.'Código Setor'
+	toColumn: dSetores.'Código Setor'
+
+relationship 'fRetencoes por Fornecedor'
+	fromColumn: fRetencoes.'Código Fornecedor'
+	toColumn: dFornecedores.'Código Fornecedor'
+
+relationship 'fEtapas por Etapa'
+	fromColumn: fEtapas.Etapa
+	toColumn: dEtapas.Etapa
+
+relationship 'fRetencoes por Etapa'
+	fromColumn: fRetencoes.Etapa
+	toColumn: dEtapas.Etapa

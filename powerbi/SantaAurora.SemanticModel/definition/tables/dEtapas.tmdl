@@ -1,0 +1,31 @@
+/// As 5 etapas do fluxo, na ordem em que acontecem.
+table dEtapas
+
+	column Etapa
+		dataType: string
+		isKey
+		sortByColumn: Ordem
+		summarizeBy: none
+		sourceColumn: Etapa
+
+	column Ordem
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Ordem
+
+	column 'Responsável'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Responsável
+
+	partition dEtapas = m
+		mode: import
+		source =
+				let
+				    Fonte = #table(type table [Etapa = text, Ordem = Int64.Type, Responsável = text], {
+				        {"Recebimento", 1, "Protocolo"}, {"Conferência", 2, "Suprimentos"}, {"Ateste", 3, "Setor que pediu a compra"},
+				        {"Fiscal", 4, "Fiscal"}, {"Financeiro", 5, "Contas a pagar"}})
+				in
+				    Fonte

@@ -1,0 +1,74 @@
+/// Tabela fato: uma linha por nota e etapa percorrida.
+table fEtapas
+
+	column 'ID Nota'
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: ID Nota
+
+	column 'Data de Recebimento'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: Data de Recebimento
+
+	column 'Código Setor'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Código Setor
+
+	column 'Código Fornecedor'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Código Fornecedor
+
+	column Etapa
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Etapa
+
+	column 'Entrada na Etapa'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: Entrada na Etapa
+
+	column 'Saída da Etapa'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: Saída da Etapa
+
+	column 'Dias na Etapa'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Dias na Etapa
+
+	column 'Nota Liberada'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Nota Liberada
+
+	partition fEtapas = m
+		mode: import
+		source =
+				let
+				    Movimentacoes = Table.Buffer(MovimentacoesLimpas),
+				    // 1. Traz data, setor e fornecedor da nota, para as mesmas dimensões filtrarem todas as tabelas fato.
+				    //    A junção interna também retira as movimentações dos lançamentos em duplicidade
+				    ChavesNota = Table.RenameColumns(Table.SelectColumns(NotasLimpas, {"id_nota", "data_recebimento", "cod_setor", "cod_fornecedor"}), {
+				        {"id_nota", "nota"}, {"data_recebimento", "Data de Recebimento"}, {"cod_setor", "Código Setor"}, {"cod_fornecedor", "Código Fornecedor"}}),
+				    ComNota = Table.Join(Movimentacoes, {"id_nota"}, ChavesNota, {"nota"}, JoinKind.Inner),
+				    // 2. Marca as notas que já saíram do Financeiro, para a média usar só notas com as 5 etapas completas
+				    Liberadas = Table.RenameColumns(Table.SelectColumns(Table.SelectRows(Movimentacoes, each [etapa] = "Financeiro" and [#"Saída da Etapa"] <> null), {"id_nota"}), {{"id_nota", "nota_liberada"}}),
+				    ComLiberadas = Table.NestedJoin(ComNota, {"id_nota"}, Liberadas, {"nota_liberada"}, "lib", JoinKind.LeftOuter),
+				    NotaLiberada = Table.AddColumn(ComLiberadas, "Nota Liberada", each if Table.IsEmpty([lib]) then "Não" else "Sim", type text),
+				    SemAuxiliares = Table.RemoveColumns(NotaLiberada, {"lib", "nota", "id_mov"}),
+				    NomesAmigaveis = Table.RenameColumns(SemAuxiliares, {{"id_nota", "ID Nota"}, {"etapa", "Etapa"}})
+				in
+				    NomesAmigaveis

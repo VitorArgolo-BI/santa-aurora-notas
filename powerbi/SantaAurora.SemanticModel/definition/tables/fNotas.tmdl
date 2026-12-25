@@ -1,0 +1,134 @@
+/// Tabela fato: uma linha por nota fiscal recebida, sem os 23 lançamentos em duplicidade.
+table fNotas
+
+	column 'ID Nota'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: ID Nota
+
+	column 'Número da NF'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Número da NF
+
+	column 'Data de Recebimento'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: Data de Recebimento
+
+	column 'Código Setor'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Código Setor
+
+	column 'Código Fornecedor'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Código Fornecedor
+
+	column 'Tem Pedido'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Tem Pedido
+
+	column Vencimento
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: Vencimento
+
+	column 'Valor da Nota'
+		dataType: double
+		formatString: #,0.00
+		summarizeBy: sum
+		sourceColumn: Valor da Nota
+
+	column 'Data de Pagamento'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: Data de Pagamento
+
+	column Encargos
+		dataType: double
+		isHidden
+		summarizeBy: sum
+		sourceColumn: Encargos
+
+	column Retida
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Retida
+
+	column 'Data de Liberação'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: Data de Liberação
+
+	column 'Situação'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Situação
+
+	column 'Etapa Atual'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Etapa Atual
+
+	column 'Dias para Liberar'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Dias para Liberar
+
+	column 'Dias no Ateste'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Dias no Ateste
+
+	column 'Dias de Atraso'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Dias de Atraso
+
+	partition fNotas = m
+		mode: import
+		source =
+				let
+				    Notas = NotasLimpas,
+				    Movimentacoes = Table.Buffer(MovimentacoesLimpas),
+				    // 1. Pedido em branco vira uma informação explícita
+				    TemPedido = Table.AddColumn(Notas, "Tem Pedido", each if [numero_pedido] = null or [numero_pedido] = "" then "Não" else "Sim", type text),
+				    // 2. Nota retida é a que tem pelo menos uma linha em retencoes.csv
+				    IdsRetidos = Table.Distinct(Table.SelectColumns(RetencoesLimpas, {"id_nota"})),
+				    ComRetencao = Table.NestedJoin(TemPedido, {"id_nota"}, IdsRetidos, {"id_nota"}, "ret", JoinKind.LeftOuter),
+				    Retida = Table.AddColumn(ComRetencao, "Retida", each if Table.IsEmpty([ret]) then "Não" else "Sim", type text),
+				    // 3. A liberação é a saída da última etapa, o Financeiro
+				    Financeiro = Table.RenameColumns(Table.SelectColumns(Table.SelectRows(Movimentacoes, each [etapa] = "Financeiro"), {"id_nota", "Saída da Etapa"}), {{"Saída da Etapa", "Data de Liberação"}}),
+				    ComFinanceiro = Table.NestedJoin(Retida, {"id_nota"}, Financeiro, {"id_nota"}, "fin", JoinKind.LeftOuter),
+				    Liberacao = Table.ExpandTableColumn(ComFinanceiro, "fin", {"Data de Liberação"}),
+				    Situacao = Table.AddColumn(Liberacao, "Situação", each if [Data de Liberação] = null then "Em aberto" else "Liberada", type text),
+				    // 4. A etapa atual é a única movimentação sem data de saída
+				    Abertas = Table.RenameColumns(Table.SelectColumns(Table.SelectRows(Movimentacoes, each [#"Saída da Etapa"] = null), {"id_nota", "etapa"}), {{"etapa", "Etapa Atual"}}),
+				    ComAbertas = Table.NestedJoin(Situacao, {"id_nota"}, Abertas, {"id_nota"}, "abe", JoinKind.LeftOuter),
+				    EtapaAtual = Table.ExpandTableColumn(ComAbertas, "abe", {"Etapa Atual"}),
+				    // 5. Dias de ateste, usados na simulação
+				    Ateste = Table.RenameColumns(Table.SelectColumns(Table.SelectRows(Movimentacoes, each [etapa] = "Ateste"), {"id_nota", "Dias na Etapa"}), {{"Dias na Etapa", "Dias no Ateste"}}),
+				    ComAteste = Table.NestedJoin(EtapaAtual, {"id_nota"}, Ateste, {"id_nota"}, "ate", JoinKind.LeftOuter),
+				    DiasAteste = Table.ExpandTableColumn(ComAteste, "ate", {"Dias no Ateste"}),
+				    // 6. Prazos em dias corridos. Atraso negativo não ocorre: nota liberada cedo é paga no vencimento
+				    DiasLiberar = Table.AddColumn(DiasAteste, "Dias para Liberar", each if [Data de Liberação] = null then null else Duration.Days([Data de Liberação] - [data_recebimento]), Int64.Type),
+				    DiasAtraso = Table.AddColumn(DiasLiberar, "Dias de Atraso", each if [data_pagamento] = null then null else Duration.Days([data_pagamento] - [data_vencimento]), Int64.Type),
+				    SemAuxiliares = Table.RemoveColumns(DiasAtraso, {"ret", "numero_pedido", "data_emissao"}),
+				    NomesAmigaveis = Table.RenameColumns(SemAuxiliares, {
+				        {"id_nota", "ID Nota"}, {"numero_nf", "Número da NF"}, {"cod_fornecedor", "Código Fornecedor"}, {"cod_setor", "Código Setor"},
+				        {"data_recebimento", "Data de Recebimento"}, {"data_vencimento", "Vencimento"}, {"valor_nota", "Valor da Nota"},
+				        {"data_pagamento", "Data de Pagamento"}, {"encargos_pagos", "Encargos"}})
+				in
+				    NomesAmigaveis

@@ -1,0 +1,81 @@
+/// Endereço dos CSVs: a pasta do GitHub ou uma pasta do computador, terminada em barra. Ex.: C:\Projetos\notas-retidas-hospital\dados\brutos\
+expression FonteDados = "https://raw.githubusercontent.com/VitorArgolo-BI/notas-retidas-hospital/main/dados/brutos/" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+
+/// Lê um CSV no padrão brasileiro (separador ponto e vírgula, UTF-8) e promove o cabeçalho.
+expression fnLerCsv =
+		(arquivo as text) as table =>
+		let
+		    Conteudo = if Text.StartsWith(FonteDados, "http")
+		        then Web.Contents(FonteDados & arquivo)
+		        else File.Contents(FonteDados & arquivo),
+		    Csv = Csv.Document(Conteudo, [Delimiter = ";", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+		    Cabecalho = Table.PromoteHeaders(Csv, [PromoteAllScalars = true]),
+		    SemMarcaUtf8 = Table.TransformColumnNames(Cabecalho, each Text.Replace(_, "#(FEFF)", ""))
+		in
+		    SemMarcaUtf8
+
+/// Converte texto em data, em aaaa-mm-dd ou dd/mm/aaaa. Vazio vira nulo.
+expression fnData =
+		(texto as nullable text) as nullable date =>
+		if texto = null or texto = "" then null
+		else if Text.Contains(texto, "/") then Date.FromText(texto, [Format = "dd/MM/yyyy", Culture = "pt-BR"])
+		else Date.FromText(texto, [Format = "yyyy-MM-dd", Culture = "pt-BR"])
+
+/// Converte valores como 1234,56 ou R$ 1.234,56 em número. Vazio vira nulo.
+expression fnNumero =
+		(texto as nullable text) as nullable number =>
+		if texto = null or texto = "" then null
+		else Number.FromText(Text.Replace(Text.Replace(texto, "R$ ", ""), ".", ""), "pt-BR")
+
+/// Notas limpas, sem os lançamentos em duplicidade. Alimenta as 3 tabelas fato e não é carregada no modelo.
+expression NotasLimpas =
+		let
+		    Fonte = fnLerCsv("notas.csv"),
+		    // 1. Datas e valores vêm como texto; alguns valores têm R$ e ponto de milhar
+		    Convertida = Table.TransformColumns(Fonte, {
+		        {"id_nota", Int64.From, Int64.Type},
+		        {"data_emissao", fnData, type nullable date}, {"data_recebimento", fnData, type nullable date},
+		        {"data_vencimento", fnData, type nullable date}, {"data_pagamento", fnData, type nullable date},
+		        {"valor_nota", fnNumero, type nullable number}, {"encargos_pagos", fnNumero, type nullable number}}),
+		    // 2. A mesma nota lançada duas vezes: fica o primeiro lançamento (menor id). O Buffer garante a ordem
+		    Ordenada = Table.Buffer(Table.Sort(Convertida, {{"id_nota", Order.Ascending}})),
+		    SemDuplicidade = Table.Distinct(Ordenada, {"cod_fornecedor", "numero_nf", "data_emissao", "valor_nota"})
+		in
+		    SemDuplicidade
+
+/// Movimentações limpas, uma linha por nota e etapa. Não é carregada no modelo.
+expression MovimentacoesLimpas =
+		let
+		    Fonte = fnLerCsv("movimentacoes.csv"),
+		    // 1. A exportação repetiu algumas linhas inteiras
+		    SemDuplicatas = Table.Distinct(Fonte),
+		    Convertida = Table.TransformColumns(SemDuplicatas, {
+		        {"id_mov", Int64.From, Int64.Type}, {"id_nota", Int64.From, Int64.Type},
+		        {"data_entrada", fnData, type nullable date}, {"data_saida", fnData, type nullable date}}),
+		    // 2. Entrada depois da saída: datas trocadas. A etapa seguinte começa na maior das duas, o que confirma a troca
+		    Entrada = Table.AddColumn(Convertida, "Entrada na Etapa", each if [data_saida] <> null and [data_entrada] > [data_saida] then [data_saida] else [data_entrada], type nullable date),
+		    Saida = Table.AddColumn(Entrada, "Saída da Etapa", each if [data_saida] <> null and [data_entrada] > [data_saida] then [data_entrada] else [data_saida], type nullable date),
+		    Dias = Table.AddColumn(Saida, "Dias na Etapa", each if [#"Saída da Etapa"] = null then null else Duration.Days([#"Saída da Etapa"] - [Entrada na Etapa]), Int64.Type),
+		    ColunasUteis = Table.SelectColumns(Dias, {"id_mov", "id_nota", "etapa", "Entrada na Etapa", "Saída da Etapa", "Dias na Etapa"})
+		in
+		    ColunasUteis
+
+/// Retenções limpas, com os motivos padronizados. Não é carregada no modelo.
+expression RetencoesLimpas =
+		let
+		    Fonte = fnLerCsv("retencoes.csv"),
+		    Convertida = Table.TransformColumns(Fonte, {
+		        {"id_nota", Int64.From, Int64.Type}, {"data_inicio", fnData, type nullable date}, {"data_fim", fnData, type nullable date},
+		        {"motivo", each Text.Lower(Text.Trim(_)), type text}}),
+		    // 1. O mesmo motivo foi digitado de jeitos diferentes. Cada variação aponta para um nome único
+		    Padrao = [
+		        #"sem pedido de compra" = "Sem pedido de compra", #"sem pedido" = "Sem pedido de compra",
+		        #"divergência de valor" = "Divergência de valor", #"divergencia de valor" = "Divergência de valor",
+		        #"divergência de quantidade" = "Divergência de quantidade",
+		        #"ateste pendente na área" = "Ateste pendente na área", #"ateste pendente na area" = "Ateste pendente na área", #"ateste pendente" = "Ateste pendente na área",
+		        #"dados fiscais incorretos" = "Dados fiscais incorretos",
+		        #"certidão do fornecedor vencida" = "Certidão do fornecedor vencida"],
+		    MotivoPadronizado = Table.TransformColumns(Convertida, {{"motivo", each Record.FieldOrDefault(Padrao, _, "Motivo sem padrão"), type text}}),
+		    Dias = Table.AddColumn(MotivoPadronizado, "Dias Retida", each if [data_fim] = null then null else Duration.Days([data_fim] - [data_inicio]), Int64.Type)
+		in
+		    Dias

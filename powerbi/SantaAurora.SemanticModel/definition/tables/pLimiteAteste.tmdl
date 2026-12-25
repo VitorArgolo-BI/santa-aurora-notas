@@ -1,0 +1,16 @@
+/// Opções de limite para a simulação. Não tem ligação com as outras tabelas.
+table pLimiteAteste
+
+	column 'Limite em Dias'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Limite em Dias
+
+	partition pLimiteAteste = m
+		mode: import
+		source =
+				let
+				    Fonte = Table.FromColumns({{3..20}}, type table [Limite em Dias = Int64.Type])
+				in
+				    Fonte

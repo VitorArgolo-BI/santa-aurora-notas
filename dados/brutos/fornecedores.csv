@@ -1,0 +1,65 @@
+﻿cod_fornecedor;razao_social;cnpj;categoria;cidade;uf;prazo_dias;multa_atraso_pct;juros_mes_pct
+F001;Ipê Branco Distribuidora de Medicamentos Ltda;34.357.038/0001-38;Medicamentos;Goiânia;GO;28;0,02;0,01
+F002;Rio Manso Distribuidora de Medicamentos Ltda;55.977.769/0001-56;Medicamentos;Anápolis;GO;28;0,02;0,01
+F003;Vale Claro Distribuidora de Medicamentos Ltda;49741904000167;Medicamentos;Anápolis;GO;21;0,02;0,01
+F004;Morro Azul Distribuidora de Medicamentos Ltda;18348057000141;Medicamentos;Ribeirão Preto;SP;28;0,02;0,01
+F005;Serra Dourada Sul Distribuidora de Medicamentos Ltda;54.072.385/0001-21;Medicamentos;Anápolis;GO;21;0,02;0,01
+F006;Buriti Alto Distribuidora de Medicamentos Ltda;34.579.323/0001-01;Medicamentos;Anápolis;GO;21;0,02;0,01
+F007;Campo Sereno Distribuidora de Medicamentos Ltda;15.684.178/0001-76;Medicamentos;Goiânia;GO;30;0,02;0,01
+F008;Pequi Verde Distribuidora de Medicamentos Ltda;39.542.512/0001-15;Medicamentos;Anápolis;GO;28;0,02;0,01
+F009;Lagoa Mansa Distribuidora de Medicamentos Ltda;22.573.707/0001-20;Medicamentos;Anápolis;GO;30;0,02;0,01
+F010;Pedra Lisa Distribuidora de Medicamentos Ltda;34.292.572/0001-03;Medicamentos;Uberlândia;MG;30;0,02;0,01
+F011;Morro Azul Produtos Hospitalares Ltda;52.570.989/0001-72;Material hospitalar;Brasília;DF;28;0,02;0,01
+F012;Lagoa Mansa Produtos Hospitalares Ltda;26.986.609/0001-75;Material hospitalar;Goiânia;GO;30;0,02;0,01
+F013;Pedra Lisa Produtos Hospitalares Ltda;25.059.120/0001-95;Material hospitalar;Goiânia;GO;28;0,02;0,01
+F014;Buriti Alto Produtos Hospitalares Ltda;30.232.270/0001-99;Material hospitalar;Goiânia;GO;30;0,02;0,01
+F015;Campo Sereno Produtos Hospitalares Ltda;33.234.942/0001-93;Material hospitalar;Goiânia;GO;21;0,02;0,01
+F016;Pequi Verde Produtos Hospitalares Ltda;58.487.853/0001-80;Material hospitalar;Uberlândia;MG;28;0,02;0,01
+F017;Rio Manso Produtos Hospitalares Ltda;10.173.333/0001-76;Material hospitalar;Goiânia;GO;30;0,02;0,01
+F018;Vale Claro Produtos Hospitalares Ltda;45.657.191/0001-05;Material hospitalar;Ribeirão Preto;SP;30;0,02;0,01
+F019;Ipê Branco Produtos Hospitalares Ltda;27.689.752/0001-68;Material hospitalar;Ribeirão Preto;SP;28;0,02;0,01
+F020;Campo Sereno Implantes Ltda;23847140000103;Órteses e próteses;Anápolis;GO;30;0,02;0,01
+F021;Rio Manso Implantes Ltda;34.011.449/0001-77;Órteses e próteses;Aparecida de Goiânia;GO;21;0,02;0,01
+F022;Serra Dourada Sul Implantes Ltda;59.392.144/0001-83;Órteses e próteses;Anápolis;GO;30;0,02;0,01
+F023;Morro Azul Implantes Ltda;18.369.880/0001-33;Órteses e próteses;Ribeirão Preto;SP;28;0,02;0,01
+F024;Buriti Alto Implantes Ltda;37.681.178/0001-55;Órteses e próteses;Ribeirão Preto;SP;21;0,02;0,01
+F025;Ipê Branco Implantes Ltda;52731329000126;Órteses e próteses;Aparecida de Goiânia;GO;28;0,02;0,01
+F026;Lagoa Mansa Implantes Ltda;54.842.316/0001-50;Órteses e próteses;Goiânia;GO;30;0,02;0,01
+F027;Pequi Verde Implantes Ltda;43.054.662/0001-57;Órteses e próteses;Anápolis;GO;30;0,02;0,01
+F028;Pequi Verde Engenharia e Manutenção Ltda;43.882.615/0001-00;Manutenção;Goiânia;GO;28;0,02;0,01
+F029;Buriti Alto Engenharia e Manutenção Ltda;10.554.048/0001-03;Manutenção;Ribeirão Preto;SP;30;0,02;0,01
+F030;Rio Manso Engenharia e Manutenção Ltda;25.764.359/0001-66;Manutenção;Goiânia;GO;21;0,02;0,01
+F031;Ipê Branco Engenharia e Manutenção Ltda;11.178.006/0001-70;Manutenção;Anápolis;GO;21;0,02;0,01
+F032;Lagoa Mansa Engenharia e Manutenção Ltda;15.178.039/0001-70;Manutenção;Uberlândia;MG;30;0,02;0,01
+F033;Campo Sereno Engenharia e Manutenção Ltda;13.357.087/0001-09;Manutenção;Goiânia;GO;28;0,02;0,01
+F034;Pedra Lisa Engenharia e Manutenção Ltda;23.391.543/0001-82;Manutenção;Aparecida de Goiânia;GO;28;0,02;0,01
+F035;Morro Azul Engenharia e Manutenção Ltda;21.432.725/0001-29;Manutenção;Anápolis;GO;28;0,02;0,01
+F036;Vale Claro Engenharia e Manutenção Ltda;24.810.966/0001-52;Manutenção;Aparecida de Goiânia;GO;28;0,02;0,01
+F037;Buriti Alto Alimentos Ltda;46.168.709/0001-00;Alimentação;Anápolis;GO;21;0,02;0,01
+F038;Vale Claro Alimentos Ltda;37.851.581/0001-85;Alimentação;Anápolis;GO;28;0,02;0,01
+F039;Pequi Verde Alimentos Ltda;37.371.329/0001-79;Alimentação;Ribeirão Preto;SP;28;0,02;0,01
+F040;Lagoa Mansa Alimentos Ltda;28.450.359/0001-80;Alimentação;Goiânia;GO;28;0,02;0,01
+F041;Rio Manso Alimentos Ltda;13.848.199/0001-54;Alimentação;Goiânia;GO;21;0,02;0,01
+F042;Morro Azul Alimentos Ltda;39.440.052/0001-14;Alimentação;Anápolis;GO;28;0,02;0,01
+F043;Ipê Branco Alimentos Ltda;16.796.766/0001-64;Alimentação;Goiânia;GO;21;0,02;0,01
+F044;Ipê Branco Diagnóstica Ltda;13.263.559/0001-56;Reagentes e análises;Uberlândia;MG;28;0,02;0,01
+F045;Serra Dourada Sul Diagnóstica Ltda;37.784.651/0001-20;Reagentes e análises;Goiânia;GO;28;0,02;0,01
+F046;Campo Sereno Diagnóstica Ltda;11.107.492/0001-35;Reagentes e análises;Ribeirão Preto;SP;30;0,02;0,01
+F047;Lagoa Mansa Diagnóstica Ltda;51.295.708/0001-58;Reagentes e análises;Anápolis;GO;30;0,02;0,01
+F048;Vale Claro Diagnóstica Ltda;43.705.568/0001-10;Reagentes e análises;Goiânia;GO;28;0,02;0,01
+F049;Pedra Lisa Diagnóstica Ltda;35745758000133;Reagentes e análises;Anápolis;GO;28;0,02;0,01
+F050;Vale Claro Gases e Equipamentos Ltda;32.824.752/0001-63;Gases e equipamentos;Anápolis;GO;28;0,02;0,01
+F051;Ipê Branco Gases e Equipamentos Ltda;12.886.801/0001-85;Gases e equipamentos;Ribeirão Preto;SP;28;0,02;0,01
+F052;Serra Dourada Sul Gases e Equipamentos Ltda;57.233.116/0001-98;Gases e equipamentos;Ribeirão Preto;SP;28;0,02;0,01
+F053;Rio Manso Gases e Equipamentos Ltda;23.716.332/0001-72;Gases e equipamentos;Anápolis;GO;30;0,02;0,01
+F054;Campo Sereno Imagem Médica Ltda;30609302000122;Contraste e filmes;Goiânia;GO;21;0,02;0,01
+F055;Pedra Lisa Imagem Médica Ltda;16.035.405/0001-03;Contraste e filmes;Brasília;DF;28;0,02;0,01
+F056;Vale Claro Imagem Médica Ltda;39.162.579/0001-24;Contraste e filmes;Goiânia;GO;30;0,02;0,01
+F057;Serra Dourada Sul Imagem Médica Ltda;25.678.501/0001-52;Contraste e filmes;Anápolis;GO;30;0,02;0,01
+F058;Pedra Lisa Higiene Profissional Ltda;14.467.941/0001-44;Limpeza;Goiânia;GO;28;0,02;0,01
+F059;Pequi Verde Higiene Profissional Ltda;19.454.872/0001-58;Limpeza;Anápolis;GO;21;0,02;0,01
+F060;Vale Claro Higiene Profissional Ltda;52.197.464/0001-33;Limpeza;Anápolis;GO;21;0,02;0,01
+F061;Serra Dourada Sul Higiene Profissional Ltda;13372712000183;Limpeza;Goiânia;GO;28;0,02;0,01
+F062;Pequi Verde Sistemas Ltda;55.143.522/0001-34;Tecnologia;Uberlândia;MG;28;0,02;0,01
+F063;Pedra Lisa Sistemas Ltda;13.409.020/0001-62;Tecnologia;Uberlândia;MG;21;0,02;0,01
+F064;Ipê Branco Sistemas Ltda;24.160.686/0001-46;Tecnologia;Brasília;DF;21;0,02;0,01

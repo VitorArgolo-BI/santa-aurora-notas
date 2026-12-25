@@ -1,0 +1,70 @@
+/// Tabela fato: uma linha por retenção registrada.
+table fRetencoes
+
+	column 'ID Nota'
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: ID Nota
+
+	column 'Data de Recebimento'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: Data de Recebimento
+
+	column 'Código Setor'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Código Setor
+
+	column 'Código Fornecedor'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Código Fornecedor
+
+	column Etapa
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Etapa
+
+	column Motivo
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Motivo
+
+	column 'Início da Retenção'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: Início da Retenção
+
+	column 'Fim da Retenção'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: Fim da Retenção
+
+	column 'Dias Retida'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Dias Retida
+
+	partition fRetencoes = m
+		mode: import
+		source =
+				let
+				    Dias = RetencoesLimpas,
+				    // Traz data, setor e fornecedor da nota
+				    ChavesNota = Table.RenameColumns(Table.SelectColumns(NotasLimpas, {"id_nota", "data_recebimento", "cod_setor", "cod_fornecedor"}), {
+				        {"id_nota", "nota"}, {"data_recebimento", "Data de Recebimento"}, {"cod_setor", "Código Setor"}, {"cod_fornecedor", "Código Fornecedor"}}),
+				    ComNota = Table.Join(Dias, {"id_nota"}, ChavesNota, {"nota"}, JoinKind.Inner),
+				    SemAuxiliares = Table.RemoveColumns(ComNota, {"nota", "id_retencao"}),
+				    NomesAmigaveis = Table.RenameColumns(SemAuxiliares, {
+				        {"id_nota", "ID Nota"}, {"etapa", "Etapa"}, {"motivo", "Motivo"}, {"data_inicio", "Início da Retenção"}, {"data_fim", "Fim da Retenção"}})
+				in
+				    NomesAmigaveis

@@ -1,0 +1,11 @@
+﻿cod_setor;nome_setor;centro_custo;tipo_setor
+S01;Farmácia;CC-110;Assistencial
+S02;Almoxarifado Central;CC-120;Apoio
+S03;Centro Cirúrgico;CC-130;Assistencial
+S04;Manutenção Predial;CC-140;Apoio
+S05;Nutrição;CC-150;Apoio
+S06;Laboratório;CC-160;Assistencial
+S07;UTI;CC-170;Assistencial
+S08;Diagnóstico por Imagem;CC-180;Assistencial
+S09;Higienização e Lavanderia;CC-190;Apoio
+S10;Tecnologia da Informação;CC-200;Apoio

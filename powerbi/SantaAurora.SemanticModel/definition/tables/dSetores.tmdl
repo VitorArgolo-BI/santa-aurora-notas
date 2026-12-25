@@ -1,0 +1,32 @@
+/// Setor que pediu a compra e atesta o recebimento.
+table dSetores
+
+	column 'Código Setor'
+		dataType: string
+		isKey
+		summarizeBy: none
+		sourceColumn: Código Setor
+
+	column Setor
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Setor
+
+	column 'Centro de Custo'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Centro de Custo
+
+	column 'Tipo de Setor'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Tipo de Setor
+
+	partition dSetores = m
+		mode: import
+		source =
+				let
+				    Fonte = fnLerCsv("setores.csv"),
+				    NomesAmigaveis = Table.RenameColumns(Fonte, {{"cod_setor", "Código Setor"}, {"nome_setor", "Setor"}, {"centro_custo", "Centro de Custo"}, {"tipo_setor", "Tipo de Setor"}})
+				in
+				    NomesAmigaveis
