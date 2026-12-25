@@ -184,6 +184,159 @@ table _Medidas
 		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
 		displayFolder: 6 Simulação
 
+	/// Dias médios da etapa. Na coluna Total, dias médios até a liberação.
+	measure 'Dias no Mapa' =
+			IF ( HASONEVALUE ( dEtapas[Etapa] ), [Dias Médios na Etapa], [Dias Médios de Liberação] )
+		formatString: #,0.0
+		displayFolder: 2 Prazo
+
+	/// Dias médios de ateste no Centro Cirúrgico.
+	measure 'Ateste Centro Cirúrgico' =
+			CALCULATE (
+			    [Dias Médios na Etapa],
+			    dEtapas[Etapa] = "Ateste",
+			    KEEPFILTERS ( dSetores[Setor] = "Centro Cirúrgico" )
+			)
+		formatString: #,0.0
+		displayFolder: 2 Prazo
+
+	/// Dias médios de ateste nos demais setores.
+	measure 'Ateste Outros Setores' =
+			CALCULATE (
+			    [Dias Médios na Etapa],
+			    dEtapas[Etapa] = "Ateste",
+			    KEEPFILTERS ( dSetores[Setor] <> "Centro Cirúrgico" )
+			)
+		formatString: #,0.0
+		displayFolder: 2 Prazo
+
+	/// Retenções por dados fiscais incorretos. Cada nota tem no máximo uma.
+	measure 'Notas com Erro Fiscal' =
+			CALCULATE ( [Retenções], KEEPFILTERS ( fRetencoes[Motivo] = "Dados fiscais incorretos" ) )
+		formatString: #,0
+		displayFolder: 4 Retenção
+
+	/// Parte das notas retida por dados fiscais incorretos.
+	measure '% com Erro Fiscal' =
+			DIVIDE ( [Notas com Erro Fiscal], [Notas Recebidas] )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 4 Retenção
+
+	/// Complemento do cartão Notas recebidas.
+	measure 'Texto Valor Recebido' =
+			"R$ " & FORMAT ( [Valor Recebido] / 1000000, "#,0.0", "pt-BR" ) & " mi"
+		displayFolder: 7 Textos
+
+	/// Complemento do cartão Notas retidas.
+	measure 'Texto Retidas' =
+			FORMAT ( [Notas Retidas] + 0, "#,0", "pt-BR" ) & " notas"
+		displayFolder: 7 Textos
+
+	/// Complemento do cartão Dias até liberar.
+	measure 'Texto P90' =
+			"90% em até " & FORMAT ( [P90 de Dias], "0", "pt-BR" ) & " dias"
+		displayFolder: 7 Textos
+
+	/// Complemento do cartão Pagas em atraso.
+	measure 'Texto Atraso' =
+			FORMAT ( [Pagas em Atraso] + 0, "#,0", "pt-BR" ) & " notas"
+		displayFolder: 7 Textos
+
+	/// Complemento do cartão Em aberto.
+	measure 'Texto Em Aberto' =
+			"R$ " & FORMAT ( [Valor em Aberto] / 1000000, "#,0.0", "pt-BR" ) & " mi"
+		displayFolder: 7 Textos
+
+	/// Parte dos encargos que veio de notas retidas.
+	measure 'Texto Encargos Retidas' =
+			VAR EncargosRetidas = CALCULATE ( [Encargos Pagos], KEEPFILTERS ( fNotas[Retida] = "Sim" ) )
+			RETURN
+			    FORMAT ( DIVIDE ( EncargosRetidas, [Encargos Pagos], 0 ), "0%", "pt-BR" ) & " vieram de notas retidas"
+		displayFolder: 7 Textos
+
+	/// Encargos das notas que não ficaram retidas.
+	measure 'Texto Encargos Demais' =
+			VAR NotasDemais = CALCULATE ( [Notas Recebidas], KEEPFILTERS ( fNotas[Retida] = "Não" ) ) + 0
+			VAR EncargosDemais = CALCULATE ( [Encargos Pagos], KEEPFILTERS ( fNotas[Retida] = "Não" ) ) + 0
+			RETURN
+			    "As demais " & FORMAT ( NotasDemais, "#,0", "pt-BR" )
+			        & " notas custaram R$ " & FORMAT ( EncargosDemais / 1000, "#,0.0", "pt-BR" ) & " mil"
+		displayFolder: 7 Textos
+
+	/// Peso da etapa, escrito por extenso.
+	measure 'Texto % do Tempo' =
+			FORMAT ( [% do Tempo da Etapa], "0.0%", "pt-BR" ) & " do tempo"
+		displayFolder: 7 Textos
+
+	/// Peso da etapa no tempo total, mesmo quando o visual está filtrado em uma só etapa.
+	measure '% do Tempo da Etapa' =
+			DIVIDE ( [Dias de Notas Liberadas], CALCULATE ( [Dias de Notas Liberadas], REMOVEFILTERS ( dEtapas ) ) )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 2 Prazo
+
+	/// Soma de dias das notas liberadas.
+	measure 'Dias de Notas Liberadas' =
+			CALCULATE ( SUM ( fEtapas[Dias na Etapa] ), KEEPFILTERS ( fEtapas[Nota Liberada] = "Sim" ) )
+		formatString: #,0
+		displayFolder: 2 Prazo
+
+	/// Resultado da simulação por extenso.
+	measure 'Texto Simulação' =
+			"Notas pagas em atraso cairiam de " & FORMAT ( [Pagas em Atraso] + 0, "#,0", "pt-BR" ) & " para " & FORMAT ( [Atrasos Simulados] + 0, "#,0", "pt-BR" ) & "."
+		displayFolder: 7 Textos
+
+	/// Rosa para notas retidas.
+	measure 'Cor da Retenção' =
+			IF ( SELECTEDVALUE ( fNotas[Retida] ) = "Sim", "#E8638A", "#AFC6CD" )
+		displayFolder: 8 Aparência
+
+	/// Cinza para mês com mais de 2% das notas em aberto, rosa para encargos 40% acima da média.
+	measure 'Cor do Mês' =
+			VAR MediaMensal = AVERAGEX ( ALL ( dCalendario[Mês], dCalendario[Mês Número] ), [Encargos Pagos] )
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        DIVIDE ( [Notas em Aberto], [Notas Recebidas] ) > 0.02, "#AFC6CD",
+			        [Encargos Pagos] > 1.4 * MediaMensal, "#E8638A",
+			        "#00668C"
+			    )
+		displayFolder: 8 Aparência
+
+	/// Rosa para setor com mais de 10% dos encargos.
+	measure 'Cor do Setor' =
+			IF ( DIVIDE ( [Encargos Pagos], CALCULATE ( [Encargos Pagos], REMOVEFILTERS ( dSetores ) ) ) > 0.1, "#E8638A", "#00668C" )
+		displayFolder: 8 Aparência
+
+	/// Rosa para motivo com mais de 25% dos dias parados.
+	measure 'Cor do Motivo' =
+			IF ( DIVIDE ( [Dias Parados], CALCULATE ( [Dias Parados], REMOVEFILTERS ( fRetencoes[Motivo] ) ) ) > 0.25, "#E8638A", "#00668C" )
+		displayFolder: 8 Aparência
+
+	/// Rosa para setor com mais de 15% das notas sem pedido.
+	measure 'Cor Sem Pedido' =
+			IF ( [% Sem Pedido] > 0.15, "#E8638A", "#00668C" )
+		displayFolder: 8 Aparência
+
+	/// Cinco faixas de cor: até 1,5, 3, 5, 10 e acima de 10 dias.
+	measure 'Cor do Mapa' =
+			VAR Dias = [Dias no Mapa]
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        NOT HASONEVALUE ( dEtapas[Etapa] ), "#FFFFFF",
+			        Dias < 1.5, "#EAF2F5",
+			        Dias < 3, "#CFE1E7",
+			        Dias < 5, "#A9C9D4",
+			        Dias < 10, "#4F8FA3",
+			        "#00546E"
+			    )
+		displayFolder: 8 Aparência
+
+	/// Texto branco sobre as faixas escuras.
+	measure 'Cor do Texto do Mapa' =
+			IF ( HASONEVALUE ( dEtapas[Etapa] ) && [Dias no Mapa] >= 5, "#FFFFFF", "#10262E" )
+		displayFolder: 8 Aparência
+
 	column Auxiliar
 		dataType: string
 		isHidden

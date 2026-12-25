@@ -17,13 +17,13 @@ import pandas as pd
 RAIZ = Path(__file__).resolve().parent.parent
 IMAGENS = RAIZ / "imagens"
 IMAGENS.mkdir(exist_ok=True)
-AZUL, LARANJA, CINZA, TEXTO, APOIO = "#257DE0", "#D1521A", "#A3A3A3", "#191919", "#5F5F5F"
+ROSA, CINZA, TEXTO, APOIO = "#E8638A", "#AFC6CD", "#10262E", "#546C75"
 MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out"]
 
 plt.rcParams.update({
     "font.size": 11, "text.color": TEXTO, "axes.labelcolor": APOIO, "xtick.color": APOIO, "ytick.color": APOIO,
-    "axes.spines.top": False, "axes.spines.right": False, "axes.edgecolor": "#CFCFCF",
-    "axes.grid": True, "grid.color": "#ECECEC", "axes.axisbelow": True,
+    "axes.spines.top": False, "axes.spines.right": False, "axes.edgecolor": "#C4D3D8",
+    "axes.grid": True, "grid.color": "#E3ECEF", "axes.axisbelow": True,
 })
 
 
@@ -41,7 +41,7 @@ def barras(dados, destaque, rotulo, eixo, titulo, nome):
     """Barras horizontais em ordem, com as conclusões em destaque."""
     dados = dados.sort_values()
     fig, ax = plt.subplots(figsize=(9, 4.3), layout="constrained")
-    desenho = ax.barh(dados.index, dados, color=[LARANJA if x in destaque else CINZA for x in dados.index], height=0.62)
+    desenho = ax.barh(dados.index, dados, color=[ROSA if x in destaque else CINZA for x in dados.index], height=0.62)
     ax.bar_label(desenho, [rotulo(x) for x in dados], padding=4)
     ax.set_xlim(0, dados.max() * 1.15)
     ax.grid(axis="y", visible=False)
@@ -70,7 +70,7 @@ barras(setores, ["Centro Cirúrgico", "Manutenção Predial"], br, "Multa e juro
 # Novembro e dezembro ficam fora: parte das notas ainda não tinha ateste em 31/12
 m = consulta("05_ateste_centro_cirurgico.sql").iloc[:10]
 fig, ax = plt.subplots(figsize=(9, 4.3), layout="constrained")
-for coluna, cor, nome in [("dias_centro_cirurgico", LARANJA, "Centro\nCirúrgico"), ("dias_outros_setores", CINZA, "Outros\nsetores")]:
+for coluna, cor, nome in [("dias_centro_cirurgico", ROSA, "Centro\nCirúrgico"), ("dias_outros_setores", CINZA, "Outros\nsetores")]:
     ax.plot(MESES, m[coluna], color=cor, lw=2, marker="o", ms=6)
     ax.annotate(f"{nome}\n{br(m[coluna].iloc[-1])}", (9, m[coluna].iloc[-1]), xytext=(12, 0), textcoords="offset points", va="center")
 ax.set_ylim(0, 25)

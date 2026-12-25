@@ -63,6 +63,11 @@ table fNotas
 		summarizeBy: none
 		sourceColumn: Retida
 
+	column 'Grupo de Retenção'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Grupo de Retenção
+
 	column 'Data de Liberação'
 		dataType: dateTime
 		formatString: dd/mm/yyyy
@@ -109,9 +114,10 @@ table fNotas
 				    IdsRetidos = Table.Distinct(Table.SelectColumns(RetencoesLimpas, {"id_nota"})),
 				    ComRetencao = Table.NestedJoin(TemPedido, {"id_nota"}, IdsRetidos, {"id_nota"}, "ret", JoinKind.LeftOuter),
 				    Retida = Table.AddColumn(ComRetencao, "Retida", each if Table.IsEmpty([ret]) then "Não" else "Sim", type text),
+				    Grupo = Table.AddColumn(Retida, "Grupo de Retenção", each if [Retida] = "Sim" then "Retida" else "Não retida", type text),
 				    // 3. A liberação é a saída da última etapa, o Financeiro
 				    Financeiro = Table.RenameColumns(Table.SelectColumns(Table.SelectRows(Movimentacoes, each [etapa] = "Financeiro"), {"id_nota", "Saída da Etapa"}), {{"Saída da Etapa", "Data de Liberação"}}),
-				    ComFinanceiro = Table.NestedJoin(Retida, {"id_nota"}, Financeiro, {"id_nota"}, "fin", JoinKind.LeftOuter),
+				    ComFinanceiro = Table.NestedJoin(Grupo, {"id_nota"}, Financeiro, {"id_nota"}, "fin", JoinKind.LeftOuter),
 				    Liberacao = Table.ExpandTableColumn(ComFinanceiro, "fin", {"Data de Liberação"}),
 				    Situacao = Table.AddColumn(Liberacao, "Situação", each if [Data de Liberação] = null then "Em aberto" else "Liberada", type text),
 				    // 4. A etapa atual é a única movimentação sem data de saída

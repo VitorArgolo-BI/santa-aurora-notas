@@ -4,7 +4,7 @@
 
 Análise de 5.400 notas fiscais do Hospital Santa Aurora, um hospital fictício de 180 leitos em Anápolis (GO). Empresa, fornecedores e dados são fictícios.
 
-![Tempo por etapa](imagens/01-tempo-por-etapa.png)
+![Prévia da página Visão geral do painel](imagens/painel-1-visao-geral.png)
 
 ## O problema
 
@@ -34,11 +34,23 @@ Cada nota passa por 5 etapas: Recebimento, Conferência, Ateste, Fiscal e Financ
 - **Cinco dos 64 fornecedores** respondem por 52% das retenções por erro fiscal.
 - **Em 31/12/2025, 201 notas estavam em aberto**, no valor de R$ 1,50 milhão, sendo R$ 185 mil já vencidos.
 
+![Tempo por etapa](imagens/01-tempo-por-etapa.png)
+
 ![Motivos de retenção](imagens/02-motivos-de-retencao.png)
 
 ![Encargos por setor](imagens/03-encargos-por-setor.png)
 
 ![Ateste do Centro Cirúrgico](imagens/04-ateste-centro-cirurgico.png)
+
+## O painel
+
+| Onde trava | Causas |
+| --- | --- |
+| ![Prévia da página Onde trava](imagens/painel-2-onde-trava.png) | ![Prévia da página Causas](imagens/painel-3-causas.png) |
+
+![Prévia da página Simulação e fila](imagens/painel-4-simulacao-e-fila.png)
+
+As imagens do painel são prévias do layout, montadas com os números deste projeto. Não são capturas do Power BI Desktop, onde fontes e espaçamentos podem variar um pouco.
 
 ## Recomendações
 
@@ -55,7 +67,7 @@ A simulação desconta do atraso cada dia economizado e mantém o tempo das outr
 1. **Limpeza (Power Query e Python):** 260 movimentações repetidas, 23 notas lançadas duas vezes, 31 pares de datas trocados, datas em dois formatos, valores gravados como texto e motivos digitados de jeitos diferentes.
 2. **Consultas (SQL):** 8 perguntas de negócio em SQLite, com JOIN, GROUP BY, HAVING, CASE, subconsulta e uma CTE na simulação.
 3. **Simulador (Excel):** encargos recalculados por nota, com limite de ateste, multa e juros editáveis.
-4. **Modelo e painel (Power BI):** 3 tabelas fato que compartilham as mesmas dimensões, 25 medidas DAX e 4 páginas, uma delas com simulação.
+4. **Modelo e painel (Power BI):** 3 tabelas fato que compartilham as mesmas dimensões, 48 medidas DAX (23 delas para textos, cores e comparações do painel) e 4 páginas, uma delas com simulação.
 
 As decisões de tratamento estão comentadas em [`scripts/montar_sqlite.py`](scripts/montar_sqlite.py) e nas etapas do Power Query. Usei IA como apoio na construção do código e do painel.
 
@@ -75,7 +87,7 @@ excel/           simulador de encargos e tempo por setor, com fórmulas
 powerbi/         projeto do Power BI (.pbip), com modelo e relatório em texto
 scripts/         geração da base, limpeza, planilha, gráficos e conferência
 docs/            números de conferência entre SQL e Power BI
-imagens/         gráficos deste README
+imagens/         gráficos e prévias do painel usados neste README
 ```
 
 ## Como abrir o painel
