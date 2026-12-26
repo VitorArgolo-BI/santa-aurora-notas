@@ -11,42 +11,24 @@ from pathlib import Path
 import matplotlib
 
 matplotlib.use("Agg")
-import matplotlib.pyplot as plt
 import pandas as pd
 
+from identidade import AZUL, IMAGENS, ROSA, br, quadro, salvar
+
 RAIZ = Path(__file__).resolve().parent.parent
-IMAGENS = RAIZ / "imagens"
-IMAGENS.mkdir(exist_ok=True)
-ROSA, CINZA, TEXTO, APOIO = "#E8638A", "#AFC6CD", "#10262E", "#546C75"
 MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out"]
 
-plt.rcParams.update({
-    "font.size": 11, "text.color": TEXTO, "axes.labelcolor": APOIO, "xtick.color": APOIO, "ytick.color": APOIO,
-    "axes.spines.top": False, "axes.spines.right": False, "axes.edgecolor": "#C4D3D8",
-    "axes.grid": True, "grid.color": "#E3ECEF", "axes.axisbelow": True,
-})
 
-
-def br(valor, casas=1):
-    return f"{valor:,.{casas}f}".replace(",", "X").replace(".", ",").replace("X", ".")
-
-
-def salvar(fig, titulo, nome):
-    fig.suptitle(titulo, x=0.02, ha="left", fontsize=14, fontweight="bold")
-    fig.savefig(IMAGENS / nome, dpi=150)
-    plt.close(fig)
-
-
-def barras(dados, destaque, rotulo, eixo, titulo, nome):
+def barras(dados, destaque, rotulo, subtitulo, titulo, nome):
     """Barras horizontais em ordem, com as conclusões em destaque."""
     dados = dados.sort_values()
-    fig, ax = plt.subplots(figsize=(9, 4.3), layout="constrained")
-    desenho = ax.barh(dados.index, dados, color=[ROSA if x in destaque else CINZA for x in dados.index], height=0.62)
+    fig, ax = quadro(titulo, subtitulo)
+    desenho = ax.barh(dados.index, dados, color=[ROSA if x in destaque else AZUL for x in dados.index], height=0.62)
     ax.bar_label(desenho, [rotulo(x) for x in dados], padding=4)
     ax.set_xlim(0, dados.max() * 1.15)
     ax.grid(axis="y", visible=False)
-    ax.set_xlabel(eixo)
-    salvar(fig, titulo, nome)
+    ax.xaxis.set_major_formatter(lambda x, _: br(x, 0))
+    salvar(fig, nome)
 
 
 def consulta(nome):
@@ -69,14 +51,13 @@ barras(setores, ["Centro Cirúrgico", "Manutenção Predial"], br, "Multa e juro
 
 # Novembro e dezembro ficam fora: parte das notas ainda não tinha ateste em 31/12
 m = consulta("05_ateste_centro_cirurgico.sql").iloc[:10]
-fig, ax = plt.subplots(figsize=(9, 4.3), layout="constrained")
-for coluna, cor, nome in [("dias_centro_cirurgico", ROSA, "Centro\nCirúrgico"), ("dias_outros_setores", CINZA, "Outros\nsetores")]:
+fig, ax = quadro("O ateste do Centro Cirúrgico piorou a partir de setembro",
+                 "Dias médios de ateste, por mês de recebimento da nota, 2025")
+for coluna, cor, nome in [("dias_centro_cirurgico", ROSA, "Centro\nCirúrgico"), ("dias_outros_setores", AZUL, "Outros\nsetores")]:
     ax.plot(MESES, m[coluna], color=cor, lw=2, marker="o", ms=6)
     ax.annotate(f"{nome}\n{br(m[coluna].iloc[-1])}", (9, m[coluna].iloc[-1]), xytext=(12, 0), textcoords="offset points", va="center")
 ax.set_ylim(0, 25)
 ax.set_xlim(-0.3, 10.2)
-ax.set_ylabel("Dias médios de ateste")
-ax.set_xlabel("Mês de recebimento da nota, 2025")
-salvar(fig, "O ateste do Centro Cirúrgico piorou a partir de setembro", "04-ateste-centro-cirurgico.png")
+salvar(fig, "04-ateste-centro-cirurgico.png")
 con.close()
 print(f"Gráficos salvos em {IMAGENS}")
