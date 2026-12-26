@@ -222,6 +222,18 @@ table _Medidas
 		formatString: 0.0%;-0.0%;0.0%
 		displayFolder: 4 Retenção
 
+	/// Encargos em milhares de reais, para rótulos curtos nos gráficos.
+	measure 'Encargos em Mil' =
+			DIVIDE ( [Encargos Pagos], 1000 )
+		formatString: #,0.0
+		displayFolder: 3 Atraso
+
+	/// Encargos simulados em milhares de reais, para rótulos curtos nos gráficos.
+	measure 'Simulados em Mil' =
+			DIVIDE ( [Encargos Simulados], 1000 )
+		formatString: #,0.0
+		displayFolder: 6 Simulação
+
 	/// Complemento do cartão Notas recebidas.
 	measure 'Texto Valor Recebido' =
 			"R$ " & FORMAT ( [Valor Recebido] / 1000000, "#,0.0", "pt-BR" ) & " mi"

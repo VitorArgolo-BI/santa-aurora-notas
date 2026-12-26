@@ -41,11 +41,11 @@
                       "Entity": "_Medidas"
                     }
                   },
-                  "Property": "Encargos Pagos"
+                  "Property": "Encargos em Mil"
                 }
               },
-              "queryRef": "_Medidas.Encargos Pagos",
-              "nativeQueryRef": "Encargos Pagos",
+              "queryRef": "_Medidas.Encargos em Mil",
+              "nativeQueryRef": "Encargos em Mil",
               "displayName": "Hoje"
             },
             {
@@ -56,11 +56,11 @@
                       "Entity": "_Medidas"
                     }
                   },
-                  "Property": "Encargos Simulados"
+                  "Property": "Simulados em Mil"
                 }
               },
-              "queryRef": "_Medidas.Encargos Simulados",
-              "nativeQueryRef": "Encargos Simulados",
+              "queryRef": "_Medidas.Simulados em Mil",
+              "nativeQueryRef": "Simulados em Mil",
               "displayName": "Com o limite"
             }
           ]
@@ -76,7 +76,7 @@
                     "Entity": "_Medidas"
                   }
                 },
-                "Property": "Encargos Pagos"
+                "Property": "Encargos em Mil"
               }
             },
             "direction": "Descending"
@@ -102,7 +102,7 @@
             }
           },
           "selector": {
-            "metadata": "_Medidas.Encargos Pagos"
+            "metadata": "_Medidas.Encargos em Mil"
           }
         },
         {
@@ -120,7 +120,7 @@
             }
           },
           "selector": {
-            "metadata": "_Medidas.Encargos Simulados"
+            "metadata": "_Medidas.Simulados em Mil"
           }
         }
       ],
@@ -165,6 +165,27 @@
       "categoryAxis": [
         {
           "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "preferredCategoryWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            },
+            "maxMarginFactor": {
+              "expr": {
+                "Literal": {
+                  "Value": "40L"
+                }
+              }
+            },
             "showAxisTitle": {
               "expr": {
                 "Literal": {
@@ -203,6 +224,13 @@
       "valueAxis": [
         {
           "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
             "showAxisTitle": {
               "expr": {
                 "Literal": {
@@ -225,13 +253,6 @@
                       "Value": "'#546C75'"
                     }
                   }
-                }
-              }
-            },
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
                 }
               }
             },
@@ -290,7 +311,7 @@
             "labelDisplayUnits": {
               "expr": {
                 "Literal": {
-                  "Value": "1000D"
+                  "Value": "1D"
                 }
               }
             },

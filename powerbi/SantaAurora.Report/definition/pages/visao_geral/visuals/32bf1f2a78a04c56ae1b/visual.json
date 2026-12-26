@@ -41,12 +41,12 @@
                       "Entity": "_Medidas"
                     }
                   },
-                  "Property": "Encargos Pagos"
+                  "Property": "Encargos em Mil"
                 }
               },
-              "queryRef": "_Medidas.Encargos Pagos",
-              "nativeQueryRef": "Encargos Pagos",
-              "displayName": "Encargos"
+              "queryRef": "_Medidas.Encargos em Mil",
+              "nativeQueryRef": "Encargos em Mil",
+              "displayName": "Encargos (R$ mil)"
             }
           ]
         }
@@ -118,6 +118,13 @@
       "categoryAxis": [
         {
           "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
             "showAxisTitle": {
               "expr": {
                 "Literal": {
@@ -156,6 +163,13 @@
       "valueAxis": [
         {
           "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
             "showAxisTitle": {
               "expr": {
                 "Literal": {
@@ -178,13 +192,6 @@
                       "Value": "'#546C75'"
                     }
                   }
-                }
-              }
-            },
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
                 }
               }
             },
@@ -243,7 +250,7 @@
             "labelDisplayUnits": {
               "expr": {
                 "Literal": {
-                  "Value": "1000D"
+                  "Value": "1D"
                 }
               }
             },

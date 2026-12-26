@@ -11,7 +11,7 @@
       "type": "SharedResources"
     },
     "customTheme": {
-      "name": "SantaAurora-6e2ac914.json",
+      "name": "SantaAurora-b41d7e08.json",
       "reportVersionAtImport": {
         "visual": "2.11.0",
         "report": "3.4.0",
@@ -37,28 +37,28 @@
       "type": "RegisteredResources",
       "items": [
         {
-          "name": "SantaAurora-6e2ac914.json",
-          "path": "SantaAurora-6e2ac914.json",
+          "name": "SantaAurora-b41d7e08.json",
+          "path": "SantaAurora-b41d7e08.json",
           "type": "CustomTheme"
         },
         {
-          "name": "fundo-visao-geral-9954020094523.png",
-          "path": "fundo-visao-geral-9954020094523.png",
+          "name": "fundo-visao-geral-67584347090346.png",
+          "path": "fundo-visao-geral-67584347090346.png",
           "type": "Image"
         },
         {
-          "name": "fundo-onde-trava-118576329392054.png",
-          "path": "fundo-onde-trava-118576329392054.png",
+          "name": "fundo-onde-trava-115713278902392.png",
+          "path": "fundo-onde-trava-115713278902392.png",
           "type": "Image"
         },
         {
-          "name": "fundo-causas-193816975384646.png",
-          "path": "fundo-causas-193816975384646.png",
+          "name": "fundo-causas-255186544111479.png",
+          "path": "fundo-causas-255186544111479.png",
           "type": "Image"
         },
         {
-          "name": "fundo-acao-163468824184597.png",
-          "path": "fundo-acao-163468824184597.png",
+          "name": "fundo-acao-168169939494470.png",
+          "path": "fundo-acao-168169939494470.png",
           "type": "Image"
         }
       ]

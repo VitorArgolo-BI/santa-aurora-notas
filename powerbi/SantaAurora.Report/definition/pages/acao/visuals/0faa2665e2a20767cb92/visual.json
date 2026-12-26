@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "0faa2665e2a20767cb92",
   "position": {
-    "x": 872,
-    "y": 430,
+    "x": 868,
+    "y": 424,
     "z": 15000,
-    "height": 250,
-    "width": 366,
+    "height": 264,
+    "width": 376,
     "tabOrder": 15000
   },
   "visual": {
@@ -23,6 +23,18 @@
                     "textStyle": {
                       "fontFamily": "Segoe UI Semibold",
                       "fontSize": "12pt",
+                      "color": "#10262E"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " ",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "4pt",
                       "color": "#10262E"
                     }
                   }
@@ -51,6 +63,18 @@
               {
                 "textRuns": [
                   {
+                    "value": " ",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "4pt",
+                      "color": "#10262E"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
                     "value": "2. ",
                     "textStyle": {
                       "fontFamily": "Segoe UI Semibold",
@@ -63,6 +87,18 @@
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "9.5pt",
+                      "color": "#10262E"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " ",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "4pt",
                       "color": "#10262E"
                     }
                   }
@@ -91,6 +127,18 @@
               {
                 "textRuns": [
                   {
+                    "value": " ",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "4pt",
+                      "color": "#10262E"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
                     "value": "4. ",
                     "textStyle": {
                       "fontFamily": "Segoe UI Semibold",
@@ -103,6 +151,18 @@
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "9.5pt",
+                      "color": "#10262E"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " ",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "4pt",
                       "color": "#10262E"
                     }
                   }
@@ -195,6 +255,19 @@
         }
       ],
       "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
         {
           "properties": {
             "show": {

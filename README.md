@@ -67,7 +67,7 @@ A simulação desconta do atraso cada dia economizado e mantém o tempo das outr
 1. **Limpeza (Power Query e Python):** 260 movimentações repetidas, 23 notas lançadas duas vezes, 31 pares de datas trocados, datas em dois formatos, valores gravados como texto e motivos digitados de jeitos diferentes.
 2. **Consultas (SQL):** 8 perguntas de negócio em SQLite, com JOIN, GROUP BY, HAVING, CASE, subconsulta e uma CTE na simulação.
 3. **Simulador (Excel):** encargos recalculados por nota, com limite de ateste, multa e juros editáveis.
-4. **Modelo e painel (Power BI):** 3 tabelas fato que compartilham as mesmas dimensões, 48 medidas DAX (23 delas para textos, cores e comparações do painel) e 4 páginas, uma delas com simulação.
+4. **Modelo e painel (Power BI):** 3 tabelas fato que compartilham as mesmas dimensões, 50 medidas DAX (25 delas para textos, cores e comparações do painel) e 4 páginas, uma delas com simulação.
 
 As decisões de tratamento estão comentadas em [`scripts/montar_sqlite.py`](scripts/montar_sqlite.py) e nas etapas do Power Query. Usei IA como apoio na construção do código e do painel.
 
