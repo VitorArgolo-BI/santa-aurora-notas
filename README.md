@@ -71,6 +71,8 @@ A simulação desconta do atraso cada dia economizado e mantém o tempo das outr
 
 As decisões de tratamento estão comentadas em [`scripts/montar_sqlite.py`](scripts/montar_sqlite.py) e nas etapas do Power Query.
 
+Uso IA como apoio para trazer eficiência, conferência e automatização para as minhas atividades na construção do código e do painel.
+
 ### Cuidados na leitura
 
 - Os prazos são em dias corridos, porque é assim que o vencimento conta.
