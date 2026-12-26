@@ -69,7 +69,7 @@ A simulação desconta do atraso cada dia economizado e mantém o tempo das outr
 3. **Simulador (Excel):** encargos recalculados por nota, com limite de ateste, multa e juros editáveis.
 4. **Modelo e painel (Power BI):** 3 tabelas fato que compartilham as mesmas dimensões, 50 medidas DAX (25 delas para textos, cores e comparações do painel) e 4 páginas, uma delas com simulação.
 
-As decisões de tratamento estão comentadas em [`scripts/montar_sqlite.py`](scripts/montar_sqlite.py) e nas etapas do Power Query. Usei IA como apoio na construção do código e do painel.
+As decisões de tratamento estão comentadas em [`scripts/montar_sqlite.py`](scripts/montar_sqlite.py) e nas etapas do Power Query.
 
 ### Cuidados na leitura
 
